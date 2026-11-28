@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T16:32+01:00",
+ "updated_at": "2026-11-28T23:30+01:00",
  "keep_hours": 48,
  "items": [
   {
@@ -139,6 +139,20 @@
    "first_seen": "2026-11-27T08:41+01:00"
   },
   {
+   "id": "4368ae26f971",
+   "title": "How Burnham’s 10-year plan can turn more happiness into higher growth",
+   "link": "https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-11-28T17:00+01:00",
+   "themes": [
+    "Emploi & croissance"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-11-28T23:30+01:00"
+  },
+  {
    "id": "2b055c684cd8",
    "title": "Argentina loses bid to halt Falklands oil drilling",
    "link": "https://www.ft.com/content/b9308f74-c823-4144-83ce-7229836bbe59?syn-25a6b1a6=1",
@@ -167,6 +181,20 @@
    ],
    "score": 2,
    "first_seen": "2026-11-28T16:32+01:00"
+  },
+  {
+   "id": "86af04211248",
+   "title": "Argentina fails to block oil drilling off Falkland Islands",
+   "link": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-11-28T14:22+01:00",
+   "themes": [],
+   "assets": [
+    "oil"
+   ],
+   "score": 2,
+   "first_seen": "2026-11-28T23:30+01:00"
   },
   {
    "id": "82a337625c7f",
@@ -761,92 +789,214 @@
    "first_seen": "2026-11-27T08:41+01:00"
   },
   {
-   "id": "c29798d3b13c",
-   "title": "Can Elon Musk really put AI datacentres in space? - The Latest",
-   "link": "https://www.theguardian.com/news/video/2026/nov/26/can-elon-musk-really-put-ai-datacentres-in-space-the-latest",
-   "source": "The Guardian – business",
+   "id": "a2baf74492b3",
+   "title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
+   "link": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
+   "source": "MarketWatch",
    "reliability": 2,
-   "published": "2026-11-26T19:34+01:00",
+   "published": "2026-11-28T23:15+01:00",
    "themes": [
-    "Banque centrale"
+    "Risque & crédit"
    ],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-11-27T08:41+01:00"
+   "score": 1,
+   "first_seen": "2026-11-28T23:30+01:00"
   },
   {
-   "id": "4a0c4639a1cd",
-   "title": "Some old-school advice for Burnham: boost competition if you want growth | Nils Pratley",
-   "link": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/nov/26/old-school-advice-burnham-boost-competition-if-you-want-growth",
+   "id": "20b4aa45a922",
+   "title": "Serge Papin ministre des PME, du Commerce, de l’Artisanat, du Tourisme et du pouvoir d’achat : « L’inflation dans l’alimentaire est inévitable »",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/dimanche-eco/70589419024697/serge-papin-ministre-des-pme-du-commerce-de-l-artisanat-du-tourisme-et-du-pouvoir-d-achat-l-inflation-dans-l-alimentaire-est-inevitable",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-11-28T22:57+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-11-28T23:30+01:00"
+  },
+  {
+   "id": "75612b132c31",
+   "title": "Yonathan Arfi, président du CRIF : « Le RN continue d’accueillir des antisémites  »",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/societe/66564382162990/yonathan-arfi-president-du-crif-ce-parti-continue-d-accueillir-des-antisemites",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-11-28T21:50+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-11-28T23:30+01:00"
+  },
+  {
+   "id": "2c0cb528c5e2",
+   "title": "Antisémitisme, ambiguïtés géopolitiques, fragilités économiques... Le RN, ce parti qui ne change pas",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/politique/64365406725254/antisemitisme-ambiguites-geopolitiques-fragilites-economiques-le-rn-ce-parti-qui-ne-change-pas",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-11-28T21:14+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-11-28T23:30+01:00"
+  },
+  {
+   "id": "dc33b80aa151",
+   "title": "Department for Work and Pensions confirms cyber-attack on its systems",
+   "link": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
    "source": "The Guardian – business",
    "reliability": 2,
-   "published": "2026-11-26T19:19+01:00",
+   "published": "2026-11-28T21:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-11-28T23:30+01:00"
+  },
+  {
+   "id": "b3c7cba9cb04",
+   "title": "France-Afrique du sud : Fabien Galthié et Rassie Erasmus, itinéraire de deux coachs qui marquent leur époque",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/sports/13456691838100/france-afrique-du-sud-fabien-galthie-et-rassie-erasmus-itineraire-de-deux-coachs-qui-marquent-leur-epoque",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-11-28T20:38+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-11-28T23:30+01:00"
+  },
+  {
+   "id": "047c8717d517",
+   "title": "Thierry Breton, ex-Commissaire européen : « La discipline protège de l’austérité »",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/dimanche-eco/58428604504403/thierry-breton-ex-commissaire-europeen-la-discipline-protege-de-l-austerite",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-11-28T20:30+01:00",
    "themes": [
-    "Emploi & croissance",
     "Budget & souverains"
    ],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-11-27T08:41+01:00"
+   "score": 1,
+   "first_seen": "2026-11-28T23:30+01:00"
   },
   {
-   "id": "37c53964f6b5",
-   "title": "Semiconductor chips are the new oil. Here's why",
-   "link": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html",
-   "source": "CNBC – marchés",
+   "id": "4e283f45608a",
+   "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
+   "link": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
    "reliability": 2,
-   "published": "2026-11-26T18:52+01:00",
+   "published": "2026-11-28T19:15+01:00",
    "themes": [],
-   "assets": [
-    "oil",
-    "gas"
-   ],
-   "score": 2,
-   "first_seen": "2026-11-28T16:32+01:00"
-  },
-  {
-   "id": "b158ddd83fcd",
-   "title": "Spain’s Pablo Hernández de Cos wins race to be next ECB president",
-   "link": "https://www.theguardian.com/business/2026/nov/26/spain-pablo-hernandez-de-cos-next-ecb-president",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-11-26T18:50+01:00",
-   "themes": [
-    "Banque centrale"
-   ],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-11-27T08:41+01:00"
+   "score": 1,
+   "first_seen": "2026-11-28T23:30+01:00"
   },
   {
-   "id": "c95932322ee0",
-   "title": "Global stocks climb after volatile US trading over AI risks",
-   "link": "https://www.ft.com/content/6e217409-9fbb-456c-b405-2eb15bb69679?syn-25a6b1a6=1",
+   "id": "0f3ba0736d7c",
+   "title": "Bérénice Bejo : « Je soutiens Raphaël Glucksmann. La première fois que je l’ai rencontré, c’était sur le tournage d’“OSS 117 »",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/culture-lifestyle/cinema-ecrans/42399673891355/berenice-bejo-je-soutiens-raphael-glucksmann-la-premiere-fois-que-je-l-ai-rencontre-c-etait-sur-le-tournage-d-oss-117",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-11-28T19:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-11-28T23:30+01:00"
+  },
+  {
+   "id": "03cf0d3ad3fb",
+   "title": "En Géorgie, la résistance en marche pour dénoncer le rapprochement du gouvernement et de Moscou",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/dans-le-monde/63330699636906/en-georgie-la-resistance-en-marche-pour-denoncer-le-rapprochement-du-gouvernement-et-de-moscou",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-11-28T18:40+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-11-28T23:30+01:00"
+  },
+  {
+   "id": "373de3a0fbb5",
+   "title": "À la veille des législatives, la gauche espagnole ne rend pas les armes",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/dans-le-monde/55243528275099/a-la-veille-des-legislatives-la-gauche-espagnole-ne-rend-pas-les-armes",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-11-28T18:26+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-11-28T23:30+01:00"
+  },
+  {
+   "id": "73f16decabf0",
+   "title": "Une manifestation contre le banquet du Canon français à Biarritz tourne à l'affrontement",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/societe/22291511327577/une-manifestation-contre-le-banquet-du-canon-francais-a-biarritz-tourne-a-laffrontement",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-11-28T18:19+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-11-28T23:30+01:00"
+  },
+  {
+   "id": "f6fa5fc5ef41",
+   "title": "The Russian billionaire with a secret stake in Tether",
+   "link": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
    "source": "Financial Times",
    "reliability": 2,
-   "published": "2026-11-26T17:49+01:00",
-   "themes": [
-    "Marchés"
-   ],
+   "published": "2026-11-28T18:00+01:00",
+   "themes": [],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-11-28T08:41+01:00"
+   "score": 1,
+   "first_seen": "2026-11-28T23:30+01:00"
   },
   {
-   "id": "e10de7a9276c",
-   "title": "CAC 40 : Alors que Wall Street célèbre Thanksgiving, le CAC 40 cède à l&#039;euphorie et termine en hausse d&#039;1,6%",
-   "link": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-alors-que-wall-street-celebre-thanksgiving-le-cac-40-cede-a-l-euphorie-et-termine-en-hausse-d-16-1174500.html",
-   "source": "BFM Bourse",
+   "id": "123b30593856",
+   "title": "Budget 2027 : le Sénat vote une taxe de cinq euros par jour pour les détenus solvables",
+   "link": "https://www.latribune.fr/article/banques-finance/32930611705287/budget-2027-le-senat-vote-une-taxe-de-cinq-euros-par-jour-pour-les-detenus-solvables",
+   "source": "La Tribune",
    "reliability": 1,
-   "published": "2026-11-26T17:47+01:00",
+   "published": "2026-11-28T17:50+01:00",
    "themes": [
-    "Marchés"
+    "Budget & souverains"
    ],
-   "assets": [
-    "cac 40"
-   ],
-   "score": 2,
-   "first_seen": "2026-11-27T08:41+01:00"
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-11-28T23:30+01:00"
+  },
+  {
+   "id": "aed167976779",
+   "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
+   "link": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-11-28T17:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-11-28T23:30+01:00"
+  },
+  {
+   "id": "428f8ee37067",
+   "title": "A un banquet du Canon français, à Biarritz, des manifestants bloquent les participants ; des policiers blessés",
+   "link": "https://www.lemonde.fr/societe/article/2026/11/28/a-un-banquet-du-canon-francais-a-biarritz-des-manifestants-bloquent-les-participants-des-policiers-blesses_6816103_3225.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-11-28T17:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-11-28T23:30+01:00"
+  },
+  {
+   "id": "6a010ea9e712",
+   "title": "OPINION. « À quoi ressemble le pouvoir en France ? », par Arnaud Ngatcha, ancien adjoint au maire de Paris en charge des Relations internationales",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/48960404038983/opinion-a-quoi-ressemble-le-pouvoir-en-france-par-arnaud-ngatcha-ancien-adjoint-au-maire-de-paris-en-charge-des-relations-internationales",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-11-28T16:57+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-11-28T23:30+01:00"
   },
   {
    "id": "617dcea84d86",
@@ -859,6 +1009,18 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-11-28T16:32+01:00"
+  },
+  {
+   "id": "828a19753007",
+   "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
+   "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-11-28T16:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-11-28T23:30+01:00"
   },
   {
    "id": "b40cb0c1c8f3",
@@ -883,6 +1045,18 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-11-28T16:32+01:00"
+  },
+  {
+   "id": "e012f62143cd",
+   "title": "‘Andy holds the pen’: will Burnham’s 10-year plan live up to the hype?",
+   "link": "https://www.theguardian.com/politics/2026/nov/28/andy-holds-the-pen-will-burnhams-10-year-plan-live-up-to-the-hype",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-11-28T15:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-11-28T23:30+01:00"
   },
   {
    "id": "b001a3389f24",
@@ -943,6 +1117,18 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-11-28T16:32+01:00"
+  },
+  {
+   "id": "f111a86a58f8",
+   "title": "US oligarchs enriched by ‘transactional’ Trump face fierce scrutiny in new Congress",
+   "link": "https://www.theguardian.com/us-news/2026/nov/28/oligarchs-trump-allies-congress-scrutiny",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-11-28T13:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-11-28T23:30+01:00"
   },
   {
    "id": "6338b92da07a",
@@ -2267,277 +2453,6 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-11-27T08:41+01:00"
-  },
-  {
-   "id": "4d1af77c24b4",
-   "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
-   "link": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-11-26T23:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-27T08:41+01:00"
-  },
-  {
-   "id": "a2baf74492b3",
-   "title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
-   "link": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-11-26T22:45+01:00",
-   "themes": [
-    "Risque & crédit"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-27T08:41+01:00"
-  },
-  {
-   "id": "545f7d0e9e53",
-   "title": "What's a fund manager to do?",
-   "link": "https://www.ft.com/content/ff2a3ebf-d9be-45f6-95e0-00cc67e7c49e?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-11-26T22:00+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-27T08:41+01:00"
-  },
-  {
-   "id": "c331218a77ca",
-   "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
-   "link": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-11-26T20:55+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-27T08:41+01:00"
-  },
-  {
-   "id": "b8af6f3188e6",
-   "title": "Major East Midlands road projects shelved to divert funding to defence",
-   "link": "https://www.theguardian.com/world/2026/nov/26/major-east-midlands-road-projects-shelved-to-divert-funding-to-defence",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-11-26T19:47+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-27T08:41+01:00"
-  },
-  {
-   "id": "c1366faa31cd",
-   "title": "RTL : les journalistes dénoncent le management de la direction de la rédaction sur fond d’inquiétudes sur la baisse des moyens alloués",
-   "link": "https://www.lemonde.fr/economie/article/2026/11/26/rtl-les-journalistes-denoncent-le-management-de-la-direction-de-la-redaction-sur-fond-d-inquietudes-sur-la-baisse-des-moyens-alloues_6815588_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-11-26T19:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-27T08:41+01:00"
-  },
-  {
-   "id": "97bfb0ab8c46",
-   "title": "Poundland staff fear they’ll be left out in the cold for Christmas. When will workers have a say in their future? | Polly Toynbee",
-   "link": "https://www.theguardian.com/commentisfree/2026/nov/26/poundland-staff-christmas-workers-future-high-streets-taxpayer",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-11-26T18:48+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-27T08:41+01:00"
-  },
-  {
-   "id": "ef6ebf0299b1",
-   "title": "Pourquoi la Chine accueille un Pakistanais dans sa station spatiale",
-   "link": "https://air-cosmos.latribune.fr/article/espace/29652261050703/pourquoi-la-chine-accueille-un-pakistanais-dans-sa-station-spatiale",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-11-26T18:39+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-27T08:41+01:00"
-  },
-  {
-   "id": "e191b6cf1134",
-   "title": "Le virage au forceps des alliés de l’OTAN vers des opérations militaires dopées à l’IA de Palantir",
-   "link": "https://www.lemonde.fr/international/article/2026/11/26/le-virage-au-forceps-des-allies-de-l-otan-vers-des-operations-militaires-dopees-a-l-ia-de-palantir_6815581_3210.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-11-26T18:35+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-27T08:41+01:00"
-  },
-  {
-   "id": "e854f7a6b156",
-   "title": "Andrew Bailey says unreleased AI models have raised encryption concerns",
-   "link": "https://www.ft.com/content/450920b9-82b8-4a66-960b-5740aa7f94ae?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-11-26T18:13+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-27T08:41+01:00"
-  },
-  {
-   "id": "84402a136d35",
-   "title": "S&P maintiendra-t-elle le statu quo sur la note de la France ?",
-   "link": "https://www.latribune.fr/article/economie/14332460437923/s-p-maintiendra-t-elle-le-statu-quo-sur-la-note-de-la-france",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-11-26T18:13+01:00",
-   "themes": [
-    "Emploi & croissance",
-    "Budget & souverains"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-27T08:41+01:00"
-  },
-  {
-   "id": "db3f3469e61a",
-   "title": "Public service broadcaster services should be top of TV app menus – Ofcom",
-   "link": "https://www.theguardian.com/uk-news/2026/nov/26/public-service-broadcaster-services-top-of-tv-app-menus-ofcom",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-11-26T18:09+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-27T08:41+01:00"
-  },
-  {
-   "id": "8efdd24d7def",
-   "title": "OPINION. « Et si nos communes nous aidaient à grandir sans smartphone ? », par Sarah El Haïry et Rachel Harper",
-   "link": "https://www.latribune.fr/article/idees/48123427043279/opinion-et-si-nos-communes-nous-aidaient-a-grandir-sans-smartphone-par-sarah-el-hairy-et-rachel-harper",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-11-26T18:03+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-27T08:41+01:00"
-  },
-  {
-   "id": "4b0e3825ee4d",
-   "title": "Le bail réel solidaire, une forme de propriété du logement qui convainc élus et acheteurs",
-   "link": "https://www.lemonde.fr/le-monde-evenements/article/2026/11/26/le-bail-reel-solidaire-une-forme-de-propriete-du-logement-qui-convainc-elus-et-acheteurs_6815574_4333359.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-11-26T18:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-27T08:41+01:00"
-  },
-  {
-   "id": "e3c1533aa87e",
-   "title": "Présidentielle 2027 : Marine Le Pen courtise les PME avec un nouveau projet de réforme fiscale",
-   "link": "https://www.lemonde.fr/politique/article/2026/11/26/presidentielle-2027-marine-le-pen-courtise-les-pme-avec-un-nouveau-projet-de-reforme-fiscale_6815572_823448.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-11-26T18:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-27T08:41+01:00"
-  },
-  {
-   "id": "d90fce6945ee",
-   "title": "OPINION. « Le plan B : les chefs d'entreprise veulent se barrer ! » par Sophie de Menthon, présidente et fondatrice du mouvement ETHIC",
-   "link": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/77735706125872/opinion-le-plan-b-les-chefs-dentreprise-veulent-se-barrer-par-sophie-de-menthon-presidente-et-fondatrice-du-mouvement-ethic",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-11-26T17:41+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-26T17:55+01:00"
-  },
-  {
-   "id": "5cfd9d09f87a",
-   "title": "Labour’s split over Rosebank oilfield exposed by letter from nearly 100 MPs",
-   "link": "https://www.theguardian.com/politics/2026/nov/26/labour-split-over-rosebank-oilfield-exposed-by-letter-from-nearly-100-mps",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-11-26T17:13+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-26T17:55+01:00"
-  },
-  {
-   "id": "6db264406b8f",
-   "title": "Rosebank rebellion: are resignations next? – podcast",
-   "link": "https://www.theguardian.com/politics/audio/2026/nov/26/rosebank-rebellion-are-resignations-next-podcast",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-11-26T17:07+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-26T17:55+01:00"
-  },
-  {
-   "id": "0b600516ab3c",
-   "title": "« Un mouvement social ne se réduit pas à ses “débouchés” »",
-   "link": "https://www.lemonde.fr/idees/article/2026/11/26/un-mouvement-social-ne-se-reduit-pas-a-ses-debouches_6815562_3232.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-11-26T17:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-26T17:55+01:00"
-  },
-  {
-   "id": "b85726ccb3a8",
-   "title": "La vente du diamantaire De Beers se dessine, dans un secteur ébranlé par les pierres de synthèse",
-   "link": "https://www.lemonde.fr/economie/article/2026/11/26/la-vente-du-diamantaire-de-beers-se-dessine-dans-un-secteur-ebranle-par-les-pierres-de-synthese_6815560_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-11-26T17:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-26T17:55+01:00"
-  },
-  {
-   "id": "828a19753007",
-   "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
-   "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-11-26T17:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-27T08:41+01:00"
-  },
-  {
-   "id": "1f475a1b7ee4",
-   "title": "When will Poundland shops close? Five key questions answered",
-   "link": "https://www.bbc.co.uk/news/articles/c6z9d3pv93glo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-11-26T16:55+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-26T17:55+01:00"
   }
  ],
  "errors": {},

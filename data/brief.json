@@ -1,6 +1,6 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-11-28T16:32+01:00",
+"genere_le": "2026-11-28T23:30+01:00",
 "date": "2026-11-28",
 "jour": "samedi",
 "drapeaux": {
@@ -312,11 +312,11 @@
 "groupe": "fx",
 "libelle": "USD/CNY",
 "date": "2026-11-28",
-"valeur": "6,6541",
-"var_1j": "-0,15 %",
-"var_1sem": "-0,12 %",
-"var_ytd": "-4,89 %",
-"var_mois": "-0,10 %"
+"valeur": "6,6449",
+"var_1j": "-0,29 %",
+"var_1sem": "-0,26 %",
+"var_ytd": "-5,02 %",
+"var_mois": "-0,24 %"
 },
 {
 "id": "dxy",
@@ -548,11 +548,11 @@
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
 "date": "2026-11-28",
-"valeur": "59 211",
-"var_1j": "-1,09 %",
-"var_1sem": "-1,47 %",
-"var_ytd": "-32,34 %",
-"var_mois": "-23,53 %"
+"valeur": "59 305",
+"var_1j": "-0,94 %",
+"var_1sem": "-1,31 %",
+"var_ytd": "-32,23 %",
+"var_mois": "-23,41 %"
 },
 {
 "id": "us_cpi",
@@ -843,13 +843,15 @@
 "heure": "2026-11-27T06:00+01:00"
 },
 {
-"id": "2b055c684cd8",
-"titre": "Argentina loses bid to halt Falklands oil drilling",
-"source": "Financial Times",
-"lien": "https://www.ft.com/content/b9308f74-c823-4144-83ce-7229836bbe59?syn-25a6b1a6=1",
+"id": "4368ae26f971",
+"titre": "How Burnham’s 10-year plan can turn more happiness into higher growth",
+"source": "The Guardian – business",
+"lien": "https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
 "note": 2,
-"themes": [],
-"heure": "2026-11-28T15:07+01:00"
+"themes": [
+"Emploi & croissance"
+],
+"heure": "2026-11-28T17:00+01:00"
 }
 ],
 "wraps_du_mois": [
@@ -863,5 +865,5 @@
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "5bbb9fd0b412073a"
+"empreinte": "6df98ede7c5446a0"
 }
