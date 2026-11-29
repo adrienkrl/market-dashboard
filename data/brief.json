@@ -1,8 +1,8 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-11-28T23:30+01:00",
-"date": "2026-11-28",
-"jour": "samedi",
+"genere_le": "2026-11-29T08:42+01:00",
+"date": "2026-11-29",
+"jour": "dimanche",
 "drapeaux": {
 "rapport_mensuel_a_ecrire": false,
 "lendemain_reunion": [],
@@ -278,12 +278,12 @@
 "id": "gbpusd",
 "groupe": "fx",
 "libelle": "GBP/USD",
-"date": "2026-11-27",
-"valeur": "1,3107",
-"var_1j": "-0,04 %",
-"var_1sem": "+0,16 %",
-"var_ytd": "-2,67 %",
-"var_mois": "-2,03 %"
+"date": "2026-11-29",
+"valeur": "1,3099",
+"var_1j": "-0,07 %",
+"var_1sem": "+0,13 %",
+"var_ytd": "-2,74 %",
+"var_mois": "-2,09 %"
 },
 {
 "id": "eurgbp",
@@ -311,12 +311,12 @@
 "id": "usdcny",
 "groupe": "fx",
 "libelle": "USD/CNY",
-"date": "2026-11-28",
-"valeur": "6,6449",
-"var_1j": "-0,29 %",
-"var_1sem": "-0,26 %",
-"var_ytd": "-5,02 %",
-"var_mois": "-0,24 %"
+"date": "2026-11-29",
+"valeur": "6,6541",
+"var_1j": "+0,14 %",
+"var_1sem": "-0,12 %",
+"var_ytd": "-4,89 %",
+"var_mois": "-0,10 %"
 },
 {
 "id": "dxy",
@@ -482,11 +482,11 @@
 "groupe": "commo",
 "libelle": "Brent ($/b)",
 "date": "2026-11-27",
-"valeur": "95,44",
-"var_1j": "+4,60 %",
-"var_1sem": "+3,10 %",
-"var_ytd": "+56,84 %",
-"var_mois": "-18,87 %"
+"valeur": "90,84",
+"var_1j": "-0,44 %",
+"var_1sem": "-1,87 %",
+"var_ytd": "+49,29 %",
+"var_mois": "-22,78 %"
 },
 {
 "id": "wti",
@@ -504,55 +504,55 @@
 "groupe": "commo",
 "libelle": "Gaz TTF (€/MWh)",
 "date": "2026-11-27",
-"valeur": "83,20",
-"var_1j": "-4,97 %",
-"var_1sem": "-5,94 %",
-"var_ytd": "+195,43 %",
-"var_mois": "-19,96 %"
+"valeur": "84,85",
+"var_1j": "-3,08 %",
+"var_1sem": "-4,07 %",
+"var_ytd": "+201,30 %",
+"var_mois": "-18,37 %"
 },
 {
 "id": "gold",
 "groupe": "commo",
 "libelle": "Or ($/oz)",
 "date": "2026-11-27",
-"valeur": "3 639,6",
-"var_1j": "+1,09 %",
-"var_1sem": "+3,53 %",
-"var_ytd": "-16,16 %",
-"var_mois": "-6,65 %"
+"valeur": "3 668,5",
+"var_1j": "+1,89 %",
+"var_1sem": "+4,36 %",
+"var_ytd": "-15,49 %",
+"var_mois": "-5,91 %"
 },
 {
 "id": "silver",
 "groupe": "commo",
 "libelle": "Argent ($/oz)",
 "date": "2026-11-27",
-"valeur": "43,17",
-"var_1j": "+3,06 %",
-"var_1sem": "+5,20 %",
-"var_ytd": "-38,45 %",
-"var_mois": "-12,08 %"
+"valeur": "43,70",
+"var_1j": "+4,34 %",
+"var_1sem": "+6,50 %",
+"var_ytd": "-37,69 %",
+"var_mois": "-10,99 %"
 },
 {
 "id": "copper",
 "groupe": "commo",
 "libelle": "Cuivre ($/lb)",
 "date": "2026-11-27",
-"valeur": "5,517",
-"var_1j": "+1,20 %",
-"var_1sem": "+0,73 %",
-"var_ytd": "-2,01 %",
-"var_mois": "-14,58 %"
+"valeur": "5,601",
+"var_1j": "+2,73 %",
+"var_1sem": "+2,25 %",
+"var_ytd": "-0,52 %",
+"var_mois": "-13,28 %"
 },
 {
 "id": "btc",
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
-"date": "2026-11-28",
-"valeur": "59 305",
-"var_1j": "-0,94 %",
-"var_1sem": "-1,31 %",
-"var_ytd": "-32,23 %",
-"var_mois": "-23,41 %"
+"date": "2026-11-29",
+"valeur": "59 458",
+"var_1j": "+0,23 %",
+"var_1sem": "-2,79 %",
+"var_ytd": "-32,05 %",
+"var_mois": "-23,22 %"
 },
 {
 "id": "us_cpi",
@@ -664,7 +664,25 @@
 "raison": "Données propriétaires S&P Global / HCOB, non redistribuables gratuitement."
 }
 ],
-"agenda_3_jours": [],
+"agenda_3_jours": [
+{
+"date": "2026-12-01",
+"heure_paris": "11:00",
+"evenement": "HICP zone euro – estimation flash",
+"importance": 3,
+"consensus": "n.d.",
+"valeurs": [
+{
+"serie": "HICP zone euro (a/a)",
+"precedent": "4,0 %"
+},
+{
+"serie": "HICP core zone euro (a/a)",
+"precedent": "2,6 %"
+}
+]
+}
+],
 "publie_depuis_hier": [],
 "evenements_de_la_semaine": [
 {
@@ -734,6 +752,19 @@
 ],
 "top10_actualites": [
 {
+"id": "cf446f8d7622",
+"titre": "La France, cancre de l’UE pour la croissance en 2027",
+"source": "La Tribune",
+"lien": "https://www.latribune.fr/article/la-tribune-dimanche/dimanche-eco/30380826307493/la-france-cancre-de-l-ue-pour-la-croissance-en-2027",
+"note": 4,
+"themes": [
+"Emploi & croissance",
+"Risque & crédit",
+"Budget & souverains"
+],
+"heure": "2026-11-29T06:45+01:00"
+},
+{
 "id": "e781adc68476",
 "titre": "Dette française : la Banque centrale européenne écarte une scénario « à la grecque »",
 "source": "La Tribune",
@@ -773,31 +804,6 @@
 "heure": "2026-11-27T22:18+01:00"
 },
 {
-"id": "981d7fc3754d",
-"titre": "Spain’s Pablo Hernández de Cos set to lead European Central Bank",
-"source": "CNBC – économie",
-"lien": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html",
-"note": 4,
-"themes": [
-"Banque centrale",
-"Emploi & croissance"
-],
-"heure": "2026-11-27T07:50+01:00"
-},
-{
-"id": "f0d00815926b",
-"titre": "OPINION. « La crise budgétaire de la France est aussi un problème européen »",
-"source": "La Tribune",
-"lien": "https://www.latribune.fr/article/idees/15939120141434/opinion-la-crise-budgetaire-de-la-france-est-aussi-un-probleme-europeen",
-"note": 4,
-"themes": [
-"Banque centrale",
-"Risque & crédit",
-"Budget & souverains"
-],
-"heure": "2026-11-27T07:10+01:00"
-},
-{
 "id": "d7910a53402b",
 "titre": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
 "source": "BCE – communiqués",
@@ -832,26 +838,37 @@
 "heure": "2026-11-27T10:00+01:00"
 },
 {
-"id": "9f0cf31f1dad",
-"titre": "(BOJ Review) Developments in JGB Market-Making Business by Securities Companies",
-"source": "Banque du Japon",
-"lien": "http://www.boj.or.jp/en/research/wps_rev/rev_2026/rev26e14.htm",
-"note": 3,
-"themes": [
-"Banque centrale"
-],
-"heure": "2026-11-27T06:00+01:00"
-},
-{
-"id": "4368ae26f971",
-"titre": "How Burnham’s 10-year plan can turn more happiness into higher growth",
-"source": "The Guardian – business",
-"lien": "https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
+"id": "7ad7cc8e9af4",
+"titre": "Wake up. La chronique de Charles Consigny",
+"source": "La Tribune",
+"lien": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/60610333684841/wake-up-la-chronique-de-charles-consigny",
 "note": 2,
 "themes": [
-"Emploi & croissance"
+"Risque & crédit"
 ],
-"heure": "2026-11-28T17:00+01:00"
+"heure": "2026-11-29T07:45+01:00"
+},
+{
+"id": "0dcef41fe7a9",
+"titre": "Help Neets into work or education to limit impact of shrinking population, experts say",
+"source": "The Guardian – business",
+"lien": "https://www.theguardian.com/society/2026/nov/29/help-neets-into-work-or-education-to-limit-impact-of-shrinking-population-experts-say",
+"note": 2,
+"themes": [
+"Risque & crédit"
+],
+"heure": "2026-11-29T07:00+01:00"
+},
+{
+"id": "58ebb5fe7807",
+"titre": "AI disruption prompts US law firms to delay private equity deals",
+"source": "Financial Times",
+"lien": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
+"note": 2,
+"themes": [
+"Marchés"
+],
+"heure": "2026-11-29T06:01+01:00"
 }
 ],
 "wraps_du_mois": [
@@ -861,9 +878,9 @@
 "alertes_sources": {},
 "controles_du_mois": {
 "mois": "2026-11",
-"textes_controles": 22,
+"textes_controles": 24,
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "6df98ede7c5446a0"
+"empreinte": "0f8766abb1d7c758"
 }
