@@ -1,6 +1,6 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-11-29T16:34+01:00",
+"genere_le": "2026-11-29T23:41+01:00",
 "date": "2026-11-29",
 "jour": "dimanche",
 "drapeaux": {
@@ -256,78 +256,78 @@
 "id": "eurusd",
 "groupe": "fx",
 "libelle": "EUR/USD",
-"date": "2026-11-27",
-"valeur": "1,0972",
-"var_1j": "+0,02 %",
-"var_1sem": "+0,02 %",
-"var_ytd": "-6,60 %",
-"var_mois": "-1,88 %"
+"date": "2026-11-29",
+"valeur": "1,0944",
+"var_1j": "-0,25 %",
+"var_1sem": "-0,23 %",
+"var_ytd": "-6,83 %",
+"var_mois": "-2,13 %"
 },
 {
 "id": "usdjpy",
 "groupe": "fx",
 "libelle": "USD/JPY",
-"date": "2026-11-28",
-"valeur": "159,51",
-"var_1j": "+0,15 %",
-"var_1sem": "-0,12 %",
-"var_ytd": "+1,98 %",
-"var_mois": "+1,08 %"
+"date": "2026-11-29",
+"valeur": "159,47",
+"var_1j": "-0,03 %",
+"var_1sem": "-0,15 %",
+"var_ytd": "+1,95 %",
+"var_mois": "+1,05 %"
 },
 {
 "id": "gbpusd",
 "groupe": "fx",
 "libelle": "GBP/USD",
 "date": "2026-11-29",
-"valeur": "1,3099",
-"var_1j": "-0,07 %",
-"var_1sem": "+0,13 %",
-"var_ytd": "-2,74 %",
-"var_mois": "-2,09 %"
+"valeur": "1,3102",
+"var_1j": "-0,04 %",
+"var_1sem": "+0,15 %",
+"var_ytd": "-2,71 %",
+"var_mois": "-2,07 %"
 },
 {
 "id": "eurgbp",
 "groupe": "fx",
 "libelle": "EUR/GBP",
-"date": "2026-11-27",
-"valeur": "0,8369",
-"var_1j": "+0,03 %",
-"var_1sem": "-0,13 %",
-"var_ytd": "-4,05 %",
-"var_mois": "+0,13 %"
+"date": "2026-11-29",
+"valeur": "0,8343",
+"var_1j": "-0,31 %",
+"var_1sem": "-0,44 %",
+"var_ytd": "-4,35 %",
+"var_mois": "-0,18 %"
 },
 {
 "id": "usdchf",
 "groupe": "fx",
 "libelle": "USD/CHF",
-"date": "2026-11-28",
-"valeur": "0,8357",
-"var_1j": "+0,14 %",
-"var_1sem": "-1,00 %",
-"var_ytd": "+5,56 %",
-"var_mois": "+1,47 %"
+"date": "2026-11-29",
+"valeur": "0,8354",
+"var_1j": "-0,03 %",
+"var_1sem": "-1,03 %",
+"var_ytd": "+5,52 %",
+"var_mois": "+1,43 %"
 },
 {
 "id": "usdcny",
 "groupe": "fx",
 "libelle": "USD/CNY",
 "date": "2026-11-29",
-"valeur": "6,6537",
-"var_1j": "+0,13 %",
-"var_1sem": "-0,13 %",
-"var_ytd": "-4,89 %",
-"var_mois": "-0,11 %"
+"valeur": "6,6449",
+"var_1j": "+0,00 %",
+"var_1sem": "-0,26 %",
+"var_ytd": "-5,02 %",
+"var_mois": "-0,24 %"
 },
 {
 "id": "dxy",
 "groupe": "fx",
 "libelle": "Dollar Index (DXY)",
-"date": "2026-11-27",
-"valeur": "104,01",
-"var_1j": "+0,21 %",
-"var_1sem": "+0,19 %",
-"var_ytd": "+5,83 %",
-"var_mois": "+2,09 %"
+"date": "2026-11-29",
+"valeur": "104,03",
+"var_1j": "+0,02 %",
+"var_1sem": "+0,22 %",
+"var_ytd": "+5,86 %",
+"var_mois": "+2,12 %"
 },
 {
 "id": "spx",
@@ -504,11 +504,11 @@
 "groupe": "commo",
 "libelle": "Gaz TTF (€/MWh)",
 "date": "2026-11-27",
-"valeur": "84,85",
-"var_1j": "-3,08 %",
-"var_1sem": "-4,07 %",
-"var_ytd": "+201,30 %",
-"var_mois": "-18,37 %"
+"valeur": "83,00",
+"var_1j": "-5,19 %",
+"var_1sem": "-6,16 %",
+"var_ytd": "+194,75 %",
+"var_mois": "-20,14 %"
 },
 {
 "id": "gold",
@@ -548,11 +548,11 @@
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
 "date": "2026-11-29",
-"valeur": "59 854",
-"var_1j": "+0,90 %",
-"var_1sem": "-2,14 %",
-"var_ytd": "-31,60 %",
-"var_mois": "-22,70 %"
+"valeur": "59 317",
+"var_1j": "-0,01 %",
+"var_1sem": "-3,02 %",
+"var_ytd": "-32,22 %",
+"var_mois": "-23,40 %"
 },
 {
 "id": "us_cpi",
@@ -778,32 +778,6 @@
 "heure": "2026-11-28T16:00+01:00"
 },
 {
-"id": "93829894f40b",
-"titre": "Dette : S&P abaisse la perspective de la note de la France, la récession inquiète",
-"source": "La Tribune",
-"lien": "https://www.latribune.fr/article/economie/30991424411632/dette-s-p-abaisse-la-perspective-de-la-france-la-recession-inquiete",
-"note": 4,
-"themes": [
-"Emploi & croissance",
-"Risque & crédit",
-"Budget & souverains"
-],
-"heure": "2026-11-27T22:24+01:00"
-},
-{
-"id": "856047940454",
-"titre": "L’agence S&P menace de dégrader encore la note de la France, entrée en récession",
-"source": "Le Monde – économie",
-"lien": "https://www.lemonde.fr/politique/article/2026/11/27/l-agence-s-p-menace-de-degrader-encore-la-note-de-la-france-entree-en-recession_6815934_823448.html",
-"note": 4,
-"themes": [
-"Risque & crédit",
-"Marchés",
-"Budget & souverains"
-],
-"heure": "2026-11-27T22:18+01:00"
-},
-{
 "id": "2b7c22231337",
 "titre": "‘Big bang’ reform of UK electricity prices needed to revive industry, firms say",
 "source": "The Guardian – business",
@@ -814,6 +788,46 @@
 "Emploi & croissance"
 ],
 "heure": "2026-11-29T15:00+01:00"
+},
+{
+"id": "8d87e4485d16",
+"titre": "L’OPEP+, en proie à des divisions internes, reporte sa décision sur les quotas de production de pétrole",
+"source": "Le Monde – économie",
+"lien": "https://www.lemonde.fr/economie/article/2026/11/29/l-opep-en-proie-a-des-divisions-internes-reporte-sa-decision-sur-les-quotas-de-production-de-petrole_6816382_3234.html",
+"note": 2,
+"themes": [],
+"heure": "2026-11-29T20:11+01:00"
+},
+{
+"id": "e23336ee4e43",
+"titre": "The Guardian view on pharmacy closures in England: jeopardising plans for a neighbourhood health service | Editorial",
+"source": "The Guardian – business",
+"lien": "https://www.theguardian.com/commentisfree/2026/nov/29/the-guardian-view-on-pharmacy-closures-in-england-jeopardising-plans-for-a-neighbourhood-health-service",
+"note": 2,
+"themes": [
+"Budget & souverains"
+],
+"heure": "2026-11-29T18:30+01:00"
+},
+{
+"id": "18f5b67d1c84",
+"titre": "Thames Water creditors to offer UK government ‘golden share’ in rescue proposal",
+"source": "The Guardian – business",
+"lien": "https://www.theguardian.com/business/2026/nov/29/thames-water-creditors-offer-uk-government-golden-share-in-rescue-proposal",
+"note": 2,
+"themes": [
+"Budget & souverains"
+],
+"heure": "2026-11-29T18:18+01:00"
+},
+{
+"id": "33c86389050a",
+"titre": "US corn farmers’ push for ethanol ‘lifeline’ rankles oil refiners",
+"source": "Financial Times",
+"lien": "https://www.ft.com/content/1b1d3763-be97-4cd1-9766-53362d12d30c?syn-25a6b1a6=1",
+"note": 2,
+"themes": [],
+"heure": "2026-11-29T17:00+01:00"
 },
 {
 "id": "c5cb967b5923",
@@ -847,28 +861,6 @@
 "Emploi & croissance"
 ],
 "heure": "2026-11-29T14:16+01:00"
-},
-{
-"id": "9bb079aa5385",
-"titre": "Le monde agricole cherche à peser dans les négociations entre distributeurs et industriels : « Nous voulons savoir qui nous ment le plus »",
-"source": "Le Monde – économie",
-"lien": "https://www.lemonde.fr/economie/article/2026/11/29/le-monde-agricole-cherche-a-peser-dans-les-negociations-entre-distributeurs-et-industriels-nous-voulons-savoir-qui-nous-ment-le-plus_6816341_3234.html",
-"note": 2,
-"themes": [
-"Marchés"
-],
-"heure": "2026-11-29T14:00+01:00"
-},
-{
-"id": "165274b9e7e5",
-"titre": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
-"source": "MarketWatch",
-"lien": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
-"note": 2,
-"themes": [
-"Marchés"
-],
-"heure": "2026-11-29T13:26+01:00"
 }
 ],
 "wraps_du_mois": [
@@ -882,5 +874,5 @@
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "c6df17c04d465f28"
+"empreinte": "e3843e89df59964a"
 }

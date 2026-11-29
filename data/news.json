@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T16:34+01:00",
+ "updated_at": "2026-11-29T23:41+01:00",
  "keep_hours": 48,
  "items": [
   {
@@ -35,38 +35,6 @@
    "first_seen": "2026-11-28T16:32+01:00"
   },
   {
-   "id": "93829894f40b",
-   "title": "Dette : S&P abaisse la perspective de la note de la France, la récession inquiète",
-   "link": "https://www.latribune.fr/article/economie/30991424411632/dette-s-p-abaisse-la-perspective-de-la-france-la-recession-inquiete",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-11-27T22:24+01:00",
-   "themes": [
-    "Emploi & croissance",
-    "Risque & crédit",
-    "Budget & souverains"
-   ],
-   "assets": [],
-   "score": 4,
-   "first_seen": "2026-11-27T22:40+01:00"
-  },
-  {
-   "id": "856047940454",
-   "title": "L’agence S&P menace de dégrader encore la note de la France, entrée en récession",
-   "link": "https://www.lemonde.fr/politique/article/2026/11/27/l-agence-s-p-menace-de-degrader-encore-la-note-de-la-france-entree-en-recession_6815934_823448.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-11-27T22:18+01:00",
-   "themes": [
-    "Risque & crédit",
-    "Marchés",
-    "Budget & souverains"
-   ],
-   "assets": [],
-   "score": 4,
-   "first_seen": "2026-11-27T22:40+01:00"
-  },
-  {
    "id": "2b7c22231337",
    "title": "‘Big bang’ reform of UK electricity prices needed to revive industry, firms say",
    "link": "https://www.theguardian.com/business/2026/nov/29/big-bang-reform-electricity-pricing-reindustrialisation-drive-uk-manufacturers",
@@ -80,6 +48,62 @@
    "assets": [],
    "score": 3,
    "first_seen": "2026-11-29T16:34+01:00"
+  },
+  {
+   "id": "8d87e4485d16",
+   "title": "L’OPEP+, en proie à des divisions internes, reporte sa décision sur les quotas de production de pétrole",
+   "link": "https://www.lemonde.fr/economie/article/2026/11/29/l-opep-en-proie-a-des-divisions-internes-reporte-sa-decision-sur-les-quotas-de-production-de-petrole_6816382_3234.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-11-29T20:11+01:00",
+   "themes": [],
+   "assets": [
+    "petrole"
+   ],
+   "score": 2,
+   "first_seen": "2026-11-29T23:41+01:00"
+  },
+  {
+   "id": "e23336ee4e43",
+   "title": "The Guardian view on pharmacy closures in England: jeopardising plans for a neighbourhood health service | Editorial",
+   "link": "https://www.theguardian.com/commentisfree/2026/nov/29/the-guardian-view-on-pharmacy-closures-in-england-jeopardising-plans-for-a-neighbourhood-health-service",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-11-29T18:30+01:00",
+   "themes": [
+    "Budget & souverains"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-11-29T23:41+01:00"
+  },
+  {
+   "id": "18f5b67d1c84",
+   "title": "Thames Water creditors to offer UK government ‘golden share’ in rescue proposal",
+   "link": "https://www.theguardian.com/business/2026/nov/29/thames-water-creditors-offer-uk-government-golden-share-in-rescue-proposal",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-11-29T18:18+01:00",
+   "themes": [
+    "Budget & souverains"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-11-29T23:41+01:00"
+  },
+  {
+   "id": "33c86389050a",
+   "title": "US corn farmers’ push for ethanol ‘lifeline’ rankles oil refiners",
+   "link": "https://www.ft.com/content/1b1d3763-be97-4cd1-9766-53362d12d30c?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-11-29T17:00+01:00",
+   "themes": [],
+   "assets": [
+    "oil"
+   ],
+   "score": 2,
+   "first_seen": "2026-11-29T23:41+01:00"
   },
   {
    "id": "c5cb967b5923",
@@ -505,134 +529,138 @@
    "first_seen": "2026-11-28T08:41+01:00"
   },
   {
-   "id": "35460b7c3efe",
-   "title": "Even the price of toys is on the rise. How Americans are scaling back holiday plans",
-   "link": "https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html",
-   "source": "CNBC – économie",
-   "reliability": 2,
-   "published": "2026-11-27T22:45+01:00",
-   "themes": [
-    "Inflation",
-    "Budget & souverains"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-11-28T08:41+01:00"
-  },
-  {
-   "id": "2d9a12e5436f",
-   "title": "US tech stocks rise in latest market swing",
-   "link": "https://www.ft.com/content/b80e6259-dca8-4da3-962d-402106a3cd81?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-11-27T21:08+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-11-29T08:42+01:00"
-  },
-  {
-   "id": "090e22e06d04",
-   "title": "Trump’s Nvidia intervention has a cost for US stocks",
-   "link": "https://www.ft.com/content/3318a827-bf20-4826-947d-9327381c3c10?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-11-27T19:26+01:00",
-   "themes": [
-    "Marchés",
-    "Budget & souverains"
-   ],
-   "assets": [
-    "dollar"
-   ],
-   "score": 2,
-   "first_seen": "2026-11-27T22:40+01:00"
-  },
-  {
-   "id": "a938d31a5d9a",
-   "title": "Le tourisme français sommé de se réinventer pour respecter l’accord de Paris sur le climat",
-   "link": "https://www.lemonde.fr/economie/article/2026/11/27/le-tourisme-francais-somme-de-se-reinventer-pour-respecter-l-accord-de-paris-sur-le-climat_6815916_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-11-27T18:59+01:00",
-   "themes": [
-    "Banque centrale"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-11-27T22:40+01:00"
-  },
-  {
-   "id": "2493953d0b6b",
-   "title": "Les distributeurs indépendants de SFR, qui craignent de ne pas survivre au rachat de l’opérateur, l’attaquent en justice",
-   "link": "https://www.lemonde.fr/economie/article/2026/11/27/les-distributeurs-independants-de-sfr-qui-craignent-de-ne-pas-survivre-au-rachat-de-l-operateur-l-attaquent-en-justice_6815915_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-11-27T18:39+01:00",
-   "themes": [
-    "Risque & crédit"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-11-27T22:40+01:00"
-  },
-  {
-   "id": "7da6f1362bba",
-   "title": "Le Pentagone commande 15 nouveaux ravitailleurs KC-46",
-   "link": "https://air-cosmos.latribune.fr/article/defense/24456626716233/le-pentagone-commande-15-nouveaux-ravitailleurs-kc-46",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-11-27T18:00+01:00",
-   "themes": [
-    "Banque centrale"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-11-27T22:40+01:00"
-  },
-  {
-   "id": "fb5f9bdee6e5",
-   "title": "British Gas owner seeks urgent government talks over future of storage facility",
-   "link": "https://www.theguardian.com/business/2026/nov/27/british-gas-owner-seeks-urgent-government-talks-gas-storage-faciity-future",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-11-27T16:56+01:00",
-   "themes": [],
-   "assets": [
-    "gas"
-   ],
-   "score": 2,
-   "first_seen": "2026-11-27T17:41+01:00"
-  },
-  {
-   "id": "c26728ea18ee",
-   "title": "These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia",
-   "link": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories",
+   "id": "6c3765051a78",
+   "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
+   "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "reliability": 2,
-   "published": "2026-11-27T16:52+01:00",
-   "themes": [
-    "Marchés"
-   ],
+   "published": "2026-11-29T20:15+01:00",
+   "themes": [],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-11-27T17:41+01:00"
+   "score": 1,
+   "first_seen": "2026-11-29T23:41+01:00"
   },
   {
-   "id": "1b530eb88d9e",
-   "title": "Norse Atlantic Airways files for bankruptcy and cancels all future flights",
-   "link": "https://www.theguardian.com/business/2026/nov/27/norse-atlantic-airways-files-for-bankruptcy-cancels-all-future-flights",
+   "id": "cb437f60a5e0",
+   "title": "Canon français : Mathilde Panot, cheffe de file des députés LFI, prône l’interdiction de ces banquets, où se pratique selon elle « une valorisation du nazisme »",
+   "link": "https://www.lemonde.fr/societe/article/2026/11/29/canon-francais-mathilde-panot-cheffe-de-file-des-deputes-lfi-prone-l-interdiction-de-ces-banquets_6816379_3224.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-11-29T19:57+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-11-29T23:41+01:00"
+  },
+  {
+   "id": "a245539cc436",
+   "title": "Ella Baron on Andy Burnham and Rosebank – cartoon",
+   "link": "https://www.theguardian.com/commentisfree/picture/2026/nov/29/ella-baron-andy-burnham-rosebank-cartoon-north-sea-oilfield",
    "source": "The Guardian – business",
    "reliability": 2,
-   "published": "2026-11-27T16:40+01:00",
-   "themes": [
-    "Risque & crédit"
-   ],
+   "published": "2026-11-29T19:05+01:00",
+   "themes": [],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-11-27T17:41+01:00"
+   "score": 1,
+   "first_seen": "2026-11-29T23:41+01:00"
+  },
+  {
+   "id": "926735ca4b4b",
+   "title": "Democrats to question Jensen Huang on what information he gave Alice Huang",
+   "link": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-11-29T18:48+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-11-29T23:41+01:00"
+  },
+  {
+   "id": "29fea04515d0",
+   "title": "Pétrole : Les membres de l'Opep + décalent la mise en œuvre de nouvelles références de production",
+   "link": "https://www.latribune.fr/article/entreprises-finance/2216081350314/petrole-les-21-membres-de-lopep-decalent-la-mise-en-oeuvre-de-nouvelles-references-de-production",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-11-29T18:25+01:00",
+   "themes": [],
+   "assets": [
+    "petrole"
+   ],
+   "score": 1,
+   "first_seen": "2026-11-29T23:41+01:00"
+  },
+  {
+   "id": "644091ca496d",
+   "title": "La justice israélienne va demander la peine de mort contre le meurtrier palestinien présumé d'un colon, une première",
+   "link": "https://www.latribune.fr/article/economie/international/1386311821491114/la-justice-israelienne-va-demander-la-peine-de-mort-contre-le-meurtrier-palestinien-presume-dun-colon-une-premiere",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-11-29T17:51+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-11-29T23:41+01:00"
+  },
+  {
+   "id": "4d032dc0f5b6",
+   "title": "US travelers face busy airports and foul weather as Thanksgiving weekend ends",
+   "link": "https://www.theguardian.com/us-news/2026/nov/29/thanksgiving-travel-weekend",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-11-29T17:39+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-11-29T23:41+01:00"
+  },
+  {
+   "id": "e76fb31b3e0a",
+   "title": "« Sans littérature et poésie, la politique perd la capacité de se dépasser » : conversation entre Dominique de Villepin et François-Henri Désérable",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/politique/presidentielle/36624758576455/sans-litterature-et-poesie-la-politique-perd-la-capacite-de-se-depasser-conversation-entre-dominique-de-villepin-et-francois-henri-deserable",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-11-29T17:15+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-11-29T23:41+01:00"
+  },
+  {
+   "id": "c985b6367571",
+   "title": "Margaret Atwood takes on trading titan in flap over ‘bird sushi’ radio tower",
+   "link": "https://www.ft.com/content/4b9127cc-6c87-433d-821e-54b307de681e?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-11-29T16:52+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-11-29T23:41+01:00"
+  },
+  {
+   "id": "beaad7ceabfc",
+   "title": "Manifestation contre les violences faites aux femmes : le collectif Nous vivrons, qui combat l’antisémitisme, porte plainte contre le service d’ordre de la CGT",
+   "link": "https://www.lemonde.fr/societe/article/2026/11/29/manifestation-contre-les-violences-faites-aux-femmes-le-collectif-nous-vivrons-porte-plainte-contre-le-service-d-ordre-de-la-cgt_6816357_3224.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-11-29T16:46+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-11-29T23:41+01:00"
+  },
+  {
+   "id": "ffc9529500e1",
+   "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
+   "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-11-29T16:45+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-11-29T23:41+01:00"
   },
   {
    "id": "d1f58cee5800",
@@ -1887,6 +1915,18 @@
    "first_seen": "2026-11-28T08:41+01:00"
   },
   {
+   "id": "89439e6919aa",
+   "title": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
+   "link": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-11-28T02:12+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-11-29T23:41+01:00"
+  },
+  {
    "id": "3b1d5c3b8f8f",
    "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
    "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
@@ -1921,278 +1961,6 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-11-28T16:32+01:00"
-  },
-  {
-   "id": "e4e826fdf41c",
-   "title": "The explosion of extreme wealth is the major problem of our time | Bernie Sanders",
-   "link": "https://www.theguardian.com/commentisfree/2026/nov/27/the-explosion-of-extreme-wealth-is-the-major-problem-of-our-time",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-11-27T23:10+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-28T16:32+01:00"
-  },
-  {
-   "id": "59456050efee",
-   "title": "OpenAI accuse Apple de vol de secrets et de pressions sur ses fournisseurs",
-   "link": "https://www.lemonde.fr/economie/article/2026/11/27/openai-accuse-apple-de-vol-de-secrets-et-de-pressions-sur-ses-fournisseurs_6815936_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-11-27T22:49+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-28T08:41+01:00"
-  },
-  {
-   "id": "fc0a8887bb2c",
-   "title": "Coming next year: Medicare Advantage plans without drug coverage for almost 640,000 people and fewer choices for the rest",
-   "link": "https://www.marketwatch.com/story/coming-next-year-medicare-advantage-plans-without-drug-coverage-for-almost-640-000-people-and-fewer-choices-for-the-rest-25242d69?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-11-27T20:55+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-27T22:40+01:00"
-  },
-  {
-   "id": "247b4b5ebc4d",
-   "title": "The warnings behind this week’s stock-market rally",
-   "link": "https://www.marketwatch.com/story/the-warnings-behind-this-weeks-stock-market-rally-86e5319c?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-11-27T19:40+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-27T22:40+01:00"
-  },
-  {
-   "id": "0eecb5debe4c",
-   "title": "Endurosat commande deux vols New Glenn à Blue Origin",
-   "link": "https://air-cosmos.latribune.fr/article/espace/25137236336232/endurosat-commande-deux-vols-new-glenn-a-blue-origin",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-11-27T19:40+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-27T22:40+01:00"
-  },
-  {
-   "id": "d471358e4c50",
-   "title": "Comment BYD a remporté la bataille entre constructeurs chinois pour racheter l’usine d’Ineos Automotive en Moselle",
-   "link": "https://www.lemonde.fr/economie/article/2026/11/27/comment-byd-a-remporte-la-bataille-entre-constructeurs-chinois-pour-racheter-l-usine-d-ineos-automotive-en-moselle_6815921_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-11-27T19:22+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-27T22:40+01:00"
-  },
-  {
-   "id": "8a6da2f85aad",
-   "title": "AI and the decryption nightmare",
-   "link": "https://www.ft.com/content/4114d053-de5e-46a5-8b46-758726abdcb7?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-11-27T19:18+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-27T22:40+01:00"
-  },
-  {
-   "id": "b1d7f499d7a6",
-   "title": "Can AI crack encryption?",
-   "link": "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-11-27T19:16+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-27T22:40+01:00"
-  },
-  {
-   "id": "3a568a3d5e92",
-   "title": "The Guardian view on AI and the Riemann hypothesis: a triumph of intelligence, a test of democracy | Editorial",
-   "link": "https://www.theguardian.com/commentisfree/2026/nov/27/the-guardian-view-on-ai-and-the-riemann-hypothesis-a-triumph-of-intelligence-a-test-of-democracy",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-11-27T19:07+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-27T22:40+01:00"
-  },
-  {
-   "id": "8080b58cb941",
-   "title": "Labour row over Rosebank deepens as dozens of MPs warn PM not to block oilfield",
-   "link": "https://www.theguardian.com/politics/2026/nov/27/rosebank-supporting-mps-warn-pm-blocking-the-oilfield-would-mean-lights-out-for-labour-in-scotland",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-11-27T18:39+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-27T22:40+01:00"
-  },
-  {
-   "id": "dd9cc9909f74",
-   "title": "Google told to halt Belgium datacentre construction over lack of planning permit",
-   "link": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-11-27T18:21+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-27T22:40+01:00"
-  },
-  {
-   "id": "c531ed7bcdc8",
-   "title": "Le patron d’Hemeria Nicolas Multan invité d’Air&Défense, en partenariat avec Air & Cosmos",
-   "link": "https://air-cosmos.latribune.fr/article/strategies/2351761895385514/le-patron-d-hemeria-nicolas-multan-invite-d-air-defense-en-partenariat-avec-air-cosmos",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-11-27T18:06+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-27T22:40+01:00"
-  },
-  {
-   "id": "e1c6498f7d33",
-   "title": "12 days of sardines and Croc charms: Are Advent calendars getting out of control?",
-   "link": "https://www.marketwatch.com/story/12-days-of-sardines-and-croc-charms-are-advent-calendars-getting-out-of-control-81f24548?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-11-27T18:04+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-27T22:40+01:00"
-  },
-  {
-   "id": "a306c047c641",
-   "title": "CAC 40 : En attendant la décision de S&amp;P sur la note de crédit de la France, le CAC 40 termine en hausse ce vendredi et reprend près de 3% sur la semaine",
-   "link": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-en-attendant-la-decision-de-sp-sur-la-note-de-credit-de-la-france-le-cac-40-termine-en-hausse-ce-vendredi-et-reprend-pres-de-3-sur-la-semaine-1174568.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-11-27T18:03+01:00",
-   "themes": [],
-   "assets": [
-    "cac 40"
-   ],
-   "score": 1,
-   "first_seen": "2026-11-27T22:40+01:00"
-  },
-  {
-   "id": "14272634769b",
-   "title": "Le groupe d’experts sur le smic s’inquiète de la « smicardisation » de la France",
-   "link": "https://www.lemonde.fr/politique/article/2026/11/27/le-groupe-d-experts-sur-le-smic-s-inquiete-de-la-smicardisation-du-pays_6815906_823448.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-11-27T18:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-27T22:40+01:00"
-  },
-  {
-   "id": "0aa7afa01fa7",
-   "title": "Recyclage des panneaux solaire : Rosi Alpes vise 5 000 tonnes en Isère et s’étend en Europe",
-   "link": "https://www.latribune.fr/article/climat/2232095056310614/recyclage-des-panneaux-solaire-rosi-alpes-vise-5-000-tonnes-en-isere-et-s-etend-en-europe",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-11-27T17:30+01:00",
-   "themes": [
-    "Budget & souverains"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-27T17:41+01:00"
-  },
-  {
-   "id": "be722ca0d5d6",
-   "title": "Will new energy fixes cost more in January?",
-   "link": "https://www.bbc.co.uk/news/videos/cwjd7y4jk581o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-11-27T17:05+01:00",
-   "themes": [],
-   "assets": [
-    "gas"
-   ],
-   "score": 1,
-   "first_seen": "2026-11-27T17:41+01:00"
-  },
-  {
-   "id": "121216c961cc",
-   "title": "Charles Ferguson, investisseur et actionnaire de Nvidia : « Jensen Huang est déconnecté de la réalité et son ego est totalement hors de contrôle »",
-   "link": "https://www.lemonde.fr/idees/article/2026/11/27/jensen-huang-le-pdg-de-nvidia-est-deconnecte-de-la-realite-et-son-ego-est-totalement-hors-de-controle_6815895_3232.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-11-27T17:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-27T17:41+01:00"
-  },
-  {
-   "id": "ffc9529500e1",
-   "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
-   "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-11-27T17:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-28T08:41+01:00"
-  },
-  {
-   "id": "1332e427ae01",
-   "title": "Thales confirme son statut de nouvel ogre de l’industrie française de défense en rachetant Lumibird",
-   "link": "https://www.lemonde.fr/economie/article/2026/11/27/thales-confirme-son-statut-de-nouvel-ogre-de-l-industrie-francaise-de-defense-en-rachetant-lumibird_6815892_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-11-27T16:45+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-27T17:41+01:00"
-  },
-  {
-   "id": "6c3765051a78",
-   "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
-   "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-11-27T16:45+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-27T22:40+01:00"
-  },
-  {
-   "id": "efbbbda791a1",
-   "title": "Tour Montparnasse : une « feuille de route » votée pour travailler à un nouveau projet de rénovation plus sobre ; de nombreuses incertitudes demeurent",
-   "link": "https://www.lemonde.fr/economie/article/2026/11/27/tour-montparnasse-une-feuille-de-route-votee-pour-travailler-a-un-nouveau-projet-de-renovation-plus-sobre-de-nombreuses-incertitudes-demeurent_6815891_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-11-27T16:44+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-27T17:41+01:00"
   }
  ],
  "errors": {},
