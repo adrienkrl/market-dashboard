@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T08:41+01:00",
+ "generated_at": "2026-11-29T16:34+01:00",
  "groups": [
   {
    "id": "policy",
@@ -60,16 +60,12 @@
    "show_bp": null,
    "restricted": null,
    "display": "fed_range",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "value": 4.0,
    "chg_1d": 0.0,
    "chg_1w": 0.0,
    "chg_ytd": 25.0,
    "spark": [
-    [
-     "2026-08-28",
-     3.75
-    ],
     [
      "2026-08-29",
      3.75
@@ -436,6 +432,10 @@
     ],
     [
      "2026-11-28",
+     4.0
+    ],
+    [
+     "2026-11-29",
      4.0
     ]
    ],
@@ -5676,7 +5676,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "16:34"
   },
   {
    "id": "usdjpy",
@@ -5967,7 +5967,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "16:34"
   },
   {
    "id": "gbpusd",
@@ -6262,7 +6262,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "16:34"
   },
   {
    "id": "eurgbp",
@@ -6553,7 +6553,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "16:34"
   },
   {
    "id": "usdchf",
@@ -6844,7 +6844,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "16:34"
   },
   {
    "id": "usdcny",
@@ -6860,9 +6860,9 @@
    "restricted": null,
    "display": null,
    "date": "2026-11-29",
-   "value": 6.6541,
-   "chg_1d": 0.14,
-   "chg_1w": -0.12,
+   "value": 6.6537,
+   "chg_1d": 0.13,
+   "chg_1w": -0.13,
    "chg_ytd": -4.89,
    "spark": [
     [
@@ -7139,11 +7139,11 @@
     ],
     [
      "2026-11-29",
-     6.6541
+     6.6537
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "16:34"
   },
   {
    "id": "dxy",
@@ -7430,7 +7430,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "16:34"
   },
   {
    "id": "spx",
@@ -7713,7 +7713,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "16:34"
   },
   {
    "id": "ndx",
@@ -7996,7 +7996,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "16:34"
   },
   {
    "id": "sx5e",
@@ -8287,7 +8287,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "16:34"
   },
   {
    "id": "cac",
@@ -8578,7 +8578,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "16:34"
   },
   {
    "id": "dax",
@@ -8869,7 +8869,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "16:34"
   },
   {
    "id": "ftse",
@@ -9156,7 +9156,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "16:34"
   },
   {
    "id": "nikkei",
@@ -9423,7 +9423,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "16:34"
   },
   {
    "id": "hsi",
@@ -9706,7 +9706,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "16:34"
   },
   {
    "id": "em",
@@ -9989,7 +9989,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "16:34"
   },
   {
    "id": "vix",
@@ -10280,7 +10280,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "16:34"
   },
   {
    "id": "vstoxx",
@@ -10571,7 +10571,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "16:34"
   },
   {
    "id": "us_ig",
@@ -10931,7 +10931,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "16:34"
   },
   {
    "id": "wti",
@@ -11218,7 +11218,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "16:34"
   },
   {
    "id": "ttf",
@@ -11505,7 +11505,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "16:34"
   },
   {
    "id": "gold",
@@ -11792,7 +11792,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "16:34"
   },
   {
    "id": "silver",
@@ -12079,7 +12079,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "16:34"
   },
   {
    "id": "copper",
@@ -12366,7 +12366,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "16:34"
   },
   {
    "id": "btc",
@@ -12382,10 +12382,10 @@
    "restricted": null,
    "display": null,
    "date": "2026-11-29",
-   "value": 59457.9,
-   "chg_1d": 0.23,
-   "chg_1w": -2.79,
-   "chg_ytd": -32.05,
+   "value": 59853.5,
+   "chg_1d": 0.9,
+   "chg_1w": -2.14,
+   "chg_ytd": -31.6,
    "spark": [
     [
      "2026-08-29",
@@ -12757,11 +12757,11 @@
     ],
     [
      "2026-11-29",
-     59457.9
+     59853.5
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "16:34"
   },
   {
    "id": "us_cpi",

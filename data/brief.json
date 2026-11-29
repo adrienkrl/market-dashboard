@@ -1,6 +1,6 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-11-29T08:42+01:00",
+"genere_le": "2026-11-29T16:34+01:00",
 "date": "2026-11-29",
 "jour": "dimanche",
 "drapeaux": {
@@ -13,7 +13,7 @@
 "id": "fed_upper",
 "groupe": "policy",
 "libelle": "Fed funds – borne haute",
-"date": "2026-11-28",
+"date": "2026-11-29",
 "valeur": "3,75 – 4,00 %",
 "var_1j": "+0 pb",
 "var_1sem": "+0 pb",
@@ -312,11 +312,11 @@
 "groupe": "fx",
 "libelle": "USD/CNY",
 "date": "2026-11-29",
-"valeur": "6,6541",
-"var_1j": "+0,14 %",
-"var_1sem": "-0,12 %",
+"valeur": "6,6537",
+"var_1j": "+0,13 %",
+"var_1sem": "-0,13 %",
 "var_ytd": "-4,89 %",
-"var_mois": "-0,10 %"
+"var_mois": "-0,11 %"
 },
 {
 "id": "dxy",
@@ -548,11 +548,11 @@
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
 "date": "2026-11-29",
-"valeur": "59 458",
-"var_1j": "+0,23 %",
-"var_1sem": "-2,79 %",
-"var_ytd": "-32,05 %",
-"var_mois": "-23,22 %"
+"valeur": "59 854",
+"var_1j": "+0,90 %",
+"var_1sem": "-2,14 %",
+"var_ytd": "-31,60 %",
+"var_mois": "-22,70 %"
 },
 {
 "id": "us_cpi",
@@ -804,71 +804,71 @@
 "heure": "2026-11-27T22:18+01:00"
 },
 {
-"id": "d7910a53402b",
-"titre": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-"source": "BCE – communiqués",
-"lien": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-"note": 3,
-"themes": [
-"Banque centrale"
-],
-"heure": "2026-11-27T15:00+01:00"
-},
-{
-"id": "ce395d6dd154",
-"titre": "Banks may pass on £1.5bn tax rise to customers, warns Bank of England chief",
+"id": "2b7c22231337",
+"titre": "‘Big bang’ reform of UK electricity prices needed to revive industry, firms say",
 "source": "The Guardian – business",
-"lien": "https://www.theguardian.com/business/2026/nov/27/bank-tax-rise-customers-bank-of-england-andrew-bailey",
+"lien": "https://www.theguardian.com/business/2026/nov/29/big-bang-reform-electricity-pricing-reindustrialisation-drive-uk-manufacturers",
 "note": 3,
 "themes": [
-"Banque centrale",
-"Marchés"
+"Inflation",
+"Emploi & croissance"
 ],
-"heure": "2026-11-27T11:10+01:00"
+"heure": "2026-11-29T15:00+01:00"
 },
 {
-"id": "d4ec3631a117",
-"titre": "ECB Consumer Expectations Survey results – October 2026",
-"source": "BCE – communiqués",
-"lien": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
-"note": 3,
-"themes": [
-"Banque centrale"
-],
-"heure": "2026-11-27T10:00+01:00"
-},
-{
-"id": "7ad7cc8e9af4",
-"titre": "Wake up. La chronique de Charles Consigny",
-"source": "La Tribune",
-"lien": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/60610333684841/wake-up-la-chronique-de-charles-consigny",
-"note": 2,
-"themes": [
-"Risque & crédit"
-],
-"heure": "2026-11-29T07:45+01:00"
-},
-{
-"id": "0dcef41fe7a9",
-"titre": "Help Neets into work or education to limit impact of shrinking population, experts say",
+"id": "c5cb967b5923",
+"titre": "This US small business hasn’t laid off anyone in over 75 years. Will AI break the streak? | Gene Marks",
 "source": "The Guardian – business",
-"lien": "https://www.theguardian.com/society/2026/nov/29/help-neets-into-work-or-education-to-limit-impact-of-shrinking-population-experts-say",
-"note": 2,
-"themes": [
-"Risque & crédit"
-],
-"heure": "2026-11-29T07:00+01:00"
-},
-{
-"id": "58ebb5fe7807",
-"titre": "AI disruption prompts US law firms to delay private equity deals",
-"source": "Financial Times",
-"lien": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
+"lien": "https://www.theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai",
 "note": 2,
 "themes": [
 "Marchés"
 ],
-"heure": "2026-11-29T06:01+01:00"
+"heure": "2026-11-29T16:00+01:00"
+},
+{
+"id": "231eb5d336c6",
+"titre": "A stock-market bottom could be forming — but the Fed remains a wild card",
+"source": "MarketWatch",
+"lien": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
+"note": 2,
+"themes": [
+"Banque centrale"
+],
+"heure": "2026-11-29T15:00+01:00"
+},
+{
+"id": "10497bda65e6",
+"titre": "Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says",
+"source": "The Guardian – business",
+"lien": "https://www.theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank",
+"note": 2,
+"themes": [
+"Emploi & croissance"
+],
+"heure": "2026-11-29T14:16+01:00"
+},
+{
+"id": "9bb079aa5385",
+"titre": "Le monde agricole cherche à peser dans les négociations entre distributeurs et industriels : « Nous voulons savoir qui nous ment le plus »",
+"source": "Le Monde – économie",
+"lien": "https://www.lemonde.fr/economie/article/2026/11/29/le-monde-agricole-cherche-a-peser-dans-les-negociations-entre-distributeurs-et-industriels-nous-voulons-savoir-qui-nous-ment-le-plus_6816341_3234.html",
+"note": 2,
+"themes": [
+"Marchés"
+],
+"heure": "2026-11-29T14:00+01:00"
+},
+{
+"id": "165274b9e7e5",
+"titre": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
+"source": "MarketWatch",
+"lien": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
+"note": 2,
+"themes": [
+"Marchés"
+],
+"heure": "2026-11-29T13:26+01:00"
 }
 ],
 "wraps_du_mois": [
@@ -882,5 +882,5 @@
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "0f8766abb1d7c758"
+"empreinte": "c6df17c04d465f28"
 }
