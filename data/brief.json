@@ -1,8 +1,8 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-11-29T23:41+01:00",
-"date": "2026-11-29",
-"jour": "dimanche",
+"genere_le": "2026-11-30T08:42+01:00",
+"date": "2026-11-30",
+"jour": "lundi",
 "drapeaux": {
 "rapport_mensuel_a_ecrire": false,
 "lendemain_reunion": [],
@@ -46,10 +46,10 @@
 "id": "boj_call",
 "groupe": "policy",
 "libelle": "BoJ – taux call JJ (cible de politique)",
-"date": "2026-11-25",
+"date": "2026-11-26",
 "valeur": "1,23 %",
 "var_1j": "+0 pb",
-"var_1sem": "+0 pb",
+"var_1sem": "-0 pb",
 "var_ytd": "+50 pb",
 "var_mois": "+0 pb"
 },
@@ -57,10 +57,10 @@
 "id": "estr",
 "groupe": "short",
 "libelle": "€STR",
-"date": "2026-11-26",
+"date": "2026-11-27",
 "valeur": "2,44 %",
-"var_1j": "+0 pb",
-"var_1sem": "+0 pb",
+"var_1j": "-0 pb",
+"var_1sem": "-0 pb",
 "var_ytd": "+52 pb",
 "var_mois": "+0 pb"
 },
@@ -172,10 +172,10 @@
 "id": "jp10y",
 "groupe": "govt",
 "libelle": "JGB 10 ans",
-"date": "2026-11-26",
-"valeur": "2,70 %",
-"var_1j": "-1 pb",
-"var_1sem": "-17 pb",
+"date": "2026-11-27",
+"valeur": "2,71 %",
+"var_1j": "+0 pb",
+"var_1sem": "-13 pb",
 "var_ytd": "+64 pb",
 "var_mois": "-11 pb"
 },
@@ -256,34 +256,34 @@
 "id": "eurusd",
 "groupe": "fx",
 "libelle": "EUR/USD",
-"date": "2026-11-29",
-"valeur": "1,0944",
-"var_1j": "-0,25 %",
-"var_1sem": "-0,23 %",
-"var_ytd": "-6,83 %",
-"var_mois": "-2,13 %"
+"date": "2026-11-30",
+"valeur": "1,0918",
+"var_1j": "-0,24 %",
+"var_1sem": "-0,49 %",
+"var_ytd": "-7,06 %",
+"var_mois": "-2,37 %"
 },
 {
 "id": "usdjpy",
 "groupe": "fx",
 "libelle": "USD/JPY",
-"date": "2026-11-29",
-"valeur": "159,47",
-"var_1j": "-0,03 %",
-"var_1sem": "-0,15 %",
-"var_ytd": "+1,95 %",
-"var_mois": "+1,05 %"
+"date": "2026-11-30",
+"valeur": "159,62",
+"var_1j": "+0,09 %",
+"var_1sem": "+0,43 %",
+"var_ytd": "+2,05 %",
+"var_mois": "+1,15 %"
 },
 {
 "id": "gbpusd",
 "groupe": "fx",
 "libelle": "GBP/USD",
-"date": "2026-11-29",
-"valeur": "1,3102",
-"var_1j": "-0,04 %",
-"var_1sem": "+0,15 %",
-"var_ytd": "-2,71 %",
-"var_mois": "-2,07 %"
+"date": "2026-11-30",
+"valeur": "1,3075",
+"var_1j": "-0,20 %",
+"var_1sem": "-0,15 %",
+"var_ytd": "-2,91 %",
+"var_mois": "-2,27 %"
 },
 {
 "id": "eurgbp",
@@ -300,34 +300,34 @@
 "id": "usdchf",
 "groupe": "fx",
 "libelle": "USD/CHF",
-"date": "2026-11-29",
-"valeur": "0,8354",
-"var_1j": "-0,03 %",
-"var_1sem": "-1,03 %",
-"var_ytd": "+5,52 %",
-"var_mois": "+1,43 %"
+"date": "2026-11-30",
+"valeur": "0,8387",
+"var_1j": "+0,40 %",
+"var_1sem": "-0,26 %",
+"var_ytd": "+5,94 %",
+"var_mois": "+1,83 %"
 },
 {
 "id": "usdcny",
 "groupe": "fx",
 "libelle": "USD/CNY",
-"date": "2026-11-29",
-"valeur": "6,6449",
-"var_1j": "+0,00 %",
-"var_1sem": "-0,26 %",
-"var_ytd": "-5,02 %",
-"var_mois": "-0,24 %"
+"date": "2026-11-30",
+"valeur": "6,6532",
+"var_1j": "+0,12 %",
+"var_1sem": "-0,36 %",
+"var_ytd": "-4,90 %",
+"var_mois": "-0,12 %"
 },
 {
 "id": "dxy",
 "groupe": "fx",
 "libelle": "Dollar Index (DXY)",
-"date": "2026-11-29",
-"valeur": "104,03",
-"var_1j": "+0,02 %",
-"var_1sem": "+0,22 %",
-"var_ytd": "+5,86 %",
-"var_mois": "+2,12 %"
+"date": "2026-11-30",
+"valeur": "104,19",
+"var_1j": "+0,15 %",
+"var_1sem": "-0,12 %",
+"var_ytd": "+6,02 %",
+"var_mois": "+2,27 %"
 },
 {
 "id": "spx",
@@ -399,23 +399,23 @@
 "id": "nikkei",
 "groupe": "equity",
 "libelle": "Nikkei 225",
-"date": "2026-11-27",
-"valeur": "58 711,10",
-"var_1j": "+2,11 %",
-"var_1sem": "+4,03 %",
-"var_ytd": "+16,63 %",
-"var_mois": "-7,23 %"
+"date": "2026-11-30",
+"valeur": "60 070,80",
+"var_1j": "+2,32 %",
+"var_1sem": "+6,44 %",
+"var_ytd": "+19,33 %",
+"var_mois": "-5,09 %"
 },
 {
 "id": "hsi",
 "groupe": "equity",
 "libelle": "Hang Seng",
-"date": "2026-11-27",
-"valeur": "22 694,80",
-"var_1j": "+2,11 %",
-"var_1sem": "+1,27 %",
-"var_ytd": "-11,45 %",
-"var_mois": "-2,57 %"
+"date": "2026-11-30",
+"valeur": "22 880,40",
+"var_1j": "+0,82 %",
+"var_1sem": "+2,22 %",
+"var_ytd": "-10,73 %",
+"var_mois": "-1,78 %"
 },
 {
 "id": "em",
@@ -481,78 +481,78 @@
 "id": "brent",
 "groupe": "commo",
 "libelle": "Brent ($/b)",
-"date": "2026-11-27",
-"valeur": "90,84",
-"var_1j": "-0,44 %",
-"var_1sem": "-1,87 %",
-"var_ytd": "+49,29 %",
-"var_mois": "-22,78 %"
+"date": "2026-11-30",
+"valeur": "91,54",
+"var_1j": "-4,09 %",
+"var_1sem": "+2,43 %",
+"var_ytd": "+50,44 %",
+"var_mois": "-22,19 %"
 },
 {
 "id": "wti",
 "groupe": "commo",
 "libelle": "WTI ($/b)",
-"date": "2026-11-27",
-"valeur": "83,08",
-"var_1j": "-1,85 %",
-"var_1sem": "-1,07 %",
-"var_ytd": "+44,69 %",
-"var_mois": "-20,21 %"
+"date": "2026-11-30",
+"valeur": "83,73",
+"var_1j": "+0,78 %",
+"var_1sem": "+4,44 %",
+"var_ytd": "+45,82 %",
+"var_mois": "-19,58 %"
 },
 {
 "id": "ttf",
 "groupe": "commo",
 "libelle": "Gaz TTF (€/MWh)",
-"date": "2026-11-27",
-"valeur": "83,00",
-"var_1j": "-5,19 %",
-"var_1sem": "-6,16 %",
-"var_ytd": "+194,75 %",
-"var_mois": "-20,14 %"
+"date": "2026-11-30",
+"valeur": "85,94",
+"var_1j": "+3,30 %",
+"var_1sem": "-4,22 %",
+"var_ytd": "+205,19 %",
+"var_mois": "-17,32 %"
 },
 {
 "id": "gold",
 "groupe": "commo",
 "libelle": "Or ($/oz)",
-"date": "2026-11-27",
-"valeur": "3 668,5",
-"var_1j": "+1,89 %",
-"var_1sem": "+4,36 %",
-"var_ytd": "-15,49 %",
-"var_mois": "-5,91 %"
+"date": "2026-11-30",
+"valeur": "3 689,1",
+"var_1j": "+1,36 %",
+"var_1sem": "+1,03 %",
+"var_ytd": "-15,02 %",
+"var_mois": "-5,38 %"
 },
 {
 "id": "silver",
 "groupe": "commo",
 "libelle": "Argent ($/oz)",
-"date": "2026-11-27",
-"valeur": "43,70",
-"var_1j": "+4,34 %",
-"var_1sem": "+6,50 %",
-"var_ytd": "-37,69 %",
-"var_mois": "-10,99 %"
+"date": "2026-11-30",
+"valeur": "44,45",
+"var_1j": "+2,96 %",
+"var_1sem": "+3,01 %",
+"var_ytd": "-36,63 %",
+"var_mois": "-9,48 %"
 },
 {
 "id": "copper",
 "groupe": "commo",
 "libelle": "Cuivre ($/lb)",
-"date": "2026-11-27",
-"valeur": "5,601",
-"var_1j": "+2,73 %",
-"var_1sem": "+2,25 %",
-"var_ytd": "-0,52 %",
-"var_mois": "-13,28 %"
+"date": "2026-11-30",
+"valeur": "5,627",
+"var_1j": "+1,98 %",
+"var_1sem": "-0,01 %",
+"var_ytd": "-0,06 %",
+"var_mois": "-12,88 %"
 },
 {
 "id": "btc",
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
-"date": "2026-11-29",
-"valeur": "59 317",
-"var_1j": "-0,01 %",
-"var_1sem": "-3,02 %",
-"var_ytd": "-32,22 %",
-"var_mois": "-23,40 %"
+"date": "2026-11-30",
+"valeur": "59 538",
+"var_1j": "-0,70 %",
+"var_1sem": "-2,73 %",
+"var_ytd": "-31,96 %",
+"var_mois": "-23,11 %"
 },
 {
 "id": "us_cpi",
@@ -681,22 +681,23 @@
 "precedent": "2,6 %"
 }
 ]
+},
+{
+"date": "2026-12-02",
+"heure_paris": "11:00",
+"evenement": "Chômage zone euro",
+"importance": 1,
+"consensus": "n.d.",
+"valeurs": [
+{
+"serie": "Chômage zone euro",
+"precedent": "6,5 %"
+}
+]
 }
 ],
 "publie_depuis_hier": [],
 "evenements_de_la_semaine": [
-{
-"date": "2026-11-23",
-"heure_paris": "19:00",
-"evenement": "Adjudication Trésor US – 2-Year Note",
-"importance": 1,
-"consensus": "n.d.",
-"rendement_precedent": "4,708 %",
-"rendement_servi": "4,700 %",
-"bid_to_cover": "2,65",
-"variation": "-0,8 pb",
-"note": "Montant offert : 69 Md$"
-},
 {
 "date": "2026-11-24",
 "heure_paris": "19:00",
@@ -752,6 +753,18 @@
 ],
 "top10_actualites": [
 {
+"id": "6a8f5f437645",
+"titre": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+"source": "CNBC – économie",
+"lien": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+"note": 4,
+"themes": [
+"Banque centrale",
+"Inflation"
+],
+"heure": "2026-11-30T07:43+01:00"
+},
+{
 "id": "cf446f8d7622",
 "titre": "La France, cancre de l’UE pour la croissance en 2027",
 "source": "La Tribune",
@@ -778,6 +791,29 @@
 "heure": "2026-11-28T16:00+01:00"
 },
 {
+"id": "b72f59c453e8",
+"titre": "Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)",
+"source": "Banque du Japon",
+"lien": "http://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm",
+"note": 3,
+"themes": [
+"Banque centrale"
+],
+"heure": "2026-11-30T02:05+01:00"
+},
+{
+"id": "bca5568a81fa",
+"titre": "Regulators seize United Fidelity Bank in biggest US bank failure since 2024",
+"source": "The Guardian – business",
+"lien": "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized",
+"note": 3,
+"themes": [
+"Banque centrale",
+"Budget & souverains"
+],
+"heure": "2026-11-29T21:53+01:00"
+},
+{
 "id": "2b7c22231337",
 "titre": "‘Big bang’ reform of UK electricity prices needed to revive industry, firms say",
 "source": "The Guardian – business",
@@ -790,77 +826,44 @@
 "heure": "2026-11-29T15:00+01:00"
 },
 {
-"id": "8d87e4485d16",
-"titre": "L’OPEP+, en proie à des divisions internes, reporte sa décision sur les quotas de production de pétrole",
-"source": "Le Monde – économie",
-"lien": "https://www.lemonde.fr/economie/article/2026/11/29/l-opep-en-proie-a-des-divisions-internes-reporte-sa-decision-sur-les-quotas-de-production-de-petrole_6816382_3234.html",
-"note": 2,
-"themes": [],
-"heure": "2026-11-29T20:11+01:00"
-},
-{
-"id": "e23336ee4e43",
-"titre": "The Guardian view on pharmacy closures in England: jeopardising plans for a neighbourhood health service | Editorial",
-"source": "The Guardian – business",
-"lien": "https://www.theguardian.com/commentisfree/2026/nov/29/the-guardian-view-on-pharmacy-closures-in-england-jeopardising-plans-for-a-neighbourhood-health-service",
-"note": 2,
-"themes": [
-"Budget & souverains"
-],
-"heure": "2026-11-29T18:30+01:00"
-},
-{
-"id": "18f5b67d1c84",
-"titre": "Thames Water creditors to offer UK government ‘golden share’ in rescue proposal",
-"source": "The Guardian – business",
-"lien": "https://www.theguardian.com/business/2026/nov/29/thames-water-creditors-offer-uk-government-golden-share-in-rescue-proposal",
-"note": 2,
-"themes": [
-"Budget & souverains"
-],
-"heure": "2026-11-29T18:18+01:00"
-},
-{
-"id": "33c86389050a",
-"titre": "US corn farmers’ push for ethanol ‘lifeline’ rankles oil refiners",
+"id": "27876bbcf1c8",
+"titre": "Tech stocks climb as South Korea readies $15bn backstop fund",
 "source": "Financial Times",
-"lien": "https://www.ft.com/content/1b1d3763-be97-4cd1-9766-53362d12d30c?syn-25a6b1a6=1",
-"note": 2,
-"themes": [],
-"heure": "2026-11-29T17:00+01:00"
-},
-{
-"id": "c5cb967b5923",
-"titre": "This US small business hasn’t laid off anyone in over 75 years. Will AI break the streak? | Gene Marks",
-"source": "The Guardian – business",
-"lien": "https://www.theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai",
+"lien": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
 "note": 2,
 "themes": [
 "Marchés"
 ],
-"heure": "2026-11-29T16:00+01:00"
+"heure": "2026-11-30T08:09+01:00"
 },
 {
-"id": "231eb5d336c6",
-"titre": "A stock-market bottom could be forming — but the Fed remains a wild card",
-"source": "MarketWatch",
-"lien": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
+"id": "48871c2dbc25",
+"titre": "British Gas told me I must pay £920 a month bill",
+"source": "The Guardian – business",
+"lien": "https://www.theguardian.com/money/2026/nov/30/british-gas-told-me-i-must-pay-920-a-month-bill",
+"note": 2,
+"themes": [],
+"heure": "2026-11-30T08:00+01:00"
+},
+{
+"id": "d3eb8060d330",
+"titre": "UK house prices forecast to hit 25-year low relative to incomes",
+"source": "The Guardian – business",
+"lien": "https://www.theguardian.com/money/2026/nov/30/uk-house-prices-forecast-to-hit-25-year-low-relative-to-incomes",
 "note": 2,
 "themes": [
 "Banque centrale"
 ],
-"heure": "2026-11-29T15:00+01:00"
+"heure": "2026-11-30T07:00+01:00"
 },
 {
-"id": "10497bda65e6",
-"titre": "Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says",
-"source": "The Guardian – business",
-"lien": "https://www.theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank",
+"id": "fd97b74110f2",
+"titre": "Gold industry calls for crackdown on $90bn illicit trade",
+"source": "Financial Times",
+"lien": "https://www.ft.com/content/3acfa994-06b6-48e8-89c1-d8986c321ed0?syn-25a6b1a6=1",
 "note": 2,
-"themes": [
-"Emploi & croissance"
-],
-"heure": "2026-11-29T14:16+01:00"
+"themes": [],
+"heure": "2026-11-30T06:00+01:00"
 }
 ],
 "wraps_du_mois": [
@@ -870,9 +873,9 @@
 "alertes_sources": {},
 "controles_du_mois": {
 "mois": "2026-11",
-"textes_controles": 24,
+"textes_controles": 26,
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "e3843e89df59964a"
+"empreinte": "86026646ebeec99c"
 }
