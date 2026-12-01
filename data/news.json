@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T08:42+01:00",
+ "updated_at": "2026-12-01T10:00+01:00",
  "keep_hours": 48,
  "items": [
   {
@@ -140,6 +140,21 @@
    "assets": [],
    "score": 3,
    "first_seen": "2026-11-29T16:34+01:00"
+  },
+  {
+   "id": "c61731ed0d40",
+   "title": "Trump qui démissionne, la France qui devient la nouvelle Silicon Valley et l&#039;inflation qui tombe à zéro... les prévisions extravagantes de Saxo Banque pour 2027",
+   "link": "https://www.tradingsat.com/actualites/marches-financiers/trump-qui-demissionne-la-france-qui-devient-la-nouvelle-silicon-valley-et-l-inflation-qui-tombe-a-zero-les-previsions-extravagantes-de-saxo-banque-pour-2027-1174665.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-01T09:31+01:00",
+   "themes": [
+    "Inflation",
+    "Marchés"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-01T10:00+01:00"
   },
   {
    "id": "564e9af5eb4d",
@@ -283,6 +298,21 @@
    "assets": [],
    "score": 2,
    "first_seen": "2026-12-01T08:42+01:00"
+  },
+  {
+   "id": "a3b27530f1e5",
+   "title": "Below-inflation public sector pay would be a 'disgrace', union says",
+   "link": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-01T05:33+01:00",
+   "themes": [
+    "Inflation",
+    "Budget & souverains"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-01T10:00+01:00"
   },
   {
    "id": "704239c5cf7b",
@@ -935,33 +965,66 @@
    "first_seen": "2026-11-29T16:34+01:00"
   },
   {
-   "id": "358987c6aef7",
-   "title": "Budget : le Sénat réduit de plusieurs milliards d’euros l’effort demandé aux collectivités locales",
-   "link": "https://www.latribune.fr/article/economie/finances-publiques/16993512073907/budget-le-senat-reduit-de-plusieurs-milliards-d-euros-l-effort-demande-aux-collectivites-locales",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-11-29T09:52+01:00",
-   "themes": [
-    "Emploi & croissance",
-    "Budget & souverains"
-   ],
+   "id": "ef792c179ca8",
+   "title": "South Korea exports more than double in November as chip shipments surge 265%",
+   "link": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
+   "source": "CNBC – économie",
+   "reliability": 2,
+   "published": "2026-12-01T09:27+01:00",
+   "themes": [],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-11-29T16:34+01:00"
+   "score": 1,
+   "first_seen": "2026-12-01T10:00+01:00"
   },
   {
-   "id": "b04ebc09d8f5",
-   "title": "Budget de la Sécurité sociale : près de 300 patrons appellent Emmanuel Macron à préserver l’intéressement des salariés",
-   "link": "https://www.lemonde.fr/economie-francaise/article/2026/11/29/budget-de-la-securite-sociale-pres-de-300-patrons-appellent-emmanuel-macron-a-preserver-l-interessement-des-salaries_6816324_1656968.html",
+   "id": "07f0699b4fe2",
+   "title": "Emmanuel Macron choisit le député Eric Bothorel pour prendre la présidence de l’Arcep, le régulateur des télécoms",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/01/emmanuel-macron-choisit-le-depute-eric-bothorel-pour-prendre-la-presidence-de-l-arcep-le-regulateur-des-telecoms_6817160_3234.html",
    "source": "Le Monde – économie",
    "reliability": 2,
-   "published": "2026-11-29T09:30+01:00",
+   "published": "2026-12-01T09:26+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-01T10:00+01:00"
+  },
+  {
+   "id": "244c8b3aacb2",
+   "title": "UK annual house price growth flatlines in weakest performance in nearly three years",
+   "link": "https://www.theguardian.com/money/2026/dec/01/uk-house-price-growth-mortgage-rates-nationwide",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-01T09:24+01:00",
    "themes": [
-    "Budget & souverains"
+    "Emploi & croissance"
    ],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-11-29T16:34+01:00"
+   "score": 1,
+   "first_seen": "2026-12-01T10:00+01:00"
+  },
+  {
+   "id": "eab8b4408ff4",
+   "title": "EN DIRECT, grève du 1ᵉʳ décembre : suivez les manifestations avec nos envoyés spéciaux à Paris, Lyon, Marseille, Toulouse et Lille",
+   "link": "https://www.lemonde.fr/societe/live/2026/12/01/en-direct-greve-du-1-decembre-suivez-les-manifestations-avec-nos-envoyes-speciaux-a-paris-lyon-marseille-toulouse-et-lille_6816914_3224.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-01T09:04+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-01T10:00+01:00"
+  },
+  {
+   "id": "de024eb44360",
+   "title": "SODEXO  : Trend is your friend !",
+   "link": "https://www.tradingsat.com/sodexo-FR0000121220/conseils/sodexo-trend-is-your-friend-1174681.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-01T09:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-01T10:00+01:00"
   },
   {
    "id": "280ddbd911ef",
@@ -1398,6 +1461,18 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-01T08:42+01:00"
+  },
+  {
+   "id": "bcd6fed14d02",
+   "title": "Italian court fines Netflix over movie joke about Michelangelo’s David’s penis",
+   "link": "https://www.theguardian.com/world/2026/nov/30/netflix-italian-court-michelangelo-joke",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-11-30T20:45+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-01T10:00+01:00"
   },
   {
    "id": "8573d869acc0",
@@ -2830,42 +2905,6 @@
    "source": "La Tribune",
    "reliability": 1,
    "published": "2026-11-29T10:15+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-29T16:34+01:00"
-  },
-  {
-   "id": "7e74daf136ae",
-   "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-   "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-11-29T09:54+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-29T16:34+01:00"
-  },
-  {
-   "id": "5f12196fd415",
-   "title": "Le Pen, Mélenchon, « mise sous tutelle »... Comment Sarkozy voit 2027",
-   "link": "https://www.latribune.fr/article/la-tribune-dimanche/politique/14233314251359/le-pen-melenchon-mise-sous-tutelle-comment-sarkozy-voit-2027",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-11-29T09:45+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-11-29T16:34+01:00"
-  },
-  {
-   "id": "80876cf597d8",
-   "title": "L’Australie pacifique, et pas si naïve. La chronique de François Clemenceau",
-   "link": "https://www.latribune.fr/article/la-tribune-dimanche/dans-le-monde/23672773937469/l-australie-pacifique-et-pas-si-naive-la-chronique-de-francois-clemenceau",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-11-29T09:01+01:00",
    "themes": [],
    "assets": [],
    "score": 1,

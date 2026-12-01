@@ -1,6 +1,6 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-12-01T08:42+01:00",
+"genere_le": "2026-12-01T10:00+01:00",
 "date": "2026-12-01",
 "jour": "mardi",
 "drapeaux": {
@@ -257,77 +257,77 @@
 "groupe": "fx",
 "libelle": "EUR/USD",
 "date": "2026-12-01",
-"valeur": "1,0906",
-"var_1j": "-0,25 %",
-"var_1sem": "-0,02 %",
-"var_ytd": "-7,16 %",
-"var_mois": "-0,25 %"
+"valeur": "1,0919",
+"var_1j": "-0,13 %",
+"var_1sem": "+0,10 %",
+"var_ytd": "-7,05 %",
+"var_mois": "-0,13 %"
 },
 {
 "id": "usdjpy",
 "groupe": "fx",
 "libelle": "USD/JPY",
 "date": "2026-12-01",
-"valeur": "159,84",
-"var_1j": "+0,18 %",
-"var_1sem": "+0,52 %",
-"var_ytd": "+2,19 %",
-"var_mois": "+0,18 %"
+"valeur": "159,75",
+"var_1j": "+0,12 %",
+"var_1sem": "+0,46 %",
+"var_ytd": "+2,13 %",
+"var_mois": "+0,12 %"
 },
 {
 "id": "gbpusd",
 "groupe": "fx",
 "libelle": "GBP/USD",
 "date": "2026-12-01",
-"valeur": "1,3059",
-"var_1j": "-0,29 %",
-"var_1sem": "+0,18 %",
-"var_ytd": "-3,03 %",
-"var_mois": "-0,29 %"
+"valeur": "1,3076",
+"var_1j": "-0,15 %",
+"var_1sem": "+0,32 %",
+"var_ytd": "-2,90 %",
+"var_mois": "-0,15 %"
 },
 {
 "id": "eurgbp",
 "groupe": "fx",
 "libelle": "EUR/GBP",
 "date": "2026-12-01",
-"valeur": "0,8349",
-"var_1j": "+0,01 %",
-"var_1sem": "-0,23 %",
-"var_ytd": "-4,28 %",
-"var_mois": "+0,01 %"
+"valeur": "0,8348",
+"var_1j": "+0,00 %",
+"var_1sem": "-0,24 %",
+"var_ytd": "-4,29 %",
+"var_mois": "+0,00 %"
 },
 {
 "id": "usdchf",
 "groupe": "fx",
 "libelle": "USD/CHF",
 "date": "2026-12-01",
-"valeur": "0,8398",
-"var_1j": "+0,39 %",
-"var_1sem": "-0,19 %",
-"var_ytd": "+6,08 %",
-"var_mois": "+0,39 %"
+"valeur": "0,8389",
+"var_1j": "+0,27 %",
+"var_1sem": "-0,31 %",
+"var_ytd": "+5,96 %",
+"var_mois": "+0,27 %"
 },
 {
 "id": "usdcny",
 "groupe": "fx",
 "libelle": "USD/CNY",
 "date": "2026-12-01",
-"valeur": "6,6520",
-"var_1j": "-0,18 %",
-"var_1sem": "-0,18 %",
-"var_ytd": "-4,92 %",
-"var_mois": "-0,18 %"
+"valeur": "6,6551",
+"var_1j": "-0,13 %",
+"var_1sem": "-0,14 %",
+"var_ytd": "-4,87 %",
+"var_mois": "-0,13 %"
 },
 {
 "id": "dxy",
 "groupe": "fx",
 "libelle": "Dollar Index (DXY)",
 "date": "2026-12-01",
-"valeur": "104,33",
-"var_1j": "-0,06 %",
-"var_1sem": "+0,50 %",
-"var_ytd": "+6,15 %",
-"var_mois": "-0,06 %"
+"valeur": "104,20",
+"var_1j": "-0,18 %",
+"var_1sem": "+0,38 %",
+"var_ytd": "+6,02 %",
+"var_mois": "-0,18 %"
 },
 {
 "id": "spx",
@@ -355,45 +355,45 @@
 "id": "sx5e",
 "groupe": "equity",
 "libelle": "Euro Stoxx 50",
-"date": "2026-11-30",
-"valeur": "6 092,09",
-"var_1j": "+0,05 %",
-"var_1sem": "+0,29 %",
-"var_ytd": "+5,10 %",
-"var_mois": "+0,00 %"
+"date": "2026-12-01",
+"valeur": "6 113,75",
+"var_1j": "+0,36 %",
+"var_1sem": "+1,83 %",
+"var_ytd": "+5,48 %",
+"var_mois": "+0,36 %"
 },
 {
 "id": "cac",
 "groupe": "equity",
 "libelle": "CAC 40",
-"date": "2026-11-30",
-"valeur": "8 150,11",
-"var_1j": "-0,07 %",
-"var_1sem": "+1,31 %",
-"var_ytd": "+0,01 %",
-"var_mois": "+0,00 %"
+"date": "2026-12-01",
+"valeur": "8 178,35",
+"var_1j": "+0,35 %",
+"var_1sem": "+1,71 %",
+"var_ytd": "+0,35 %",
+"var_mois": "+0,35 %"
 },
 {
 "id": "dax",
 "groupe": "equity",
 "libelle": "DAX",
-"date": "2026-11-30",
-"valeur": "25 373,70",
-"var_1j": "-0,27 %",
-"var_1sem": "+0,14 %",
-"var_ytd": "+3,61 %",
-"var_mois": "+0,00 %"
+"date": "2026-12-01",
+"valeur": "25 527,10",
+"var_1j": "+0,60 %",
+"var_1sem": "+2,04 %",
+"var_ytd": "+4,23 %",
+"var_mois": "+0,60 %"
 },
 {
 "id": "ftse",
 "groupe": "equity",
 "libelle": "FTSE 100",
-"date": "2026-11-30",
-"valeur": "10 695,20",
-"var_1j": "-0,03 %",
-"var_1sem": "+2,05 %",
-"var_ytd": "+7,69 %",
-"var_mois": "+0,00 %"
+"date": "2026-12-01",
+"valeur": "10 752,20",
+"var_1j": "+0,53 %",
+"var_1sem": "+2,72 %",
+"var_ytd": "+8,26 %",
+"var_mois": "+0,53 %"
 },
 {
 "id": "nikkei",
@@ -411,11 +411,11 @@
 "groupe": "equity",
 "libelle": "Hang Seng",
 "date": "2026-12-01",
-"valeur": "22 777,10",
-"var_1j": "-0,55 %",
-"var_1sem": "+2,51 %",
-"var_ytd": "-11,13 %",
-"var_mois": "-0,55 %"
+"valeur": "22 800,90",
+"var_1j": "-0,44 %",
+"var_1sem": "+2,62 %",
+"var_ytd": "-11,04 %",
+"var_mois": "-0,44 %"
 },
 {
 "id": "em",
@@ -432,12 +432,12 @@
 "id": "vix",
 "groupe": "vol",
 "libelle": "VIX",
-"date": "2026-11-30",
-"valeur": "21,96",
-"var_1j": "-7,77 %",
-"var_1sem": "-17,51 %",
-"var_ytd": "+46,89 %",
-"var_mois": "+0,00 %"
+"date": "2026-12-01",
+"valeur": "21,28",
+"var_1j": "-3,10 %",
+"var_1sem": "-19,27 %",
+"var_ytd": "+42,34 %",
+"var_mois": "-3,10 %"
 },
 {
 "id": "move",
@@ -482,22 +482,22 @@
 "groupe": "commo",
 "libelle": "Brent ($/b)",
 "date": "2026-12-01",
-"valeur": "89,68",
-"var_1j": "-6,25 %",
-"var_1sem": "-1,88 %",
-"var_ytd": "+47,38 %",
-"var_mois": "-6,25 %"
+"valeur": "89,18",
+"var_1j": "-6,77 %",
+"var_1sem": "-2,43 %",
+"var_ytd": "+46,56 %",
+"var_mois": "-6,77 %"
 },
 {
 "id": "wti",
 "groupe": "commo",
 "libelle": "WTI ($/b)",
 "date": "2026-12-01",
-"valeur": "84,12",
-"var_1j": "+2,09 %",
-"var_1sem": "+2,52 %",
-"var_ytd": "+46,50 %",
-"var_mois": "+2,09 %"
+"valeur": "83,52",
+"var_1j": "+1,36 %",
+"var_1sem": "+1,79 %",
+"var_ytd": "+45,45 %",
+"var_mois": "+1,36 %"
 },
 {
 "id": "ttf",
@@ -515,44 +515,44 @@
 "groupe": "commo",
 "libelle": "Or ($/oz)",
 "date": "2026-12-01",
-"valeur": "3 665,0",
-"var_1j": "-0,02 %",
-"var_1sem": "+2,89 %",
-"var_ytd": "-15,57 %",
-"var_mois": "-0,02 %"
+"valeur": "3 676,4",
+"var_1j": "+0,29 %",
+"var_1sem": "+3,21 %",
+"var_ytd": "-15,31 %",
+"var_mois": "+0,29 %"
 },
 {
 "id": "silver",
 "groupe": "commo",
 "libelle": "Argent ($/oz)",
 "date": "2026-12-01",
-"valeur": "43,74",
-"var_1j": "+1,93 %",
-"var_1sem": "+7,32 %",
-"var_ytd": "-37,63 %",
-"var_mois": "+1,93 %"
+"valeur": "44,13",
+"var_1j": "+2,84 %",
+"var_1sem": "+8,28 %",
+"var_ytd": "-37,07 %",
+"var_mois": "+2,84 %"
 },
 {
 "id": "copper",
 "groupe": "commo",
 "libelle": "Cuivre ($/lb)",
 "date": "2026-12-01",
-"valeur": "5,593",
-"var_1j": "+2,40 %",
-"var_1sem": "+4,30 %",
-"var_ytd": "-0,66 %",
-"var_mois": "+2,40 %"
+"valeur": "5,611",
+"var_1j": "+2,72 %",
+"var_1sem": "+4,62 %",
+"var_ytd": "-0,35 %",
+"var_mois": "+2,72 %"
 },
 {
 "id": "btc",
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
 "date": "2026-12-01",
-"valeur": "60 580",
-"var_1j": "+1,75 %",
-"var_1sem": "+1,39 %",
-"var_ytd": "-30,77 %",
-"var_mois": "+1,75 %"
+"valeur": "60 819",
+"var_1j": "+2,16 %",
+"var_1sem": "+1,79 %",
+"var_ytd": "-30,50 %",
+"var_mois": "+2,16 %"
 },
 {
 "id": "us_cpi",
@@ -863,13 +863,16 @@
 "heure": "2026-11-29T15:00+01:00"
 },
 {
-"id": "564e9af5eb4d",
-"titre": "CAC 40  : Reflux significatif du VIX, l&#039;indice de la peur",
+"id": "c61731ed0d40",
+"titre": "Trump qui démissionne, la France qui devient la nouvelle Silicon Valley et l&#039;inflation qui tombe à zéro... les prévisions extravagantes de Saxo Banque pour 2027",
 "source": "BFM Bourse",
-"lien": "https://www.tradingsat.com/cac-40-FR0003500008/conseils/cac-40-reflux-significatif-du-vix-l-indice-de-la-peur-1174674.html",
+"lien": "https://www.tradingsat.com/actualites/marches-financiers/trump-qui-demissionne-la-france-qui-devient-la-nouvelle-silicon-valley-et-l-inflation-qui-tombe-a-zero-les-previsions-extravagantes-de-saxo-banque-pour-2027-1174665.html",
 "note": 2,
-"themes": [],
-"heure": "2026-12-01T08:30+01:00"
+"themes": [
+"Inflation",
+"Marchés"
+],
+"heure": "2026-12-01T09:31+01:00"
 }
 ],
 "wraps_du_mois": [
@@ -883,5 +886,5 @@
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "a8f213288078aa06"
+"empreinte": "96994a010ac19643"
 }
