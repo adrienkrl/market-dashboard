@@ -1,26 +1,7 @@
 {
- "refreshed_at": "2026-11-30T08:42+01:00",
- "updated_at": "2026-11-30T20:14+01:00",
+ "refreshed_at": "2026-12-01T08:42+01:00",
+ "updated_at": "2026-12-01T08:42+01:00",
  "events": [
-  {
-   "id": "ust-91282CRY9-2026-11-23",
-   "kind": "auction",
-   "cusip": "91282CRY9",
-   "sec_type": "Note",
-   "term": "2-Year",
-   "label": "Adjudication Trésor US – 2-Year Note",
-   "stars": 1,
-   "date": "2026-11-23",
-   "time_paris": "2026-11-23T19:00+01:00",
-   "note": "Montant offert : 69 Md$",
-   "source": "TreasuryDirect",
-   "url": "https://www.treasurydirect.gov/auctions/upcoming/",
-   "previous": 4.708,
-   "previous_date": "2026-10-26",
-   "actual": 4.7,
-   "bid_to_cover": 2.65,
-   "change_bp": -0.8
-  },
   {
    "id": "ust-91282CRZ6-2026-11-24",
    "kind": "auction",
