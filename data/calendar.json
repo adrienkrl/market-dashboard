@@ -1,26 +1,7 @@
 {
- "refreshed_at": "2026-12-01T08:42+01:00",
- "updated_at": "2026-12-01T10:00+01:00",
+ "refreshed_at": "2026-12-02T08:43+01:00",
+ "updated_at": "2026-12-02T08:43+01:00",
  "events": [
-  {
-   "id": "ust-91282CRZ6-2026-11-24",
-   "kind": "auction",
-   "cusip": "91282CRZ6",
-   "sec_type": "Note",
-   "term": "5-Year",
-   "label": "Adjudication Trésor US – 5-Year Note",
-   "stars": 1,
-   "date": "2026-11-24",
-   "time_paris": "2026-11-24T19:00+01:00",
-   "note": "Montant offert : 70 Md$",
-   "source": "TreasuryDirect",
-   "url": "https://www.treasurydirect.gov/auctions/upcoming/",
-   "previous": 4.845,
-   "previous_date": "2026-10-27",
-   "actual": 4.719,
-   "bid_to_cover": 2.37,
-   "change_bp": -12.6
-  },
   {
    "id": "pce-2026-11-25",
    "kind": "macro",
@@ -99,13 +80,19 @@
      "label": "HICP zone euro (a/a)",
      "unit": "%",
      "previous": 4.0,
-     "previous_period": "2026-10-01"
+     "previous_period": "2026-10-01",
+     "actual": 3.7,
+     "period": "2026-11-01",
+     "surprise_vs_prev": -0.3
     },
     "ea_core": {
      "label": "HICP core zone euro (a/a)",
      "unit": "%",
      "previous": 2.6,
-     "previous_period": "2026-10-01"
+     "previous_period": "2026-10-01",
+     "actual": 2.4,
+     "period": "2026-11-01",
+     "surprise_vs_prev": -0.2
     }
    }
   },
@@ -271,6 +258,18 @@
    "note": null,
    "source": "TreasuryDirect",
    "url": "https://www.treasurydirect.gov/auctions/upcoming/"
+  },
+  {
+   "id": "us_retail-2026-12-16",
+   "kind": "macro",
+   "label": "Ventes au détail US",
+   "stars": 2,
+   "date": "2026-12-16",
+   "time_paris": "2026-12-16T14:30+01:00",
+   "series": null,
+   "series2": null,
+   "source": "FRED – calendrier des publications",
+   "url": "https://fred.stlouisfed.org/release?rid=9"
   }
  ],
  "warnings": [],
