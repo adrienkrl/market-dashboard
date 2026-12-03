@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T08:42+01:00",
+ "updated_at": "2026-12-03T10:04+01:00",
  "keep_hours": 48,
  "items": [
   {
@@ -232,6 +232,22 @@
    "assets": [],
    "score": 3,
    "first_seen": "2026-12-02T08:43+01:00"
+  },
+  {
+   "id": "195cac2c7272",
+   "title": "Asian shares rise after FTSE 100 hits record high; US tech giants urge switch to advanced encryption – business live",
+   "link": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-03T09:48+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [
+    "ftse"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-03T10:04+01:00"
   },
   {
    "id": "ba1b7923a5c3",
@@ -1145,31 +1161,52 @@
    "first_seen": "2026-12-02T08:43+01:00"
   },
   {
-   "id": "c61731ed0d40",
-   "title": "Trump qui démissionne, la France qui devient la nouvelle Silicon Valley et l&#039;inflation qui tombe à zéro... les prévisions extravagantes de Saxo Banque pour 2027",
-   "link": "https://www.tradingsat.com/actualites/marches-financiers/trump-qui-demissionne-la-france-qui-devient-la-nouvelle-silicon-valley-et-l-inflation-qui-tombe-a-zero-les-previsions-extravagantes-de-saxo-banque-pour-2027-1174665.html",
+   "id": "828b3bd18766",
+   "title": "Point recommandations des analystes: L&#039;Oréal, Getlink, Eiffage, Gecina, Goldman Sachs, Klépierre, Ipsen, Schneider Electric",
+   "link": "https://www.tradingsat.com/actualites/avis-brokers/point-recommandations-des-analystes-l-oreal-getlink-eiffage-gecina-goldman-sachs-klepierre-ipsen-schneider-electric-1174890.html",
    "source": "BFM Bourse",
    "reliability": 1,
-   "published": "2026-12-01T09:31+01:00",
-   "themes": [
-    "Inflation",
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-01T10:00+01:00"
-  },
-  {
-   "id": "d8e25340424e",
-   "title": "Piero Cipollone: Interview with The Banker",
-   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
-   "source": "BCE – communiqués",
-   "reliability": 3,
-   "published": "2026-12-01T09:00+01:00",
+   "published": "2026-12-03T09:39+01:00",
    "themes": [],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-03T08:42+01:00"
+   "score": 1,
+   "first_seen": "2026-12-03T10:04+01:00"
+  },
+  {
+   "id": "ced92de14213",
+   "title": "Thames Water reports rise in serious pollution as heatwaves hit profits",
+   "link": "https://www.theguardian.com/business/2026/dec/03/thames-water-pollution-heatwaves-profits",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-03T09:26+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-03T10:04+01:00"
+  },
+  {
+   "id": "e79e1d658c73",
+   "title": "Tech companies issue urgent call for advanced security over AI threat",
+   "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-03T09:15+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-03T10:04+01:00"
+  },
+  {
+   "id": "09a971f10988",
+   "title": "VETOQUINOL  : Nouveau relèvement du stop loss et de l&#039;objectif de cours",
+   "link": "https://www.tradingsat.com/vetoquinol-FR0004186856/conseils/vetoquinol-nouveau-relevement-du-stop-loss-et-de-l-objectif-de-cours-1174884.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-03T09:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-03T10:04+01:00"
   },
   {
    "id": "d7235bd8b817",
@@ -2064,6 +2101,20 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-03T08:42+01:00"
+  },
+  {
+   "id": "48468cbce12e",
+   "title": "CAC 40 : L’indice parisien a ouvert la séance en hausse de +0.38%",
+   "link": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-lindice-parisien-a-ouvert-la-seance-en-hausse-de-038-1174791.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-02T09:00+01:00",
+   "themes": [],
+   "assets": [
+    "cac 40"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-03T10:04+01:00"
   },
   {
    "id": "f1dd3b2bf696",
@@ -3002,118 +3053,6 @@
    "published": "2026-12-01T11:22+01:00",
    "themes": [],
    "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-03T08:42+01:00"
-  },
-  {
-   "id": "a29ae4f48e81",
-   "title": "Point recommandations des analystes: Stellantis, Dassault Systèmes, Air France-KLM, Kering",
-   "link": "https://www.tradingsat.com/actualites/avis-brokers/point-recommandations-des-analystes-stellantis-dassault-systemes-air-france-klm-kering-1174696.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-01T10:04+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-02T08:43+01:00"
-  },
-  {
-   "id": "0cc2de195dc9",
-   "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
-   "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-01T09:40+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-02T08:43+01:00"
-  },
-  {
-   "id": "ef792c179ca8",
-   "title": "South Korea exports more than double in November as chip shipments surge 265%",
-   "link": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
-   "source": "CNBC – économie",
-   "reliability": 2,
-   "published": "2026-12-01T09:27+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-01T10:00+01:00"
-  },
-  {
-   "id": "07f0699b4fe2",
-   "title": "Emmanuel Macron choisit le député Eric Bothorel pour prendre la présidence de l’Arcep, le régulateur des télécoms",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/01/emmanuel-macron-choisit-le-depute-eric-bothorel-pour-prendre-la-presidence-de-l-arcep-le-regulateur-des-telecoms_6817160_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-01T09:26+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-01T10:00+01:00"
-  },
-  {
-   "id": "244c8b3aacb2",
-   "title": "UK annual house price growth flatlines in weakest performance in nearly three years",
-   "link": "https://www.theguardian.com/money/2026/dec/01/uk-house-price-growth-mortgage-rates-nationwide",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-01T09:24+01:00",
-   "themes": [
-    "Emploi & croissance"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-01T10:00+01:00"
-  },
-  {
-   "id": "eab8b4408ff4",
-   "title": "EN DIRECT, grève du 1ᵉʳ décembre : suivez les manifestations avec nos envoyés spéciaux à Paris, Lyon, Marseille, Toulouse et Lille",
-   "link": "https://www.lemonde.fr/societe/live/2026/12/01/en-direct-greve-du-1-decembre-suivez-les-manifestations-avec-nos-envoyes-speciaux-a-paris-lyon-marseille-toulouse-et-lille_6816914_3224.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-01T09:04+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-01T10:00+01:00"
-  },
-  {
-   "id": "709269199ae0",
-   "title": "Cop31 was a failure, and a disaster for us in the global south. Britain can put things right | Mohamed Adow",
-   "link": "https://www.theguardian.com/commentisfree/2026/dec/01/cop-31-failure-andy-burnham-ed-miliband-labour-climate-crisis",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-01T09:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-02T08:43+01:00"
-  },
-  {
-   "id": "de024eb44360",
-   "title": "SODEXO  : Trend is your friend !",
-   "link": "https://www.tradingsat.com/sodexo-FR0000121220/conseils/sodexo-trend-is-your-friend-1174681.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-01T09:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-01T10:00+01:00"
-  },
-  {
-   "id": "9df0f38817c7",
-   "title": "CAC 40 : L’indice parisien a ouvert la séance en hausse de +0.68%",
-   "link": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-lindice-parisien-a-ouvert-la-seance-en-hausse-de-068-1174684.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-01T09:00+01:00",
-   "themes": [],
-   "assets": [
-    "cac 40"
-   ],
    "score": 1,
    "first_seen": "2026-12-03T08:42+01:00"
   }
