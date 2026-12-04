@@ -1,6 +1,6 @@
 {
- "refreshed_at": "2026-12-03T08:42+01:00",
- "updated_at": "2026-12-03T10:04+01:00",
+ "refreshed_at": "2026-12-04T08:42+01:00",
+ "updated_at": "2026-12-04T08:42+01:00",
  "events": [
   {
    "id": "ea_hicp_flash-2026-12-01",
@@ -125,7 +125,7 @@
    "stars": 1,
    "date": "2026-12-07",
    "time_paris": "2026-12-07T19:00+01:00",
-   "note": null,
+   "note": "Montant offert : 58 Md$",
    "source": "TreasuryDirect",
    "url": "https://www.treasurydirect.gov/auctions/upcoming/",
    "previous": 4.627,
@@ -136,14 +136,16 @@
    "kind": "auction",
    "cusip": "91282CRX1",
    "sec_type": "Note",
-   "term": "9-Year 11-Month",
+   "term": "10-Year",
    "label": "Adjudication Trésor US – 9-Year 11-Month Note",
-   "stars": 1,
+   "stars": 2,
    "date": "2026-12-08",
    "time_paris": "2026-12-08T19:00+01:00",
-   "note": null,
+   "note": "Montant offert : 39 Md$",
    "source": "TreasuryDirect",
-   "url": "https://www.treasurydirect.gov/auctions/upcoming/"
+   "url": "https://www.treasurydirect.gov/auctions/upcoming/",
+   "previous": 5.02,
+   "previous_date": "2026-11-10"
   },
   {
    "id": "fed-2026-12-09",
@@ -191,14 +193,16 @@
    "kind": "auction",
    "cusip": "912810UY2",
    "sec_type": "Bond",
-   "term": "29-Year 11-Month",
+   "term": "30-Year",
    "label": "Adjudication Trésor US – 29-Year 11-Month Bond",
-   "stars": 1,
+   "stars": 2,
    "date": "2026-12-10",
    "time_paris": "2026-12-10T19:00+01:00",
-   "note": null,
+   "note": "Montant offert : 22 Md$",
    "source": "TreasuryDirect",
-   "url": "https://www.treasurydirect.gov/auctions/upcoming/"
+   "url": "https://www.treasurydirect.gov/auctions/upcoming/",
+   "previous": 5.441,
+   "previous_date": "2026-11-12"
   },
   {
    "id": "us_retail-2026-12-16",
@@ -267,6 +271,19 @@
    "note": null,
    "previous": 2.5,
    "previous_low": null
+  },
+  {
+   "id": "boj-2026-12-18",
+   "kind": "cb",
+   "bank": "boj",
+   "label": "BoJ – décision de politique monétaire",
+   "stars": 2,
+   "date": "2026-12-18",
+   "time_paris": null,
+   "series": null,
+   "source": "Calendrier officiel",
+   "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+   "note": "Heure non fixe (en général fin de matinée à Tokyo, soit tôt le matin à Paris)."
   }
  ],
  "warnings": [],
