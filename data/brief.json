@@ -1,6 +1,6 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-12-05T08:41+01:00",
+"genere_le": "2026-12-05T16:39+01:00",
 "date": "2026-12-05",
 "jour": "samedi",
 "drapeaux": {
@@ -13,7 +13,7 @@
 "id": "fed_upper",
 "groupe": "policy",
 "libelle": "Fed funds – borne haute",
-"date": "2026-12-04",
+"date": "2026-12-05",
 "valeur": "3,75 – 4,00 %",
 "var_1j": "+0 pb",
 "var_1sem": "+0 pb",
@@ -548,11 +548,11 @@
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
 "date": "2026-12-05",
-"valeur": "44 792",
-"var_1j": "-1,25 %",
-"var_1sem": "-24,49 %",
-"var_ytd": "-48,81 %",
-"var_mois": "-24,77 %"
+"valeur": "42 400",
+"var_1j": "-6,52 %",
+"var_1sem": "-28,52 %",
+"var_ytd": "-51,55 %",
+"var_mois": "-28,78 %"
 },
 {
 "id": "us_cpi",
@@ -920,5 +920,5 @@
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "258fa4f7651ae1b5"
+"empreinte": "a100a52ef5b49927"
 }
