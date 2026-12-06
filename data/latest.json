@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T16:40+01:00",
+ "generated_at": "2026-12-06T23:47+01:00",
  "groups": [
   {
    "id": "policy",
@@ -1713,8 +1713,7 @@
      2.7874762
     ]
    ],
-   "status": "stale",
-   "reason": "Source en erreur, dernière valeur connue : source injoignable (HTTP 503)"
+   "status": "ok"
   },
   {
    "id": "us2y",
@@ -5389,20 +5388,12 @@
    "show_bp": null,
    "restricted": null,
    "display": null,
-   "date": "2026-12-04",
-   "value": 1.08131,
-   "chg_1d": -0.29,
-   "chg_1w": -1.45,
-   "chg_ytd": -7.95,
+   "date": "2026-12-06",
+   "value": 1.08225,
+   "chg_1d": 0.09,
+   "chg_1w": -1.11,
+   "chg_ytd": -7.87,
    "spark": [
-    [
-     "2026-09-03",
-     1.15853
-    ],
-    [
-     "2026-09-04",
-     1.16283
-    ],
     [
      "2026-09-07",
      1.1614
@@ -5666,10 +5657,14 @@
     [
      "2026-12-04",
      1.08131
+    ],
+    [
+     "2026-12-06",
+     1.08225
     ]
    ],
    "status": "ok",
-   "fetched_at": "16:40"
+   "fetched_at": "23:47"
   },
   {
    "id": "usdjpy",
@@ -5684,20 +5679,12 @@
    "show_bp": null,
    "restricted": null,
    "display": null,
-   "date": "2026-12-04",
-   "value": 160.935,
-   "chg_1d": 0.22,
-   "chg_1w": 1.04,
-   "chg_ytd": 2.89,
+   "date": "2026-12-06",
+   "value": 160.643,
+   "chg_1d": -0.18,
+   "chg_1w": 0.74,
+   "chg_ytd": 2.7,
    "spark": [
-    [
-     "2026-09-03",
-     158.923
-    ],
-    [
-     "2026-09-04",
-     155.66
-    ],
     [
      "2026-09-07",
      156.197
@@ -5965,10 +5952,14 @@
     [
      "2026-12-04",
      160.935
+    ],
+    [
+     "2026-12-06",
+     160.643
     ]
    ],
    "status": "ok",
-   "fetched_at": "16:40"
+   "fetched_at": "23:47"
   },
   {
    "id": "gbpusd",
@@ -5984,10 +5975,10 @@
    "restricted": null,
    "display": null,
    "date": "2026-12-06",
-   "value": 1.29877,
-   "chg_1d": 0.0,
-   "chg_1w": -0.87,
-   "chg_ytd": -3.56,
+   "value": 1.29816,
+   "chg_1d": -0.05,
+   "chg_1w": -0.92,
+   "chg_ytd": -3.61,
    "spark": [
     [
      "2026-09-07",
@@ -6267,11 +6258,11 @@
     ],
     [
      "2026-12-06",
-     1.29877
+     1.29816
     ]
    ],
    "status": "ok",
-   "fetched_at": "16:40"
+   "fetched_at": "23:47"
   },
   {
    "id": "eurgbp",
@@ -6286,20 +6277,12 @@
    "show_bp": null,
    "restricted": null,
    "display": null,
-   "date": "2026-12-04",
-   "value": 0.83391,
-   "chg_1d": 0.11,
-   "chg_1w": -0.36,
-   "chg_ytd": -4.39,
+   "date": "2026-12-06",
+   "value": 0.8335,
+   "chg_1d": -0.05,
+   "chg_1w": -0.1,
+   "chg_ytd": -4.44,
    "spark": [
-    [
-     "2026-09-03",
-     0.85918
-    ],
-    [
-     "2026-09-04",
-     0.85948
-    ],
     [
      "2026-09-07",
      0.85913
@@ -6563,10 +6546,14 @@
     [
      "2026-12-04",
      0.83391
+    ],
+    [
+     "2026-12-06",
+     0.8335
     ]
    ],
    "status": "ok",
-   "fetched_at": "16:40"
+   "fetched_at": "23:47"
   },
   {
    "id": "usdchf",
@@ -6581,20 +6568,12 @@
    "show_bp": null,
    "restricted": null,
    "display": null,
-   "date": "2026-12-04",
-   "value": 0.85286,
-   "chg_1d": 0.53,
-   "chg_1w": 2.2,
-   "chg_ytd": 7.73,
+   "date": "2026-12-06",
+   "value": 0.85146,
+   "chg_1d": -0.16,
+   "chg_1w": 1.92,
+   "chg_ytd": 7.55,
    "spark": [
-    [
-     "2026-09-03",
-     0.81298
-    ],
-    [
-     "2026-09-04",
-     0.80751
-    ],
     [
      "2026-09-07",
      0.80993
@@ -6862,10 +6841,14 @@
     [
      "2026-12-04",
      0.85286
+    ],
+    [
+     "2026-12-06",
+     0.85146
     ]
    ],
    "status": "ok",
-   "fetched_at": "16:40"
+   "fetched_at": "23:47"
   },
   {
    "id": "usdcny",
@@ -6881,10 +6864,10 @@
    "restricted": null,
    "display": null,
    "date": "2026-12-06",
-   "value": 6.6696,
-   "chg_1d": 0.22,
-   "chg_1w": 0.37,
-   "chg_ytd": -4.67,
+   "value": 6.6548,
+   "chg_1d": 0.0,
+   "chg_1w": 0.15,
+   "chg_ytd": -4.88,
    "spark": [
     [
      "2026-09-07",
@@ -7168,11 +7151,11 @@
     ],
     [
      "2026-12-06",
-     6.6696
+     6.6548
     ]
    ],
    "status": "ok",
-   "fetched_at": "16:40"
+   "fetched_at": "23:47"
   },
   {
    "id": "dxy",
@@ -7187,20 +7170,12 @@
    "show_bp": null,
    "restricted": null,
    "display": null,
-   "date": "2026-12-04",
-   "value": 104.9,
-   "chg_1d": -0.13,
-   "chg_1w": 0.86,
-   "chg_ytd": 6.74,
+   "date": "2026-12-06",
+   "value": 104.945,
+   "chg_1d": 0.04,
+   "chg_1w": 0.87,
+   "chg_ytd": 6.78,
    "spark": [
-    [
-     "2026-09-03",
-     99.0
-    ],
-    [
-     "2026-09-04",
-     99.16
-    ],
     [
      "2026-09-08",
      98.84
@@ -7460,10 +7435,14 @@
     [
      "2026-12-04",
      104.9
+    ],
+    [
+     "2026-12-06",
+     104.945
     ]
    ],
    "status": "ok",
-   "fetched_at": "16:40"
+   "fetched_at": "23:47"
   },
   {
    "id": "spx",
@@ -7746,7 +7725,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "16:40"
+   "fetched_at": "23:47"
   },
   {
    "id": "ndx",
@@ -8029,7 +8008,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "16:40"
+   "fetched_at": "23:47"
   },
   {
    "id": "sx5e",
@@ -8320,7 +8299,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "16:40"
+   "fetched_at": "23:47"
   },
   {
    "id": "cac",
@@ -8611,7 +8590,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "16:40"
+   "fetched_at": "23:47"
   },
   {
    "id": "dax",
@@ -8902,7 +8881,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "16:40"
+   "fetched_at": "23:47"
   },
   {
    "id": "ftse",
@@ -9193,7 +9172,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "16:40"
+   "fetched_at": "23:47"
   },
   {
    "id": "nikkei",
@@ -9460,7 +9439,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "16:40"
+   "fetched_at": "23:47"
   },
   {
    "id": "hsi",
@@ -9743,7 +9722,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "16:40"
+   "fetched_at": "23:47"
   },
   {
    "id": "em",
@@ -10026,7 +10005,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "16:40"
+   "fetched_at": "23:47"
   },
   {
    "id": "vix",
@@ -10317,7 +10296,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "16:40"
+   "fetched_at": "23:47"
   },
   {
    "id": "vstoxx",
@@ -10608,7 +10587,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "16:40"
+   "fetched_at": "23:47"
   },
   {
    "id": "us_ig",
@@ -10968,7 +10947,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "16:40"
+   "fetched_at": "23:47"
   },
   {
    "id": "wti",
@@ -11255,7 +11234,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "16:40"
+   "fetched_at": "23:47"
   },
   {
    "id": "ttf",
@@ -11542,7 +11521,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "16:40"
+   "fetched_at": "23:47"
   },
   {
    "id": "gold",
@@ -11829,7 +11808,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "16:40"
+   "fetched_at": "23:47"
   },
   {
    "id": "silver",
@@ -12116,7 +12095,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "16:40"
+   "fetched_at": "23:47"
   },
   {
    "id": "copper",
@@ -12403,7 +12382,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "16:40"
+   "fetched_at": "23:47"
   },
   {
    "id": "btc",
@@ -12419,10 +12398,10 @@
    "restricted": null,
    "display": null,
    "date": "2026-12-06",
-   "value": 46634.4,
-   "chg_1d": 8.41,
-   "chg_1w": -22.22,
-   "chg_ytd": -46.71,
+   "value": 45883.6,
+   "chg_1d": 6.66,
+   "chg_1w": -23.48,
+   "chg_ytd": -47.57,
    "spark": [
     [
      "2026-09-05",
@@ -12794,11 +12773,11 @@
     ],
     [
      "2026-12-06",
-     46634.4
+     45883.6
     ]
    ],
    "status": "ok",
-   "fetched_at": "16:40"
+   "fetched_at": "23:47"
   },
   {
    "id": "us_cpi",
@@ -13618,7 +13597,5 @@
    "reason": "Données propriétaires S&P Global / HCOB, non redistribuables gratuitement."
   }
  ],
- "errors": {
-  "euribor3m": "source injoignable (HTTP 503)"
- }
+ "errors": {}
 }

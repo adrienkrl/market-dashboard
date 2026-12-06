@@ -1,6 +1,6 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-12-06T16:40+01:00",
+"genere_le": "2026-12-06T23:48+01:00",
 "date": "2026-12-06",
 "jour": "dimanche",
 "drapeaux": {
@@ -82,8 +82,7 @@
 "date": "2026-11-01",
 "valeur": "2,79 %",
 "var_ytd": "+74 pb",
-"var_1mois": "+15 pb",
-"attention": "Source en erreur, dernière valeur connue : source injoignable (HTTP 503)"
+"var_1mois": "+15 pb"
 },
 {
 "id": "us2y",
@@ -257,78 +256,78 @@
 "id": "eurusd",
 "groupe": "fx",
 "libelle": "EUR/USD",
-"date": "2026-12-04",
-"valeur": "1,0813",
-"var_1j": "-0,29 %",
-"var_1sem": "-1,45 %",
-"var_ytd": "-7,95 %",
-"var_mois": "-1,10 %"
+"date": "2026-12-06",
+"valeur": "1,0822",
+"var_1j": "+0,09 %",
+"var_1sem": "-1,11 %",
+"var_ytd": "-7,87 %",
+"var_mois": "-1,01 %"
 },
 {
 "id": "usdjpy",
 "groupe": "fx",
 "libelle": "USD/JPY",
-"date": "2026-12-04",
-"valeur": "160,94",
-"var_1j": "+0,22 %",
-"var_1sem": "+1,04 %",
-"var_ytd": "+2,89 %",
-"var_mois": "+0,86 %"
+"date": "2026-12-06",
+"valeur": "160,64",
+"var_1j": "-0,18 %",
+"var_1sem": "+0,74 %",
+"var_ytd": "+2,70 %",
+"var_mois": "+0,68 %"
 },
 {
 "id": "gbpusd",
 "groupe": "fx",
 "libelle": "GBP/USD",
 "date": "2026-12-06",
-"valeur": "1,2988",
-"var_1j": "+0,00 %",
-"var_1sem": "-0,87 %",
-"var_ytd": "-3,56 %",
-"var_mois": "-0,83 %"
+"valeur": "1,2982",
+"var_1j": "-0,05 %",
+"var_1sem": "-0,92 %",
+"var_ytd": "-3,61 %",
+"var_mois": "-0,88 %"
 },
 {
 "id": "eurgbp",
 "groupe": "fx",
 "libelle": "EUR/GBP",
-"date": "2026-12-04",
-"valeur": "0,8339",
-"var_1j": "+0,11 %",
-"var_1sem": "-0,36 %",
-"var_ytd": "-4,39 %",
-"var_mois": "-0,11 %"
+"date": "2026-12-06",
+"valeur": "0,8335",
+"var_1j": "-0,05 %",
+"var_1sem": "-0,10 %",
+"var_ytd": "-4,44 %",
+"var_mois": "-0,15 %"
 },
 {
 "id": "usdchf",
 "groupe": "fx",
 "libelle": "USD/CHF",
-"date": "2026-12-04",
-"valeur": "0,8529",
-"var_1j": "+0,53 %",
-"var_1sem": "+2,20 %",
-"var_ytd": "+7,73 %",
-"var_mois": "+1,95 %"
+"date": "2026-12-06",
+"valeur": "0,8515",
+"var_1j": "-0,16 %",
+"var_1sem": "+1,92 %",
+"var_ytd": "+7,55 %",
+"var_mois": "+1,78 %"
 },
 {
 "id": "usdcny",
 "groupe": "fx",
 "libelle": "USD/CNY",
 "date": "2026-12-06",
-"valeur": "6,6696",
-"var_1j": "+0,22 %",
-"var_1sem": "+0,37 %",
-"var_ytd": "-4,67 %",
-"var_mois": "+0,08 %"
+"valeur": "6,6548",
+"var_1j": "+0,00 %",
+"var_1sem": "+0,15 %",
+"var_ytd": "-4,88 %",
+"var_mois": "-0,14 %"
 },
 {
 "id": "dxy",
 "groupe": "fx",
 "libelle": "Dollar Index (DXY)",
-"date": "2026-12-04",
-"valeur": "104,90",
-"var_1j": "-0,13 %",
-"var_1sem": "+0,86 %",
-"var_ytd": "+6,74 %",
-"var_mois": "+0,49 %"
+"date": "2026-12-06",
+"valeur": "104,94",
+"var_1j": "+0,04 %",
+"var_1sem": "+0,87 %",
+"var_ytd": "+6,78 %",
+"var_mois": "+0,53 %"
 },
 {
 "id": "spx",
@@ -549,11 +548,11 @@
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
 "date": "2026-12-06",
-"valeur": "46 634",
-"var_1j": "+8,41 %",
-"var_1sem": "-22,22 %",
-"var_ytd": "-46,71 %",
-"var_mois": "-21,67 %"
+"valeur": "45 884",
+"var_1j": "+6,66 %",
+"var_1sem": "-23,48 %",
+"var_ytd": "-47,57 %",
+"var_mois": "-22,93 %"
 },
 {
 "id": "us_cpi",
@@ -780,20 +779,6 @@
 "heure": "2026-12-06T12:40+01:00"
 },
 {
-"id": "b10d790294ac",
-"titre": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
-"source": "MarketWatch",
-"lien": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
-"note": 5,
-"themes": [
-"Banque centrale",
-"Emploi & croissance",
-"Risque & crédit",
-"Budget & souverains"
-],
-"heure": "2026-12-04T22:07+01:00"
-},
-{
 "id": "c1a6376c8955",
 "titre": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
 "source": "MarketWatch",
@@ -820,29 +805,16 @@
 "heure": "2026-12-06T14:00+01:00"
 },
 {
-"id": "f29af8c7d36a",
-"titre": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
-"source": "CNBC – marchés",
-"lien": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
-"note": 4,
+"id": "5388b32d8f4e",
+"titre": "The Guardian view on England’s housebuilding crisis: an opportunity to rethink how homes are provided | Editorial",
+"source": "The Guardian – business",
+"lien": "https://www.theguardian.com/commentisfree/2026/dec/06/the-guardian-view-on-englands-housebuilding-crisis-an-opportunity-to-rethink-how-homes-are-provided",
+"note": 3,
 "themes": [
 "Risque & crédit",
-"Marchés",
 "Budget & souverains"
 ],
-"heure": "2026-12-04T19:25+01:00"
-},
-{
-"id": "b1dbc236e7ba",
-"titre": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
-"source": "CNBC – économie",
-"lien": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-"note": 4,
-"themes": [
-"Banque centrale",
-"Emploi & croissance"
-],
-"heure": "2026-12-04T16:52+01:00"
+"heure": "2026-12-06T18:25+01:00"
 },
 {
 "id": "0726f17e1b0d",
@@ -880,30 +852,48 @@
 "heure": "2026-12-05T10:15+01:00"
 },
 {
-"id": "f80a28ec7453",
-"titre": "Nvidia stock tumbles as new AI concerns spook investors",
-"source": "Financial Times",
-"lien": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
-"note": 3,
+"id": "f659490afb82",
+"titre": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
+"source": "MarketWatch",
+"lien": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
+"note": 2,
 "themes": [
-"Emploi & croissance",
-"Marchés",
-"Budget & souverains"
+"Marchés"
 ],
-"heure": "2026-12-04T22:51+01:00"
+"heure": "2026-12-06T18:32+01:00"
+},
+{
+"id": "346ad1bacab2",
+"titre": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
+"source": "The Guardian – business",
+"lien": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
+"note": 2,
+"themes": [
+"Marchés"
+],
+"heure": "2026-12-06T15:39+01:00"
+},
+{
+"id": "301b5efd175e",
+"titre": "Vol MH370 : les recherches vont reprendre pour retrouver le Boeing disparu, selon les familles de victimes",
+"source": "La Tribune",
+"lien": "https://www.latribune.fr/article/transports/44225669477535/vol-mh370-les-recherches-vont-reprendre-pour-retrouver-le-boeing-disparu-selon-les-familles-de-victimes",
+"note": 2,
+"themes": [
+"Banque centrale"
+],
+"heure": "2026-12-06T15:21+01:00"
 }
 ],
 "wraps_du_mois": [
 "content/wraps/2026-12-04.md"
 ],
-"alertes_sources": {
-"euribor3m": "source injoignable (HTTP 503)"
-},
+"alertes_sources": {},
 "controles_du_mois": {
 "mois": "2026-12",
 "textes_controles": 11,
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "8e908c24d6e87b5c"
+"empreinte": "6a94b713010a45f2"
 }
