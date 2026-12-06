@@ -1,6 +1,6 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-12-06T08:42+01:00",
+"genere_le": "2026-12-06T16:40+01:00",
 "date": "2026-12-06",
 "jour": "dimanche",
 "drapeaux": {
@@ -13,7 +13,7 @@
 "id": "fed_upper",
 "groupe": "policy",
 "libelle": "Fed funds – borne haute",
-"date": "2026-12-05",
+"date": "2026-12-06",
 "valeur": "3,75 – 4,00 %",
 "var_1j": "+0 pb",
 "var_1sem": "+0 pb",
@@ -82,7 +82,8 @@
 "date": "2026-11-01",
 "valeur": "2,79 %",
 "var_ytd": "+74 pb",
-"var_1mois": "+15 pb"
+"var_1mois": "+15 pb",
+"attention": "Source en erreur, dernière valeur connue : source injoignable (HTTP 503)"
 },
 {
 "id": "us2y",
@@ -312,7 +313,7 @@
 "groupe": "fx",
 "libelle": "USD/CNY",
 "date": "2026-12-06",
-"valeur": "6,6693",
+"valeur": "6,6696",
 "var_1j": "+0,22 %",
 "var_1sem": "+0,37 %",
 "var_ytd": "-4,67 %",
@@ -548,11 +549,11 @@
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
 "date": "2026-12-06",
-"valeur": "43 815",
-"var_1j": "+1,85 %",
-"var_1sem": "-26,93 %",
-"var_ytd": "-49,93 %",
-"var_mois": "-26,40 %"
+"valeur": "46 634",
+"var_1j": "+8,41 %",
+"var_1sem": "-22,22 %",
+"var_ytd": "-46,71 %",
+"var_mois": "-21,67 %"
 },
 {
 "id": "us_cpi",
@@ -765,6 +766,20 @@
 ],
 "top10_actualites": [
 {
+"id": "33187287746e",
+"titre": "« Cela va être très douloureux pour les gens lambda » : face à l'inflation, la Fed devrait relever ses taux d'intérêt",
+"source": "La Tribune",
+"lien": "https://www.latribune.fr/article/economie/international/18282131615324/cela-va-etre-tres-douloureux-pour-les-gens-lambda-face-a-linflation-la-fed-devrait-relever-ses-taux-dinteret",
+"note": 5,
+"themes": [
+"Banque centrale",
+"Inflation",
+"Emploi & croissance",
+"Risque & crédit"
+],
+"heure": "2026-12-06T12:40+01:00"
+},
+{
 "id": "b10d790294ac",
 "titre": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
 "source": "MarketWatch",
@@ -779,18 +794,30 @@
 "heure": "2026-12-04T22:07+01:00"
 },
 {
-"id": "10196f4d5359",
-"titre": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
-"source": "CNBC – économie",
-"lien": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
-"note": 5,
+"id": "c1a6376c8955",
+"titre": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
+"source": "MarketWatch",
+"lien": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
+"note": 4,
 "themes": [
+"Banque centrale",
 "Inflation",
-"Emploi & croissance",
-"Risque & crédit",
-"Budget & souverains"
+"Marchés"
 ],
-"heure": "2026-12-04T14:57+01:00"
+"heure": "2026-12-06T15:00+01:00"
+},
+{
+"id": "d66ce19891f3",
+"titre": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+"source": "MarketWatch",
+"lien": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
+"note": 4,
+"themes": [
+"Banque centrale",
+"Inflation",
+"Marchés"
+],
+"heure": "2026-12-06T14:00+01:00"
 },
 {
 "id": "f29af8c7d36a",
@@ -818,87 +845,65 @@
 "heure": "2026-12-04T16:52+01:00"
 },
 {
-"id": "547d7537da05",
-"titre": "UK’s FTSE 100 share index hits record high; US economy sheds jobs in November – business live",
-"source": "The Guardian – business",
-"lien": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
-"note": 4,
+"id": "0726f17e1b0d",
+"titre": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
+"source": "MarketWatch",
+"lien": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
+"note": 3,
 "themes": [
-"Risque & crédit",
+"Emploi & croissance",
 "Marchés"
 ],
-"heure": "2026-12-04T16:23+01:00"
+"heure": "2026-12-06T13:00+01:00"
 },
 {
-"id": "30e89647b2de",
-"titre": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-"source": "BBC Business",
-"lien": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-"note": 4,
+"id": "5be928994b14",
+"titre": "« Au lieu de réfléchir aux défauts de l’euro, on s’en prend aux fonctionnaires, aux pauvres et à la protection sociale »",
+"source": "Le Monde – économie",
+"lien": "https://www.lemonde.fr/idees/article/2026/12/06/au-lieu-de-reflechir-aux-defauts-de-l-euro-on-s-en-prend-aux-fonctionnaires-aux-pauvres-et-a-la-protection-sociale_6818801_3232.html",
+"note": 3,
 "themes": [
-"Événement clé",
-"Banque centrale"
+"Risque & crédit"
 ],
-"heure": "2026-12-04T15:59+01:00"
+"heure": "2026-12-06T12:00+01:00"
 },
 {
-"id": "b0ba67881691",
-"titre": "Bond yields are flashing the warning that preceded the 2008 crash and Japan’s real-estate bust, says Bank of America strategist",
-"source": "MarketWatch",
-"lien": "https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68?mod=mw_rss_topstories",
-"note": 4,
+"id": "f682e4ec1f88",
+"titre": "Patrick Artus : « C’est une double crise financière qu’il faut aujourd’hui redouter dans les pays de l’OCDE »",
+"source": "Le Monde – économie",
+"lien": "https://www.lemonde.fr/idees/article/2026/12/05/patrick-artus-c-est-une-double-crise-financiere-qu-il-faut-aujourd-hui-redouter-dans-les-pays-de-l-ocde_6818537_3232.html",
+"note": 3,
 "themes": [
-"Banque centrale",
 "Risque & crédit",
 "Budget & souverains"
 ],
-"heure": "2026-12-04T14:31+01:00"
+"heure": "2026-12-05T10:15+01:00"
 },
 {
-"id": "19a73cd60c57",
-"titre": "Trump says he received phone call from Warsh ahead of Fed meeting",
-"source": "CNBC – économie",
-"lien": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-"note": 4,
-"themes": [
-"Banque centrale",
-"Emploi & croissance"
-],
-"heure": "2026-12-04T14:25+01:00"
-},
-{
-"id": "1e601d858bdd",
-"titre": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
-"source": "The Guardian – business",
-"lien": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
-"note": 4,
+"id": "f80a28ec7453",
+"titre": "Nvidia stock tumbles as new AI concerns spook investors",
+"source": "Financial Times",
+"lien": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+"note": 3,
 "themes": [
 "Emploi & croissance",
-"Risque & crédit"
+"Marchés",
+"Budget & souverains"
 ],
-"heure": "2026-12-04T11:00+01:00"
-},
-{
-"id": "056bd101c536",
-"titre": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
-"source": "BCE – communiqués",
-"lien": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-"note": 4,
-"themes": [
-"Banque centrale"
-],
-"heure": "2026-12-04T09:15+01:00"
+"heure": "2026-12-04T22:51+01:00"
 }
 ],
 "wraps_du_mois": [
 "content/wraps/2026-12-04.md"
 ],
-"alertes_sources": {},
+"alertes_sources": {
+"euribor3m": "source injoignable (HTTP 503)"
+},
 "controles_du_mois": {
 "mois": "2026-12",
 "textes_controles": 11,
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "92945832a630559a"
+"empreinte": "8e908c24d6e87b5c"
 }
