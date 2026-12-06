@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T23:42+01:00",
+ "updated_at": "2026-12-06T08:41+01:00",
  "keep_hours": 48,
  "items": [
   {
@@ -116,6 +116,21 @@
    "first_seen": "2026-12-04T16:58+01:00"
   },
   {
+   "id": "19a73cd60c57",
+   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+   "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+   "source": "CNBC – économie",
+   "reliability": 2,
+   "published": "2026-12-04T14:25+01:00",
+   "themes": [
+    "Banque centrale",
+    "Emploi & croissance"
+   ],
+   "assets": [],
+   "score": 4,
+   "first_seen": "2026-12-06T08:41+01:00"
+  },
+  {
    "id": "1e601d858bdd",
    "title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
    "link": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
@@ -147,36 +162,6 @@
    "first_seen": "2026-12-04T16:58+01:00"
   },
   {
-   "id": "1378d28890b0",
-   "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-   "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-   "source": "CNBC – économie",
-   "reliability": 2,
-   "published": "2026-12-04T07:03+01:00",
-   "themes": [
-    "Banque centrale",
-    "Inflation"
-   ],
-   "assets": [],
-   "score": 4,
-   "first_seen": "2026-12-04T08:42+01:00"
-  },
-  {
-   "id": "19a73cd60c57",
-   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-   "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-   "source": "CNBC – économie",
-   "reliability": 2,
-   "published": "2026-12-03T23:50+01:00",
-   "themes": [
-    "Banque centrale",
-    "Emploi & croissance"
-   ],
-   "assets": [],
-   "score": 4,
-   "first_seen": "2026-12-04T08:42+01:00"
-  },
-  {
    "id": "f682e4ec1f88",
    "title": "Patrick Artus : « C’est une double crise financière qu’il faut aujourd’hui redouter dans les pays de l’OCDE »",
    "link": "https://www.lemonde.fr/idees/article/2026/12/05/patrick-artus-c-est-une-double-crise-financiere-qu-il-faut-aujourd-hui-redouter-dans-les-pays-de-l-ocde_6818537_3232.html",
@@ -190,6 +175,22 @@
    "assets": [],
    "score": 3,
    "first_seen": "2026-12-05T16:39+01:00"
+  },
+  {
+   "id": "f80a28ec7453",
+   "title": "Nvidia stock tumbles as new AI concerns spook investors",
+   "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-12-04T22:51+01:00",
+   "themes": [
+    "Emploi & croissance",
+    "Marchés",
+    "Budget & souverains"
+   ],
+   "assets": [],
+   "score": 3,
+   "first_seen": "2026-12-06T08:41+01:00"
   },
   {
    "id": "5c685d9e5389",
@@ -300,20 +301,79 @@
    "first_seen": "2026-12-04T16:58+01:00"
   },
   {
-   "id": "9e7ec3132327",
-   "title": "Gold has taken a turn for the weird",
-   "link": "https://www.ft.com/content/35452605-d1f0-4e60-893a-374b4399c4b7?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-04T06:00+01:00",
+   "id": "2b4d588e136d",
+   "title": "Nasdaq Composite : «Les investisseurs souhaitent de plus en plus accéder aux marchés américains en fonction de leur propre fuseau horaire»... Le Nasdaq est désormais ouvert 23 heures sur 24 en semaine",
+   "link": "https://www.tradingsat.com/nasdaq-composite-XC0009694271/actualites/nasdaq-composite-les-investisseurs-souhaitent-de-plus-en-plus-acceder-aux-marches-americains-en-fonction-de-leur-propre-fuseau-horaire-le-nasdaq-est-desormais-ouvert-23-heures-sur-24-en-semaine-1174663.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-06T07:00+01:00",
    "themes": [
-    "Banque centrale"
+    "Marchés"
    ],
    "assets": [
-    "gold"
+    "nasdaq"
    ],
-   "score": 3,
-   "first_seen": "2026-12-04T08:42+01:00"
+   "score": 2,
+   "first_seen": "2026-12-06T08:41+01:00"
+  },
+  {
+   "id": "d6a21afe4cc7",
+   "title": "Budget 2027 : Lecornu et le pari des 49.3",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/politique/37364912220125/budget-de-la-securite-sociale-pour-2027-lecornu-et-le-pari-des-49-3",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-06T06:45+01:00",
+   "themes": [
+    "Événement clé",
+    "Budget & souverains"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-06T08:41+01:00"
+  },
+  {
+   "id": "1231bac298d9",
+   "title": "Wall Street prepares to pull an all-nighter on stock trading",
+   "link": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-12-06T06:00+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [
+    "nasdaq"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-06T08:41+01:00"
+  },
+  {
+   "id": "edcea562ffc1",
+   "title": "How the US dollar’s ‘yield supremacy’ shook off the bears",
+   "link": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-12-06T06:00+01:00",
+   "themes": [
+    "Budget & souverains"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-06T08:41+01:00"
+  },
+  {
+   "id": "05348c9c64b0",
+   "title": "Do you need a back-up bank account? Why millions of people already have one",
+   "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-06T01:57+01:00",
+   "themes": [
+    "Budget & souverains"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-06T08:41+01:00"
   },
   {
    "id": "86bd66b86998",
@@ -342,6 +402,20 @@
    "assets": [],
    "score": 2,
    "first_seen": "2026-12-05T23:42+01:00"
+  },
+  {
+   "id": "3f0765d8b45b",
+   "title": "Bitcoin plunges below $42,000 on fears AI could crack its security",
+   "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-12-05T14:51+01:00",
+   "themes": [],
+   "assets": [
+    "bitcoin"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-06T08:41+01:00"
   },
   {
    "id": "26d1f1b1cef8",
@@ -454,6 +528,20 @@
    "assets": [],
    "score": 2,
    "first_seen": "2026-12-05T08:41+01:00"
+  },
+  {
+   "id": "e1748735de58",
+   "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+   "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-05T04:44+01:00",
+   "themes": [
+    "Événement clé"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-06T08:41+01:00"
   },
   {
    "id": "6a420ff0101d",
@@ -857,6 +945,20 @@
    "first_seen": "2026-12-04T16:58+01:00"
   },
   {
+   "id": "436042d15670",
+   "title": "Bitcoin hits two-year low over AI encryption fears",
+   "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-04T11:09+01:00",
+   "themes": [],
+   "assets": [
+    "bitcoin"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-06T08:41+01:00"
+  },
+  {
    "id": "ad3d5c22da6d",
    "title": "Europe’s quiet tech champions",
    "link": "https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261204~7d92320b0c.en.html",
@@ -913,191 +1015,260 @@
    "first_seen": "2026-12-04T16:58+01:00"
   },
   {
-   "id": "2d67fc8f51b7",
-   "title": "CAC 40  : Test d&#039;un seuil technique, le rapport NFP en catalyseur",
-   "link": "https://www.tradingsat.com/cac-40-FR0003500008/conseils/cac-40-test-d-un-seuil-technique-le-rapport-nfp-en-catalyseur-1174961.html",
-   "source": "BFM Bourse",
+   "id": "d1aa794b20b1",
+   "title": "OPINION. « Faire du sous-sol une priorité nationale », par Pierre Brossollet, Jean-Louis Borloo, Valérie Pécresse et Arnaud Montebourg",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/20982683535426/opinion-faire-du-sous-sol-une-priorite-nationale-par-pierre-brossollet-jean-louis-borloo-valerie-pecresse-et-arnaud-montebourg",
+   "source": "La Tribune",
    "reliability": 1,
-   "published": "2026-12-04T08:30+01:00",
-   "themes": [
-    "Emploi & croissance"
-   ],
-   "assets": [
-    "cac 40"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-04T08:42+01:00"
-  },
-  {
-   "id": "f80a28ec7453",
-   "title": "Wall Street set to open lower after new AI fears spook investors",
-   "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-04T08:01+01:00",
-   "themes": [
-    "Marchés"
-   ],
+   "published": "2026-12-06T08:15+01:00",
+   "themes": [],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-04T08:42+01:00"
+   "score": 1,
+   "first_seen": "2026-12-06T08:41+01:00"
   },
   {
-   "id": "5e05a5b1054c",
-   "title": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
-   "link": "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
-   "source": "Banque du Japon",
-   "reliability": 3,
-   "published": "2026-12-04T08:00+01:00",
-   "themes": [
-    "Inflation"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-04T08:42+01:00"
-  },
-  {
-   "id": "4cd0515ec95e",
-   "title": "With or without Rosebank, the UK needs to let the dream of being an oil nation go | Andy Beckett",
-   "link": "https://www.theguardian.com/commentisfree/2026/dec/04/rosebank-oil-nation-uk-economy-north-sea",
+   "id": "affd15aa9565",
+   "title": "‘Your TV Licence payment has failed’: the phishing scam posing as a renewal email",
+   "link": "https://www.theguardian.com/money/2026/dec/06/your-tv-licence-payment-has-failed-the-phishing-scam-posing-as-a-renewal-email",
    "source": "The Guardian – business",
    "reliability": 2,
-   "published": "2026-12-04T07:00+01:00",
+   "published": "2026-12-06T08:00+01:00",
    "themes": [],
-   "assets": [
-    "oil"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-04T08:42+01:00"
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-06T08:41+01:00"
   },
   {
-   "id": "436042d15670",
-   "title": "Bitcoin hits two-year low over AI encryption fears",
-   "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-04T06:45+01:00",
+   "id": "80f37e308574",
+   "title": "Le « big bang » de Braun-Pivet, le virage énergie de Le Pen, Attal à Kiev… Nos informations confidentielles",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/politique/42841243660923/le-big-bang-de-braun-pivet-le-virage-energie-de-le-pen-attal-a-kiev-nos-informations-confidentielles",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-06T08:00+01:00",
    "themes": [],
-   "assets": [
-    "bitcoin"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-04T08:42+01:00"
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-06T08:41+01:00"
   },
   {
-   "id": "3f0765d8b45b",
-   "title": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat",
-   "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-04T06:00+01:00",
+   "id": "838409624a05",
+   "title": "À quoi ressemblent les nouveaux vitraux de Notre-Dame qui seront dévoilés lundi ?",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/culture-lifestyle/gastronomie-sorties/3373722743446114/a-quoi-ressemblent-les-nouveaux-vitraux-de-notre-dame-qui-seront-devoiles-lundi",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-06T07:07+01:00",
    "themes": [],
-   "assets": [
-    "bitcoin"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-04T08:42+01:00"
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-06T08:41+01:00"
   },
   {
-   "id": "eb812078c62e",
-   "title": "Gold Fields goes against the commodity M&A rule book",
-   "link": "https://www.ft.com/content/9ddc4b05-6764-4531-ad43-59b526780e92?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-04T06:00+01:00",
-   "themes": [],
-   "assets": [
-    "gold"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-04T08:42+01:00"
-  },
-  {
-   "id": "8519b9326024",
-   "title": "Cop31 host Turkey leads push to sink shipping carbon levy",
-   "link": "https://www.theguardian.com/environment/2026/dec/04/turkey-global-shipping-carbon-levy",
+   "id": "cf94bc914c79",
+   "title": "Fortnum & Mason boss vows to double down on ‘absolutely critical’ diversity initiatives",
+   "link": "https://www.theguardian.com/business/2026/dec/06/fortnum-mason-boss-diversity-initiatives-equality-act-taskforce",
    "source": "The Guardian – business",
    "reliability": 2,
-   "published": "2026-12-04T06:00+01:00",
+   "published": "2026-12-06T07:00+01:00",
    "themes": [],
-   "assets": [
-    "gas"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-04T08:42+01:00"
-  },
-  {
-   "id": "22c1b12bff16",
-   "title": "Investir dans les résidences étudiantes, seniors ou les Ehpad, un placement risqué et qui peut s’avérer peu rentable",
-   "link": "https://www.lemonde.fr/argent/article/2026/12/04/investir-dans-les-residences-etudiantes-seniors-ou-les-ehpad-un-placement-risque-et-qui-peut-s-averer-peu-rentable_6818180_1657007.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-04T06:00+01:00",
-   "themes": [
-    "Marchés"
-   ],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-04T08:42+01:00"
+   "score": 1,
+   "first_seen": "2026-12-06T08:41+01:00"
   },
   {
-   "id": "dcd2e5c73f0a",
-   "title": "Anthropic data centre partner looks to raise $5bn in first post-IPO deal",
-   "link": "https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56?syn-25a6b1a6=1",
-   "source": "Financial Times",
+   "id": "2bdd4de40c49",
+   "title": "As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start | John Harris",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
+   "source": "The Guardian – business",
    "reliability": 2,
-   "published": "2026-12-04T05:00+01:00",
+   "published": "2026-12-06T07:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-06T08:41+01:00"
+  },
+  {
+   "id": "b9588db5e3eb",
+   "title": "« S’il passe sous la barre des 10 % à Noël, nous aurons un problème politique majeur »:  Raphaël Glucksmann, maintenant ou jamais",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/politique/56431953945353/s-il-passe-sous-la-barre-des-10-a-noel-nous-aurons-un-probleme-politique-majeur-raphael-glucksmann-maintenant-ou-jamais",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-06T07:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-06T08:41+01:00"
+  },
+  {
+   "id": "31d40b6967d7",
+   "title": "Sébastien Chenu : « Nous ne voterons pas ce budget, mais selon ce que le gouvernement y insérera, nous prendrons nos responsabilités pour la censure »",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/politique/3328831160454314/sebastien-chenu-nous-ne-voterons-pas-ce-budget-mais-selon-ce-que-le-gouvernement-y-inserera-nous-prendrons-nos-responsabilites-pour-la-censure",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-06T06:30+01:00",
    "themes": [
-    "Marchés",
     "Budget & souverains"
    ],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-04T08:42+01:00"
+   "score": 1,
+   "first_seen": "2026-12-06T08:41+01:00"
   },
   {
-   "id": "5b974ba72a0b",
-   "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
-   "link": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-04T03:34+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [
-    "nasdaq"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-04T08:42+01:00"
-  },
-  {
-   "id": "b9363b3d8cbe",
-   "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
-   "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-04T01:17+01:00",
+   "id": "e50b72176ea4",
+   "title": "Sarah Knafo, Éric Ciotti, Jean-François Copé... Le dilemme des alliances à droite de David Lisnard",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/politique/presidentielle/12639340753999/sarah-knafo-eric-ciotti-jean-francois-cope-le-dilemme-des-alliances-a-droite-de-david-lisnard",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-06T06:15+01:00",
    "themes": [],
-   "assets": [
-    "s&p 500"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-04T08:42+01:00"
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-06T08:41+01:00"
   },
   {
-   "id": "2ca44f8a706d",
-   "title": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
-   "link": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories",
-   "source": "MarketWatch",
+   "id": "f7ba2edefaa0",
+   "title": "Could Buffett have thrived in a post-American world?",
+   "link": "https://www.ft.com/content/b14e945f-e862-4751-a485-6bd7e7355a81?syn-25a6b1a6=1",
+   "source": "Financial Times",
    "reliability": 2,
-   "published": "2026-12-04T00:23+01:00",
+   "published": "2026-12-06T06:01+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-06T08:41+01:00"
+  },
+  {
+   "id": "e7df293e0c15",
+   "title": "Can France’s biggest private equity firm preserve its independence?",
+   "link": "https://www.ft.com/content/af7f4fc9-dbde-441d-b14c-77324cf3b2d0?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-12-06T06:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-06T08:41+01:00"
+  },
+  {
+   "id": "df0cc29d388f",
+   "title": "Why are Europe’s carmakers scrambling to scale back their operations?",
+   "link": "https://www.theguardian.com/business/2026/dec/06/why-are-europes-carmakers-scrambling-to-scale-back-their-operations",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-06T06:00+01:00",
    "themes": [
-    "Marchés"
+    "Risque & crédit"
    ],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-04T08:42+01:00"
+   "score": 1,
+   "first_seen": "2026-12-06T08:41+01:00"
+  },
+  {
+   "id": "5c79ce09e0b1",
+   "title": "Assurance-vie : les questions à se poser avant de déléguer la gestion de son contrat",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/06/assurance-vie-les-questions-a-se-poser-avant-de-deleguer-la-gestion-de-son-contrat_6818777_3234.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-06T06:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-06T08:41+01:00"
+  },
+  {
+   "id": "fb00aada5a2b",
+   "title": "Les enseignants « Kleenex bac + 8 », vacataires à l’université : « On finit par penser qu’il est normal d’être sous le seuil de pauvreté »",
+   "link": "https://www.lemonde.fr/campus/article/2026/12/06/les-enseignants-kleenex-bac-8-vacataires-a-l-universite-on-finit-par-penser-qu-il-est-normal-d-etre-sous-le-seuil-de-pauvrete_6818774_4401467.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-06T06:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-06T08:41+01:00"
+  },
+  {
+   "id": "b3f85bcd8f0d",
+   "title": "Attal, Philippe et Retailleau acceptent de débattre face aux parlementaires le 12 janvier, Lisnard temporise",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/politique/4914723202498/attal-philippe-et-retailleau-acceptent-de-debattre-face-aux-parlementaires-le-12-janvier-lisnard-temporise",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-06T06:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-06T08:41+01:00"
+  },
+  {
+   "id": "a519675cb395",
+   "title": "Entre Meloni et Le Pen, le dégel après des années de distance",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/politique/3359155571768614/entre-meloni-et-le-pen-le-degel-apres-des-annees-de-distance",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-06T05:40+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-06T08:41+01:00"
+  },
+  {
+   "id": "27c867a76626",
+   "title": "Singapore on the hunt for energy security deals",
+   "link": "https://www.ft.com/content/f871b662-ec4c-470f-9729-6d45dee76bd4?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-12-06T04:55+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-06T08:41+01:00"
+  },
+  {
+   "id": "fe0713bc49ad",
+   "title": "La désinformation, l’autre combat européen",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/dans-le-monde/48519742304161/la-desinformation-l-autre-combat-europeen",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-06T03:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-06T08:41+01:00"
+  },
+  {
+   "id": "1c007f48b52e",
+   "title": "British businessman released after 18 years’ imprisonment in Dubai",
+   "link": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-06T00:34+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-06T08:41+01:00"
+  },
+  {
+   "id": "de25524239b5",
+   "title": "Un « Canon français » sous protection rapprochée",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/politique/66982538500464/un-canon-francais-sous-protection-rapprochee",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-06T00:17+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-06T08:41+01:00"
+  },
+  {
+   "id": "a4aa7282f7b3",
+   "title": "David Lisnard, premier candidat algorithmique. L'édito de Bruno Jeudy",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/3258647492368814/david-lisnard-premier-candidat-algorithmique-ledito-de-bruno-jeudy",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-06T00:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-06T08:41+01:00"
   },
   {
    "id": "f131b82556d8",
@@ -1230,6 +1401,18 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-05T23:42+01:00"
+  },
+  {
+   "id": "58b4fca39bfe",
+   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+   "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-05T19:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-06T08:41+01:00"
   },
   {
    "id": "d1b103ee74d1",
@@ -1720,6 +1903,18 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-05T08:41+01:00"
+  },
+  {
+   "id": "1924e6cb5527",
+   "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+   "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-05T02:32+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-06T08:41+01:00"
   },
   {
    "id": "d819d9801e34",
@@ -2306,6 +2501,18 @@
    "first_seen": "2026-12-04T16:58+01:00"
   },
   {
+   "id": "91357d3317b1",
+   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-04T13:41+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-06T08:41+01:00"
+  },
+  {
    "id": "933e7e8668d8",
    "title": "Designer Sir Paul Smith pledges estate to foundation",
    "link": "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o?at_medium=RSS&at_campaign=rss",
@@ -2588,296 +2795,6 @@
    ],
    "score": 1,
    "first_seen": "2026-12-05T16:39+01:00"
-  },
-  {
-   "id": "91357d3317b1",
-   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-   "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-04T08:16+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-04T08:42+01:00"
-  },
-  {
-   "id": "968c691917a9",
-   "title": "Thirst for power: rush to build 140 UK datacentres could blow up net zero goals",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-04T08:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-04T08:42+01:00"
-  },
-  {
-   "id": "1b3e322726c4",
-   "title": "Trump seems more than willing to hand control to the Huang gang",
-   "link": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-04T08:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-04T08:42+01:00"
-  },
-  {
-   "id": "73793493a74d",
-   "title": "The chancellor wants us all to fix our energy bills. But what’s the best deal for you?",
-   "link": "https://www.theguardian.com/money/2026/dec/04/the-chancellor-wants-us-all-to-fix-our-energy-bills-but-whats-the-best-deal-for-you",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-04T08:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-04T08:42+01:00"
-  },
-  {
-   "id": "893cdaff7f7b",
-   "title": "Homes for sale in historic market towns in England – in pictures",
-   "link": "https://www.theguardian.com/money/gallery/2026/dec/04/homes-for-sale-in-historic-market-towns-in-england-in-pictures",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-04T08:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-04T08:42+01:00"
-  },
-  {
-   "id": "fde07fde10d2",
-   "title": "Vers la création d’un conseiller du salarié dans les très petites entreprises",
-   "link": "https://www.lemonde.fr/politique/article/2026/12/04/vers-la-creation-d-un-conseiller-du-salarie-dans-les-tres-petites-entreprises_6818191_823448.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-04T08:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-04T08:42+01:00"
-  },
-  {
-   "id": "5594f66b8182",
-   "title": "Indonesia and MSCI",
-   "link": "https://www.ft.com/content/3f0535df-5489-4a49-b7b0-9e5dcbf7df1c?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-04T07:30+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-04T08:42+01:00"
-  },
-  {
-   "id": "6ec2d313e634",
-   "title": "Who are the winners and losers from the Scottish Budget?",
-   "link": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-04T07:26+01:00",
-   "themes": [
-    "Budget & souverains"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-04T08:42+01:00"
-  },
-  {
-   "id": "37eeb7f2cd04",
-   "title": "OPINION. « Le nucléaire français mérite mieux qu’une politique de cour », par Raphaël Schellenberger, député (apparenté LR) du Haut-Rhin",
-   "link": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/11345275983580/opinion-le-nucleaire-francais-merite-mieux-qu-une-politique-de-cour-par-raphael-schellenberger-depute-apparente-lr-du-haut-rhin",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-04T07:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-04T08:42+01:00"
-  },
-  {
-   "id": "2d5104e13597",
-   "title": "Aux îles Shetland, en Ecosse, les marins déçus du Brexit dénoncent la perte de leurs zones de pêche ancestrales",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/04/aux-iles-shetland-en-ecosse-les-marins-decus-du-brexit-denoncent-la-perte-de-leurs-zones-de-peche-ancestrales_6818186_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-04T06:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-04T08:42+01:00"
-  },
-  {
-   "id": "58cf9eba0e0c",
-   "title": "Jean Tirole et Karine Van der Straeten : « La réindustrialisation n’est pas un objectif en soi »",
-   "link": "https://www.lemonde.fr/idees/article/2026/12/04/jean-tirole-et-karine-van-der-straeten-la-reindustrialisation-n-est-pas-un-objectif-en-soi_6818184_3232.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-04T06:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-04T08:42+01:00"
-  },
-  {
-   "id": "59f4f811f72f",
-   "title": "Cumul d’activités : un agent du Samusocial de Marseille révoqué pour avoir exercé comme médium et masseur pour hommes",
-   "link": "https://www.lemonde.fr/vie-au-travail/article/2026/12/04/cumul-d-activites-un-agent-du-samusocial-de-marseille-revoque-pour-avoir-exerce-comme-medium-et-masseur-pour-hommes_6818179_6768900.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-04T06:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-04T08:42+01:00"
-  },
-  {
-   "id": "e50db7d10ca1",
-   "title": "Défense aérienne : le Luxembourg vise le SAMP/T NG pour un contrat record de 3 milliards d'euros",
-   "link": "https://www.latribune.fr/article/defense-aerospatiale/defense/1663094691426514/le-luxembourg",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-04T06:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-04T08:42+01:00"
-  },
-  {
-   "id": "0bafcf6fe5dd",
-   "title": "« J’aurais dû être plus prudent » : bousculé par les sénateurs américains, Jensen Huang reconnaît que les puces Nvidia ont fait l’objet d’un trafic vers la Chine",
-   "link": "https://www.lemonde.fr/international/article/2026/12/04/j-aurais-du-etre-plus-prudent-bouscule-par-les-senateurs-americains-jensen-huang-reconnait-que-les-puces-nvidia-ont-fait-l-objet-d-un-trafic-vers-la-chine_6818173_3210.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-04T05:28+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-04T08:42+01:00"
-  },
-  {
-   "id": "bd5140b4c926",
-   "title": "Dix ans après, l’espoir trahi des anciens salariés de Whirlpool : « M. Macron, il m’avait regardée dans les yeux : “On vous laissera pas tomber” »",
-   "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/04/dix-ans-apres-l-espoir-trahi-des-anciens-salaries-de-whirlpool-m-macron-il-m-avait-regardee-dans-les-yeux-on-vous-laissera-pas-tomber_6818169_4500055.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-04T05:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-04T08:42+01:00"
-  },
-  {
-   "id": "79520cdcc4c2",
-   "title": "Number of billionaires hits record high, banking giant says",
-   "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-04T02:51+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-04T08:42+01:00"
-  },
-  {
-   "id": "3512ecbb1056",
-   "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-   "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-04T02:45+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-04T08:42+01:00"
-  },
-  {
-   "id": "4cb0092f5b48",
-   "title": "Why people see totally different social media comments",
-   "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-04T01:14+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-04T08:42+01:00"
-  },
-  {
-   "id": "0902b4178bc1",
-   "title": "Three pairs of scissors? How to win at Secret Santa gifting",
-   "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-04T01:09+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-04T08:42+01:00"
-  },
-  {
-   "id": "483922fca704",
-   "title": "New York city council passes legislation banning fastest ebikes",
-   "link": "https://www.theguardian.com/us-news/2026/dec/03/ebike-restrictions-new-york-city",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-04T00:23+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-04T08:42+01:00"
-  },
-  {
-   "id": "58b4fca39bfe",
-   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-   "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-04T00:15+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-04T08:42+01:00"
-  },
-  {
-   "id": "7406e69149a1",
-   "title": "Burnham revives idea of levy on all households to replace BBC licence fee",
-   "link": "https://www.theguardian.com/media/2026/dec/03/household-levy-back-on-table-in-bbc-funding-talks",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-04T00:15+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-04T08:42+01:00"
-  },
-  {
-   "id": "c1d3fe73ab87",
-   "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-   "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-04T00:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-04T08:42+01:00"
-  },
-  {
-   "id": "f2ff974e3069",
-   "title": "GameStop is auctioning off ‘the most important videogame collection in history’ — and critics are angry",
-   "link": "https://www.marketwatch.com/story/gamestop-is-auctioning-off-the-most-important-videogame-collection-in-history-and-critics-are-angry-e4ffabf0?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-03T23:45+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-04T08:42+01:00"
   }
  ],
  "errors": {},

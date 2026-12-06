@@ -1,8 +1,8 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-12-05T23:42+01:00",
-"date": "2026-12-05",
-"jour": "samedi",
+"genere_le": "2026-12-06T08:42+01:00",
+"date": "2026-12-06",
+"jour": "dimanche",
 "drapeaux": {
 "rapport_mensuel_a_ecrire": false,
 "lendemain_reunion": [],
@@ -278,10 +278,10 @@
 "id": "gbpusd",
 "groupe": "fx",
 "libelle": "GBP/USD",
-"date": "2026-12-05",
+"date": "2026-12-06",
 "valeur": "1,2988",
-"var_1j": "+0,17 %",
-"var_1sem": "-0,91 %",
+"var_1j": "+0,00 %",
+"var_1sem": "-0,87 %",
 "var_ytd": "-3,56 %",
 "var_mois": "-0,83 %"
 },
@@ -311,12 +311,12 @@
 "id": "usdcny",
 "groupe": "fx",
 "libelle": "USD/CNY",
-"date": "2026-12-05",
-"valeur": "6,6548",
-"var_1j": "-0,08 %",
-"var_1sem": "+0,15 %",
-"var_ytd": "-4,88 %",
-"var_mois": "-0,14 %"
+"date": "2026-12-06",
+"valeur": "6,6693",
+"var_1j": "+0,22 %",
+"var_1sem": "+0,37 %",
+"var_ytd": "-4,67 %",
+"var_mois": "+0,08 %"
 },
 {
 "id": "dxy",
@@ -526,33 +526,33 @@
 "groupe": "commo",
 "libelle": "Argent ($/oz)",
 "date": "2026-12-04",
-"valeur": "45,68",
-"var_1j": "-0,53 %",
-"var_1sem": "+5,83 %",
-"var_ytd": "-34,86 %",
-"var_mois": "+6,44 %"
+"valeur": "46,12",
+"var_1j": "+0,43 %",
+"var_1sem": "+6,85 %",
+"var_ytd": "-34,24 %",
+"var_mois": "+7,47 %"
 },
 {
 "id": "copper",
 "groupe": "commo",
 "libelle": "Cuivre ($/lb)",
 "date": "2026-12-04",
-"valeur": "5,578",
-"var_1j": "-0,71 %",
-"var_1sem": "+1,11 %",
-"var_ytd": "-0,92 %",
-"var_mois": "+2,12 %"
+"valeur": "5,655",
+"var_1j": "+0,67 %",
+"var_1sem": "+2,51 %",
+"var_ytd": "+0,45 %",
+"var_mois": "+3,54 %"
 },
 {
 "id": "btc",
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
-"date": "2026-12-05",
-"valeur": "43 439",
-"var_1j": "-4,23 %",
-"var_1sem": "-26,77 %",
-"var_ytd": "-50,36 %",
-"var_mois": "-27,04 %"
+"date": "2026-12-06",
+"valeur": "43 815",
+"var_1j": "+1,85 %",
+"var_1sem": "-26,93 %",
+"var_ytd": "-49,93 %",
+"var_mois": "-26,40 %"
 },
 {
 "id": "us_cpi",
@@ -685,38 +685,18 @@
 "consensus": "n.d.",
 "rendement_precedent": "4,627 %",
 "note": "Montant offert : 58 Md$"
-}
-],
-"publie_depuis_hier": [
-{
-"date": "2026-12-04",
-"heure_paris": "11:00",
-"evenement": "Ventes au détail zone euro",
-"importance": 1,
-"consensus": "n.d."
 },
 {
-"date": "2026-12-04",
-"heure_paris": "14:30",
-"evenement": "Emploi US (NFP, chômage)",
-"importance": 3,
+"date": "2026-12-08",
+"heure_paris": "19:00",
+"evenement": "Adjudication Trésor US – 9-Year 11-Month Note",
+"importance": 2,
 "consensus": "n.d.",
-"valeurs": [
-{
-"serie": "NFP US (créations, milliers)",
-"precedent": "165 k",
-"reel": "-6 k",
-"reel_moins_precedent": "-171 k"
-},
-{
-"serie": "Chômage US",
-"precedent": "4,1 %",
-"reel": "4,0 %",
-"reel_moins_precedent": "-0,1 pt"
-}
-]
+"rendement_precedent": "5,020 %",
+"note": "Montant offert : 39 Md$"
 }
 ],
+"publie_depuis_hier": [],
 "evenements_de_la_semaine": [
 {
 "date": "2026-12-01",
@@ -875,6 +855,18 @@
 "heure": "2026-12-04T14:31+01:00"
 },
 {
+"id": "19a73cd60c57",
+"titre": "Trump says he received phone call from Warsh ahead of Fed meeting",
+"source": "CNBC – économie",
+"lien": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+"note": 4,
+"themes": [
+"Banque centrale",
+"Emploi & croissance"
+],
+"heure": "2026-12-04T14:25+01:00"
+},
+{
 "id": "1e601d858bdd",
 "titre": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
 "source": "The Guardian – business",
@@ -896,18 +888,6 @@
 "Banque centrale"
 ],
 "heure": "2026-12-04T09:15+01:00"
-},
-{
-"id": "1378d28890b0",
-"titre": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-"source": "CNBC – économie",
-"lien": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-"note": 4,
-"themes": [
-"Banque centrale",
-"Inflation"
-],
-"heure": "2026-12-04T07:03+01:00"
 }
 ],
 "wraps_du_mois": [
@@ -916,9 +896,9 @@
 "alertes_sources": {},
 "controles_du_mois": {
 "mois": "2026-12",
-"textes_controles": 9,
+"textes_controles": 11,
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "9ecaf741bf20e02a"
+"empreinte": "92945832a630559a"
 }
