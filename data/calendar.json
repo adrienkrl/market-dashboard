@@ -1,6 +1,6 @@
 {
  "refreshed_at": "2026-12-08T08:42+01:00",
- "updated_at": "2026-12-08T08:42+01:00",
+ "updated_at": "2026-12-08T20:32+01:00",
  "events": [
   {
    "id": "ea_hicp_flash-2026-12-01",
@@ -154,7 +154,10 @@
    "source": "TreasuryDirect",
    "url": "https://www.treasurydirect.gov/auctions/upcoming/",
    "previous": 5.02,
-   "previous_date": "2026-11-10"
+   "previous_date": "2026-11-10",
+   "actual": 4.977,
+   "bid_to_cover": 2.64,
+   "change_bp": -4.3
   },
   {
    "id": "fed-2026-12-09",
