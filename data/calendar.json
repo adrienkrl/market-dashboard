@@ -1,39 +1,7 @@
 {
- "refreshed_at": "2026-12-08T08:42+01:00",
- "updated_at": "2026-12-08T20:32+01:00",
+ "refreshed_at": "2026-12-09T08:42+01:00",
+ "updated_at": "2026-12-09T08:42+01:00",
  "events": [
-  {
-   "id": "ea_hicp_flash-2026-12-01",
-   "kind": "macro",
-   "label": "HICP zone euro – estimation flash",
-   "stars": 3,
-   "date": "2026-12-01",
-   "time_paris": "2026-12-01T11:00+01:00",
-   "series": "ea_hicp",
-   "series2": "ea_core",
-   "source": "Eurostat – calendrier de diffusion",
-   "url": "https://ec.europa.eu/eurostat/news/release-calendar",
-   "values": {
-    "ea_hicp": {
-     "label": "HICP zone euro (a/a)",
-     "unit": "%",
-     "previous": 4.0,
-     "previous_period": "2026-10-01",
-     "actual": 3.7,
-     "period": "2026-11-01",
-     "surprise_vs_prev": -0.3
-    },
-    "ea_core": {
-     "label": "HICP core zone euro (a/a)",
-     "unit": "%",
-     "previous": 2.6,
-     "previous_period": "2026-10-01",
-     "actual": 2.4,
-     "period": "2026-11-01",
-     "surprise_vs_prev": -0.2
-    }
-   }
-  },
   {
    "id": "ea_unemp-2026-12-02",
    "kind": "macro",
@@ -296,6 +264,46 @@
    "source": "Calendrier officiel",
    "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
    "note": "Heure non fixe (en général fin de matinée à Tokyo, soit tôt le matin à Paris)."
+  },
+  {
+   "id": "pce-2026-12-23",
+   "kind": "macro",
+   "label": "PCE core US (revenus et dépenses)",
+   "stars": 3,
+   "date": "2026-12-23",
+   "time_paris": "2026-12-23T14:30+01:00",
+   "series": "us_core_pce",
+   "series2": null,
+   "source": "FRED – calendrier des publications",
+   "url": "https://fred.stlouisfed.org/release?rid=54",
+   "values": {
+    "us_core_pce": {
+     "label": "PCE core US (a/a)",
+     "unit": "%",
+     "previous": 3.26,
+     "previous_period": "2026-10-01"
+    }
+   }
+  },
+  {
+   "id": "us_gdp-2026-12-23",
+   "kind": "macro",
+   "label": "PIB US",
+   "stars": 2,
+   "date": "2026-12-23",
+   "time_paris": "2026-12-23T14:30+01:00",
+   "series": "us_gdp",
+   "series2": null,
+   "source": "FRED – calendrier des publications",
+   "url": "https://fred.stlouisfed.org/release?rid=53",
+   "values": {
+    "us_gdp": {
+     "label": "PIB US (t/t annualisé)",
+     "unit": "%",
+     "previous": 4.3,
+     "previous_period": "2026-07-01"
+    }
+   }
   }
  ],
  "warnings": [],
