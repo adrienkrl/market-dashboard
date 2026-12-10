@@ -1,30 +1,7 @@
 {
- "refreshed_at": "2026-12-09T08:42+01:00",
- "updated_at": "2026-12-09T22:01+01:00",
+ "refreshed_at": "2026-12-10T08:41+01:00",
+ "updated_at": "2026-12-10T08:41+01:00",
  "events": [
-  {
-   "id": "ea_unemp-2026-12-02",
-   "kind": "macro",
-   "label": "Chômage zone euro",
-   "stars": 1,
-   "date": "2026-12-02",
-   "time_paris": "2026-12-02T11:00+01:00",
-   "series": "ea_unemp",
-   "series2": null,
-   "source": "Eurostat – calendrier de diffusion",
-   "url": "https://ec.europa.eu/eurostat/news/release-calendar",
-   "values": {
-    "ea_unemp": {
-     "label": "Chômage zone euro",
-     "unit": "%",
-     "previous": 6.5,
-     "previous_period": "2026-09-01",
-     "actual": 6.6,
-     "period": "2026-10-01",
-     "surprise_vs_prev": 0.1
-    }
-   }
-  },
   {
    "id": "ea_retail-2026-12-04",
    "kind": "macro",
