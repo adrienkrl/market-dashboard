@@ -1,6 +1,6 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-12-10T08:41+01:00",
+"genere_le": "2026-12-10T10:40+01:00",
 "date": "2026-12-10",
 "jour": "jeudi",
 "drapeaux": {
@@ -37,7 +37,7 @@
 "id": "boe_bank",
 "groupe": "policy",
 "libelle": "BoE – Bank Rate",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "valeur": "4,00 %",
 "var_1j": "+0 pb",
 "var_1sem": "+0 pb",
@@ -145,30 +145,30 @@
 "id": "fr10y_m",
 "groupe": "govt",
 "libelle": "OAT 10 ans (moy. mensuelle)",
-"date": "2026-10-01",
-"valeur": "4,89 %",
-"var_ytd": "+133 pb",
-"var_1mois": "+45 pb"
+"date": "2026-11-01",
+"valeur": "4,81 %",
+"var_ytd": "+125 pb",
+"var_1mois": "-8 pb"
 },
 {
 "id": "it10y_m",
 "groupe": "govt",
 "libelle": "BTP 10 ans (moy. mensuelle)",
-"date": "2026-10-01",
-"valeur": "4,68 %",
-"var_ytd": "+113 pb",
-"var_1mois": "+32 pb"
+"date": "2026-11-01",
+"valeur": "4,50 %",
+"var_ytd": "+94 pb",
+"var_1mois": "-18 pb"
 },
 {
 "id": "gb10y",
 "groupe": "govt",
 "libelle": "Gilt 10 ans",
-"date": "2026-12-07",
-"valeur": "5,11 %",
-"var_1j": "-4 pb",
-"var_1sem": "-4 pb",
-"var_ytd": "+65 pb",
-"var_mois": "-4 pb"
+"date": "2026-12-08",
+"valeur": "5,09 %",
+"var_1j": "-2 pb",
+"var_1sem": "-15 pb",
+"var_ytd": "+62 pb",
+"var_mois": "-6 pb"
 },
 {
 "id": "jp10y",
@@ -185,19 +185,19 @@
 "id": "oat_bund",
 "groupe": "spreads",
 "libelle": "Spread OAT – Bund 10 ans (mensuel)",
-"date": "2026-10-01",
-"valeur": "147 pb",
-"var_ytd": "+73 pb",
-"var_1mois": "+51 pb"
+"date": "2026-11-01",
+"valeur": "152 pb",
+"var_ytd": "+77 pb",
+"var_1mois": "+4 pb"
 },
 {
 "id": "btp_bund",
 "groupe": "spreads",
 "libelle": "Spread BTP – Bund 10 ans (mensuel)",
-"date": "2026-10-01",
-"valeur": "126 pb",
-"var_ytd": "+52 pb",
-"var_1mois": "+38 pb"
+"date": "2026-11-01",
+"valeur": "120 pb",
+"var_ytd": "+46 pb",
+"var_1mois": "-6 pb"
 },
 {
 "id": "us2s10s",
@@ -259,77 +259,77 @@
 "groupe": "fx",
 "libelle": "EUR/USD",
 "date": "2026-12-10",
-"valeur": "1,0878",
-"var_1j": "+0,11 %",
-"var_1sem": "+0,31 %",
-"var_ytd": "-7,40 %",
-"var_mois": "-0,51 %"
+"valeur": "1,0868",
+"var_1j": "+0,02 %",
+"var_1sem": "+0,22 %",
+"var_ytd": "-7,48 %",
+"var_mois": "-0,59 %"
 },
 {
 "id": "usdjpy",
 "groupe": "fx",
 "libelle": "USD/JPY",
 "date": "2026-12-10",
-"valeur": "161,01",
-"var_1j": "+0,17 %",
-"var_1sem": "+0,27 %",
-"var_ytd": "+2,94 %",
-"var_mois": "+0,91 %"
+"valeur": "161,11",
+"var_1j": "+0,23 %",
+"var_1sem": "+0,33 %",
+"var_ytd": "+3,00 %",
+"var_mois": "+0,97 %"
 },
 {
 "id": "gbpusd",
 "groupe": "fx",
 "libelle": "GBP/USD",
 "date": "2026-12-10",
-"valeur": "1,3034",
-"var_1j": "+0,13 %",
-"var_1sem": "+0,13 %",
-"var_ytd": "-3,22 %",
-"var_mois": "-0,48 %"
+"valeur": "1,3030",
+"var_1j": "+0,10 %",
+"var_1sem": "+0,10 %",
+"var_ytd": "-3,25 %",
+"var_mois": "-0,51 %"
 },
 {
 "id": "eurgbp",
 "groupe": "fx",
 "libelle": "EUR/GBP",
 "date": "2026-12-10",
-"valeur": "0,8344",
-"var_1j": "-0,05 %",
-"var_1sem": "+0,16 %",
-"var_ytd": "-4,34 %",
-"var_mois": "-0,05 %"
+"valeur": "0,8339",
+"var_1j": "-0,11 %",
+"var_1sem": "+0,10 %",
+"var_ytd": "-4,40 %",
+"var_mois": "-0,11 %"
 },
 {
 "id": "usdchf",
 "groupe": "fx",
 "libelle": "USD/CHF",
 "date": "2026-12-10",
-"valeur": "0,8525",
-"var_1j": "-0,39 %",
-"var_1sem": "+0,49 %",
-"var_ytd": "+7,68 %",
-"var_mois": "+1,90 %"
+"valeur": "0,8578",
+"var_1j": "+0,24 %",
+"var_1sem": "+1,12 %",
+"var_ytd": "+8,35 %",
+"var_mois": "+2,54 %"
 },
 {
 "id": "usdcny",
 "groupe": "fx",
 "libelle": "USD/CNY",
 "date": "2026-12-10",
-"valeur": "6,6695",
-"var_1j": "-0,07 %",
-"var_1sem": "+0,13 %",
-"var_ytd": "-4,67 %",
-"var_mois": "+0,08 %"
+"valeur": "6,6715",
+"var_1j": "-0,04 %",
+"var_1sem": "+0,16 %",
+"var_ytd": "-4,64 %",
+"var_mois": "+0,11 %"
 },
 {
 "id": "dxy",
 "groupe": "fx",
 "libelle": "Dollar Index (DXY)",
 "date": "2026-12-10",
-"valeur": "104,72",
-"var_1j": "+0,07 %",
-"var_1sem": "-0,31 %",
-"var_ytd": "+6,55 %",
-"var_mois": "+0,32 %"
+"valeur": "104,82",
+"var_1j": "+0,16 %",
+"var_1sem": "-0,21 %",
+"var_ytd": "+6,66 %",
+"var_mois": "+0,41 %"
 },
 {
 "id": "spx",
@@ -357,45 +357,45 @@
 "id": "sx5e",
 "groupe": "equity",
 "libelle": "Euro Stoxx 50",
-"date": "2026-12-09",
-"valeur": "6 210,30",
-"var_1j": "+0,59 %",
-"var_1sem": "+0,00 %",
-"var_ytd": "+7,14 %",
-"var_mois": "+1,94 %"
+"date": "2026-12-10",
+"valeur": "6 183,76",
+"var_1j": "-0,43 %",
+"var_1sem": "-0,60 %",
+"var_ytd": "+6,69 %",
+"var_mois": "+1,50 %"
 },
 {
 "id": "cac",
 "groupe": "equity",
 "libelle": "CAC 40",
-"date": "2026-12-09",
-"valeur": "8 375,78",
-"var_1j": "+0,79 %",
-"var_1sem": "+0,20 %",
-"var_ytd": "+2,78 %",
-"var_mois": "+2,77 %"
+"date": "2026-12-10",
+"valeur": "8 357,95",
+"var_1j": "-0,21 %",
+"var_1sem": "-0,09 %",
+"var_ytd": "+2,56 %",
+"var_mois": "+2,55 %"
 },
 {
 "id": "dax",
 "groupe": "equity",
 "libelle": "DAX",
-"date": "2026-12-09",
-"valeur": "25 975,30",
-"var_1j": "+0,84 %",
-"var_1sem": "+0,67 %",
-"var_ytd": "+6,06 %",
-"var_mois": "+2,37 %"
+"date": "2026-12-10",
+"valeur": "25 885,00",
+"var_1j": "-0,35 %",
+"var_1sem": "+0,28 %",
+"var_ytd": "+5,69 %",
+"var_mois": "+2,02 %"
 },
 {
 "id": "ftse",
 "groupe": "equity",
 "libelle": "FTSE 100",
-"date": "2026-12-09",
-"valeur": "10 978,20",
-"var_1j": "+0,24 %",
-"var_1sem": "+0,50 %",
-"var_ytd": "+10,54 %",
-"var_mois": "+2,65 %"
+"date": "2026-12-10",
+"valeur": "10 954,60",
+"var_1j": "-0,21 %",
+"var_1sem": "+0,26 %",
+"var_ytd": "+10,30 %",
+"var_mois": "+2,43 %"
 },
 {
 "id": "nikkei",
@@ -413,11 +413,11 @@
 "groupe": "equity",
 "libelle": "Hang Seng",
 "date": "2026-12-10",
-"valeur": "22 474,40",
-"var_1j": "+0,14 %",
-"var_1sem": "-0,28 %",
-"var_ytd": "-12,31 %",
-"var_mois": "-1,87 %"
+"valeur": "22 424,40",
+"var_1j": "-0,08 %",
+"var_1sem": "-0,50 %",
+"var_ytd": "-12,51 %",
+"var_mois": "-2,09 %"
 },
 {
 "id": "em",
@@ -434,12 +434,12 @@
 "id": "vix",
 "groupe": "vol",
 "libelle": "VIX",
-"date": "2026-12-09",
-"valeur": "20,73",
-"var_1j": "-5,04 %",
-"var_1sem": "+12,79 %",
-"var_ytd": "+38,66 %",
-"var_mois": "-5,60 %"
+"date": "2026-12-10",
+"valeur": "21,43",
+"var_1j": "+3,38 %",
+"var_1sem": "+16,09 %",
+"var_ytd": "+43,34 %",
+"var_mois": "-2,41 %"
 },
 {
 "id": "move",
@@ -484,22 +484,22 @@
 "groupe": "commo",
 "libelle": "Brent ($/b)",
 "date": "2026-12-10",
-"valeur": "87,68",
-"var_1j": "-2,25 %",
-"var_1sem": "-5,66 %",
-"var_ytd": "+44,09 %",
-"var_mois": "-8,34 %"
+"valeur": "90,00",
+"var_1j": "+0,33 %",
+"var_1sem": "-3,16 %",
+"var_ytd": "+47,90 %",
+"var_mois": "-5,92 %"
 },
 {
 "id": "wti",
 "groupe": "commo",
 "libelle": "WTI ($/b)",
 "date": "2026-12-10",
-"valeur": "81,85",
-"var_1j": "-0,20 %",
-"var_1sem": "-2,98 %",
-"var_ytd": "+42,55 %",
-"var_mois": "-0,67 %"
+"valeur": "82,16",
+"var_1j": "+0,18 %",
+"var_1sem": "-2,61 %",
+"var_ytd": "+43,09 %",
+"var_mois": "-0,29 %"
 },
 {
 "id": "ttf",
@@ -517,44 +517,44 @@
 "groupe": "commo",
 "libelle": "Or ($/oz)",
 "date": "2026-12-10",
-"valeur": "3 803,7",
-"var_1j": "+0,05 %",
-"var_1sem": "+0,87 %",
-"var_ytd": "-12,38 %",
-"var_mois": "+3,76 %"
+"valeur": "3 786,8",
+"var_1j": "-0,39 %",
+"var_1sem": "+0,42 %",
+"var_ytd": "-12,77 %",
+"var_mois": "+3,30 %"
 },
 {
 "id": "silver",
 "groupe": "commo",
 "libelle": "Argent ($/oz)",
 "date": "2026-12-10",
-"valeur": "45,50",
-"var_1j": "+0,07 %",
-"var_1sem": "-0,93 %",
-"var_ytd": "-35,12 %",
-"var_mois": "+6,02 %"
+"valeur": "45,30",
+"var_1j": "-0,38 %",
+"var_1sem": "-1,37 %",
+"var_ytd": "-35,42 %",
+"var_mois": "+5,54 %"
 },
 {
 "id": "copper",
 "groupe": "commo",
 "libelle": "Cuivre ($/lb)",
 "date": "2026-12-10",
-"valeur": "5,625",
-"var_1j": "+0,83 %",
-"var_1sem": "+0,12 %",
-"var_ytd": "-0,09 %",
-"var_mois": "+2,98 %"
+"valeur": "5,588",
+"var_1j": "+0,18 %",
+"var_1sem": "-0,53 %",
+"var_ytd": "-0,74 %",
+"var_mois": "+2,32 %"
 },
 {
 "id": "btc",
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
 "date": "2026-12-10",
-"valeur": "48 491",
-"var_1j": "-3,83 %",
-"var_1sem": "-8,09 %",
-"var_ytd": "-44,59 %",
-"var_mois": "-18,55 %"
+"valeur": "47 772",
+"var_1j": "-5,25 %",
+"var_1sem": "-9,46 %",
+"var_ytd": "-45,41 %",
+"var_mois": "-19,76 %"
 },
 {
 "id": "us_cpi",
@@ -942,5 +942,5 @@
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "68ace68b9441b9c7"
+"empreinte": "03bd2d00e8bd231e"
 }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T08:41+01:00",
+ "updated_at": "2026-12-10T10:40+01:00",
  "keep_hours": 48,
  "items": [
   {
@@ -338,6 +338,20 @@
    ],
    "score": 3,
    "first_seen": "2026-12-08T20:32+01:00"
+  },
+  {
+   "id": "c9d115643c8f",
+   "title": "La Fed relève ses taux et défie les pressions de Donald Trump",
+   "link": "https://www.latribune.fr/article/economie/42455516093481/la-fed-releve-ses-taux-et-defie-les-pressions-de-donald-trump",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-10T08:37+01:00",
+   "themes": [
+    "Banque centrale"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-10T10:40+01:00"
   },
   {
    "id": "2a3c2aa5201a",
@@ -1272,18 +1286,128 @@
    "first_seen": "2026-12-08T20:32+01:00"
   },
   {
-   "id": "ce9106ee044c",
-   "title": "« L’Amérique fait le deuil de Warren Buffett comme la France célébrerait le père Grandet, le personnage de Balzac »",
-   "link": "https://www.lemonde.fr/idees/article/2026/12/08/l-amerique-fait-le-deuil-de-warren-buffett-comme-la-france-celebrerait-le-pere-grandet-le-personnage-de-balzac_6819443_3232.html",
+   "id": "8d9108607249",
+   "title": "« La baisse de la natalité va peser lourdement sur les choix économiques des années à venir »",
+   "link": "https://www.lemonde.fr/idees/article/2026/12/10/la-baisse-de-la-natalite-va-peser-lourdement-sur-les-choix-economiques-des-annees-a-venir_6820297_3232.html",
    "source": "Le Monde – économie",
    "reliability": 2,
-   "published": "2026-12-08T10:00+01:00",
+   "published": "2026-12-10T10:30+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-10T10:40+01:00"
+  },
+  {
+   "id": "31db8e814e00",
+   "title": "OPINION. « L'Europe ne mourra pas assassinée, mais elle peut se suicider »",
+   "link": "https://www.latribune.fr/article/idees/13898068852259/opinion-leurope-ne-mourra-pas-assassinee-mais-elle-peut-se-suicider",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-10T10:16+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-10T10:40+01:00"
+  },
+  {
+   "id": "94cd260273f5",
+   "title": "Saint-Gobain cède des activités en Europe du nord valorisées plus de 700 millions d’euros",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/10/saint-gobain-cede-des-activites-en-europe-du-nord-valorisees-plus-de-700-millions-d-euros_6820295_3234.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-10T10:15+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-10T10:40+01:00"
+  },
+  {
+   "id": "6b32ef59455d",
+   "title": "Flaconnage de luxe : Verescence franchit une nouvelle étape dans la décarbonation du secteur",
+   "link": "https://www.latribune.fr/article/entreprises-finance/industrie/26633656494539/flaconnage-de-luxe-verescence-franchit-une-nouvelle-etape-dans-la-decarbonation-du-secteur",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-10T09:57+01:00",
+   "themes": [],
+   "assets": [
+    "gaz"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-10T10:40+01:00"
+  },
+  {
+   "id": "b5d2a0d274d0",
+   "title": "Metropole TV (M6) : L&#039;action M6 s&#039;est envolée de près de 10% en Bourse à l&#039;ouverture... Pourquoi le mariage impossible avec TF1 en 2022 pourrait cette fois aboutir",
+   "link": "https://www.tradingsat.com/metropole-tv-FR0000053225/actualites/metropole-tv-l-action-m6-s-est-envolee-de-pres-de-10-en-bourse-a-l-ouverture-pourquoi-le-mariage-impossible-avec-tf1-en-2022-pourrait-cette-fois-aboutir-1175345.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-10T09:41+01:00",
    "themes": [
-    "Risque & crédit"
+    "Marchés"
    ],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-08T20:32+01:00"
+   "score": 1,
+   "first_seen": "2026-12-10T10:40+01:00"
+  },
+  {
+   "id": "b0a8e8e626f1",
+   "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+   "link": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-10T09:18+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-10T10:40+01:00"
+  },
+  {
+   "id": "3b320fc87c26",
+   "title": "Le médiateur national de l’énergie alerte sur « une transition à deux vitesses » au détriment des ménages les plus modestes",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/10/le-mediateur-national-de-l-energie-alerte-sur-une-transition-a-deux-vitesses-au-detriment-des-menages-les-plus-modestes_6820288_3234.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-10T09:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-10T10:40+01:00"
+  },
+  {
+   "id": "7896962b3f8e",
+   "title": "PUBLICIS GROUPE SA  : Combinaison de bougies en &quot;soldats qui avancent&quot;",
+   "link": "https://www.tradingsat.com/publicis-groupe-sa-FR0000130577/conseils/publicis-groupe-sa-combinaison-de-bougies-en-soldats-qui-avancent-1175341.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-10T09:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-10T10:40+01:00"
+  },
+  {
+   "id": "d3d5fd380212",
+   "title": "More than 2,600 jobs will be created in UK by Indian firms after trade trip, Healey says",
+   "link": "https://www.theguardian.com/politics/2026/dec/10/2600-uk-jobs-india-firms-john-healey-trade-investment-trip",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-10T08:58+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-10T10:40+01:00"
+  },
+  {
+   "id": "1cfc30b0539a",
+   "title": "Point recommandations des analystes :  Innelec Multimédia, Inventiva, Michelin et Ubisoft",
+   "link": "https://www.tradingsat.com/actualites/avis-brokers/point-recommandations-des-analystes-innelec-multimedia-inventiva-michelin-et-ubisoft-1175339.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-10T08:48+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-10T10:40+01:00"
   },
   {
    "id": "15f3e651ad09",
@@ -1322,6 +1446,18 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-10T08:41+01:00"
+  },
+  {
+   "id": "d5c137caa403",
+   "title": "Salmon farms supplying UK supermarkets increase antibiotic use by 52%",
+   "link": "https://www.theguardian.com/environment/2026/dec/10/salmon-farms-supplying-uk-supermarkets-increase-antibiotic-use-by-52",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-10T08:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-10T10:40+01:00"
   },
   {
    "id": "edad3b596bd3",
@@ -1492,6 +1628,18 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-10T08:41+01:00"
+  },
+  {
+   "id": "8148dcabe79a",
+   "title": "‘We didn’t want it to be too awe-inspiring’: can this raw, anti-iconic waterfront museum rescue Memphis?",
+   "link": "https://www.theguardian.com/artanddesign/2026/dec/10/memphis-art-museum-herzog-and-de-meuron-waterfront",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-10T06:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-10T10:40+01:00"
   },
   {
    "id": "49642ef930ae",
@@ -2252,6 +2400,20 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-09T22:01+01:00"
+  },
+  {
+   "id": "76f44070d323",
+   "title": "CAC 40 : L’indice parisien a ouvert la séance en hausse de +0.42%",
+   "link": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-lindice-parisien-a-ouvert-la-seance-en-hausse-de-042-1175236.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-09T09:00+01:00",
+   "themes": [],
+   "assets": [
+    "cac 40"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-10T10:40+01:00"
   },
   {
    "id": "c711068c96ab",
@@ -3434,92 +3596,6 @@
    "source": "La Tribune",
    "reliability": 1,
    "published": "2026-12-08T10:56+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-08T20:32+01:00"
-  },
-  {
-   "id": "2fe1177620e3",
-   "title": "Risques biologiques, cyberattaque massive… la France propose ses méthodes pour évaluer les dernières menaces de l’IA",
-   "link": "https://www.latribune.fr/article/tech/44683880570247/risques-biologiques-cyberattaque-massive-la-france-propose-ses-methodes-pour-evaluer-les-dernieres-menaces-de-l-ia",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-08T10:36+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-08T20:32+01:00"
-  },
-  {
-   "id": "1d63ae6b3a62",
-   "title": "Salariés : pourquoi vous payez des impôts sur de l'argent que vous ne touchez pas",
-   "link": "https://www.latribune.fr/article/economie/24558620399788/salaries-pourquoi-vous-payez-des-impots-sur-de-largent-que-vous-ne-touchez-pas",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-08T10:03+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-08T20:32+01:00"
-  },
-  {
-   "id": "c5f63effa037",
-   "title": "SOPRA STERIA GROUP : Il sera resté moins d&#039;un an aux manettes de l&#039;entreprise… Sopra Steria se sépare de son directeur général en raison d&#039;une «cohésion insuffisante» à la tête du groupe",
-   "link": "https://www.tradingsat.com/sopra-steria-group-FR0000050809/actualites/sopra-steria-group-il-sera-reste-moins-d-un-an-aux-manettes-de-l-entreprise-sopra-steria-se-separe-de-son-directeur-general-en-raison-d-une-cohesion-insuffisante-a-la-tete-du-groupe-1175130.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-08T09:50+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-08T20:32+01:00"
-  },
-  {
-   "id": "4b45c2183ead",
-   "title": "Tax the rich, fund schools and invest in clean energy – what Guardian readers want from Andy Burnham’s 10-year plan",
-   "link": "https://www.theguardian.com/commentisfree/2026/dec/08/tax-rich-fund-schools-invest-clean-energy-guardian-readers-andy-burnham-10-year-plan",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-08T09:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-08T20:32+01:00"
-  },
-  {
-   "id": "4fd9f37e26b3",
-   "title": "AXA  : Des soutiens graphiques fiables",
-   "link": "https://www.tradingsat.com/axa-FR0000120628/conseils/axa-des-soutiens-graphiques-fiables-1175124.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-08T09:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-08T20:32+01:00"
-  },
-  {
-   "id": "5d71aad9976c",
-   "title": "CAC 40 : L’indice parisien a ouvert la séance en hausse de +0.54%",
-   "link": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-lindice-parisien-a-ouvert-la-seance-en-hausse-de-054-1175126.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-08T09:00+01:00",
-   "themes": [],
-   "assets": [
-    "cac 40"
-   ],
-   "score": 1,
-   "first_seen": "2026-12-09T22:01+01:00"
-  },
-  {
-   "id": "ac9ec8811762",
-   "title": "Point recommandations des analystes:  Afyren, Air Liquide, Arkema, Dassault Aviation, Interparfums et Solvay",
-   "link": "https://www.tradingsat.com/actualites/avis-brokers/point-recommandations-des-analystes-afyren-air-liquide-arkema-dassault-aviation-interparfums-et-solvay-1175125.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-08T08:46+01:00",
    "themes": [],
    "assets": [],
    "score": 1,
