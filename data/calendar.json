@@ -1,6 +1,6 @@
 {
- "refreshed_at": "2026-12-10T08:41+01:00",
- "updated_at": "2026-12-10T10:39+01:00",
+ "refreshed_at": "2026-12-11T08:42+01:00",
+ "updated_at": "2026-12-11T08:42+01:00",
  "events": [
   {
    "id": "ea_retail-2026-12-04",
@@ -138,13 +138,19 @@
      "label": "CPI US (a/a)",
      "unit": "%",
      "previous": 3.72,
-     "previous_period": "2026-09-01"
+     "previous_period": "2026-09-01",
+     "actual": 3.73,
+     "period": "2026-11-01",
+     "surprise_vs_prev": 0.01
     },
     "us_core_cpi": {
      "label": "CPI US core (a/a)",
      "unit": "%",
      "previous": 2.57,
-     "previous_period": "2026-09-01"
+     "previous_period": "2026-09-01",
+     "actual": 2.93,
+     "period": "2026-11-01",
+     "surprise_vs_prev": 0.36
     }
    }
   },
@@ -162,7 +168,10 @@
    "source": "TreasuryDirect",
    "url": "https://www.treasurydirect.gov/auctions/upcoming/",
    "previous": 5.441,
-   "previous_date": "2026-11-12"
+   "previous_date": "2026-11-12",
+   "actual": 5.3,
+   "bid_to_cover": 2.57,
+   "change_bp": -14.1
   },
   {
    "id": "us_retail-2026-12-16",
