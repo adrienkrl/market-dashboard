@@ -1,6 +1,6 @@
 {
- "refreshed_at": "2026-12-11T08:42+01:00",
- "updated_at": "2026-12-11T08:42+01:00",
+ "refreshed_at": "2026-12-11T22:39+01:00",
+ "updated_at": "2026-12-11T22:39+01:00",
  "events": [
   {
    "id": "ea_retail-2026-12-04",
@@ -255,6 +255,20 @@
    "note": "Heure non fixe (en général fin de matinée à Tokyo, soit tôt le matin à Paris)."
   },
   {
+   "id": "ust-912810UZ9-2026-12-22",
+   "kind": "auction",
+   "cusip": "912810UZ9",
+   "sec_type": "Bond",
+   "term": "19-Year 11-Month",
+   "label": "Adjudication Trésor US – 19-Year 11-Month Bond",
+   "stars": 1,
+   "date": "2026-12-22",
+   "time_paris": "2026-12-22T19:00+01:00",
+   "note": null,
+   "source": "TreasuryDirect",
+   "url": "https://www.treasurydirect.gov/auctions/upcoming/"
+  },
+  {
    "id": "pce-2026-12-23",
    "kind": "macro",
    "label": "PCE core US (revenus et dépenses)",
@@ -293,6 +307,20 @@
      "previous_period": "2026-07-01"
     }
    }
+  },
+  {
+   "id": "ust-91282CRR4-2026-12-23",
+   "kind": "auction",
+   "cusip": "91282CRR4",
+   "sec_type": "TIPS",
+   "term": "4-Year 10-Month",
+   "label": "Adjudication Trésor US – 4-Year 10-Month TIPS",
+   "stars": 1,
+   "date": "2026-12-23",
+   "time_paris": "2026-12-23T19:00+01:00",
+   "note": null,
+   "source": "TreasuryDirect",
+   "url": "https://www.treasurydirect.gov/auctions/upcoming/"
   }
  ],
  "warnings": [],
