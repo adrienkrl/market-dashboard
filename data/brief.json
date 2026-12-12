@@ -1,6 +1,6 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-12-12T08:41+01:00",
+"genere_le": "2026-12-12T23:12+01:00",
 "date": "2026-12-12",
 "jour": "samedi",
 "drapeaux": {
@@ -13,7 +13,7 @@
 "id": "fed_upper",
 "groupe": "policy",
 "libelle": "Fed funds – borne haute",
-"date": "2026-12-11",
+"date": "2026-12-12",
 "valeur": "4,00 – 4,25 %",
 "var_1j": "+0 pb",
 "var_1sem": "+25 pb",
@@ -278,12 +278,12 @@
 "id": "gbpusd",
 "groupe": "fx",
 "libelle": "GBP/USD",
-"date": "2026-12-11",
-"valeur": "1,2908",
-"var_1j": "-1,09 %",
-"var_1sem": "-0,45 %",
-"var_ytd": "-4,15 %",
-"var_mois": "-1,44 %"
+"date": "2026-12-12",
+"valeur": "1,2918",
+"var_1j": "+0,08 %",
+"var_1sem": "-0,54 %",
+"var_ytd": "-4,08 %",
+"var_mois": "-1,36 %"
 },
 {
 "id": "eurgbp",
@@ -312,11 +312,11 @@
 "groupe": "fx",
 "libelle": "USD/CNY",
 "date": "2026-12-12",
-"valeur": "6,6762",
-"var_1j": "-0,03 %",
-"var_1sem": "+0,32 %",
-"var_ytd": "-4,57 %",
-"var_mois": "+0,18 %"
+"valeur": "6,6723",
+"var_1j": "-0,09 %",
+"var_1sem": "+0,26 %",
+"var_ytd": "-4,63 %",
+"var_mois": "+0,12 %"
 },
 {
 "id": "dxy",
@@ -548,11 +548,11 @@
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
 "date": "2026-12-12",
-"valeur": "47 578",
-"var_1j": "+1,38 %",
-"var_1sem": "+10,60 %",
-"var_ytd": "-45,63 %",
-"var_mois": "-20,09 %"
+"valeur": "47 988",
+"var_1j": "+2,25 %",
+"var_1sem": "+11,55 %",
+"var_ytd": "-45,16 %",
+"var_mois": "-19,40 %"
 },
 {
 "id": "us_cpi",
@@ -747,6 +747,18 @@
 ],
 "top10_actualites": [
 {
+"id": "d2bd2e14ddf7",
+"titre": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+"source": "MarketWatch",
+"lien": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+"note": 4,
+"themes": [
+"Banque centrale",
+"Inflation"
+],
+"heure": "2026-12-12T20:50+01:00"
+},
+{
 "id": "16aab0f403ec",
 "titre": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
 "source": "MarketWatch",
@@ -787,43 +799,28 @@
 "heure": "2026-12-11T02:23+01:00"
 },
 {
-"id": "d0764ec9fefc",
-"titre": "US stocks tumble amid fears over AI overspending and higher interest rates",
-"source": "The Guardian – business",
-"lien": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
-"note": 4,
-"themes": [
-"Banque centrale",
-"Inflation",
-"Marchés"
-],
-"heure": "2026-12-10T23:02+01:00"
-},
-{
-"id": "6777f57ec7a1",
-"titre": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
-"source": "MarketWatch",
-"lien": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
-"note": 4,
-"themes": [
-"Banque centrale",
-"Marchés",
-"Budget & souverains"
-],
-"heure": "2026-12-10T22:39+01:00"
-},
-{
-"id": "f29af8c7d36a",
-"titre": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
-"source": "CNBC – marchés",
-"lien": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
-"note": 4,
+"id": "e7f354047077",
+"titre": "Budget 2027 : l’Etat et ses opérateurs assumeront « plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros, annonce le ministre de l’économie, Roland Lescure",
+"source": "Le Monde – économie",
+"lien": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-l-etat-et-ses-operateurs-assumeront-plus-de-la-moitie-de-l-effort-supplementaire-de-4-milliards-d-euros-annonce-le-ministre-de-l-economie-roland-lescure_6821203_823448.html",
+"note": 3,
 "themes": [
 "Risque & crédit",
-"Marchés",
 "Budget & souverains"
 ],
-"heure": "2026-12-10T13:42+01:00"
+"heure": "2026-12-12T21:05+01:00"
+},
+{
+"id": "96ffd0af4fb5",
+"titre": "Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.",
+"source": "MarketWatch",
+"lien": "https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf?mod=mw_rss_topstories",
+"note": 3,
+"themes": [
+"Banque centrale",
+"Marchés"
+],
+"heure": "2026-12-12T18:00+01:00"
 },
 {
 "id": "1087fe3c9fae",
@@ -861,16 +858,13 @@
 "heure": "2026-12-11T01:30+01:00"
 },
 {
-"id": "68b80de40971",
-"titre": "Brazil taps low Chinese interest rates with its first ‘panda bond’",
-"source": "Financial Times",
-"lien": "https://www.ft.com/content/8af6564e-9a66-47fb-a533-36185b43224b?syn-25a6b1a6=1",
-"note": 3,
-"themes": [
-"Banque centrale",
-"Budget & souverains"
-],
-"heure": "2026-12-10T17:23+01:00"
+"id": "85baf6f74321",
+"titre": "« Le bitcoin pourrait devoir s’appuyer sur des mécanismes de coordination qu’il avait voulu dépasser »",
+"source": "Le Monde – économie",
+"lien": "https://www.lemonde.fr/idees/article/2026/12/12/le-bitcoin-pourrait-devoir-s-appuyer-sur-des-mecanismes-de-coordination-qu-il-avait-voulu-depasser_6821191_3232.html",
+"note": 2,
+"themes": [],
+"heure": "2026-12-12T18:30+01:00"
 }
 ],
 "wraps_du_mois": [
@@ -884,5 +878,5 @@
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "c9c8f82db5f26b06"
+"empreinte": "0c76cb08a61697c8"
 }
