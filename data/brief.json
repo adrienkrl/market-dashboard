@@ -1,6 +1,6 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-12-13T08:41+01:00",
+"genere_le": "2026-12-13T10:41+01:00",
 "date": "2026-12-13",
 "jour": "dimanche",
 "drapeaux": {
@@ -548,11 +548,11 @@
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
 "date": "2026-12-13",
-"valeur": "48 533",
-"var_1j": "+1,96 %",
-"var_1sem": "+4,58 %",
-"var_ytd": "-44,54 %",
-"var_mois": "-18,48 %"
+"valeur": "48 230",
+"var_1j": "+1,32 %",
+"var_1sem": "+3,92 %",
+"var_ytd": "-44,89 %",
+"var_mois": "-18,99 %"
 },
 {
 "id": "us_cpi",
@@ -819,6 +819,37 @@
 "heure": "2026-12-11T13:00+01:00"
 },
 {
+"id": "9660110e94bf",
+"titre": "FFF, droits TV… En coulisses, le football français règle ses comptes",
+"source": "La Tribune",
+"lien": "https://www.latribune.fr/article/la-tribune-dimanche/sports/68490389830219/fff-droits-tv-en-coulisses-le-football-francais-regle-ses-comptes",
+"note": 2,
+"themes": [
+"Banque centrale"
+],
+"heure": "2026-12-13T09:45+01:00"
+},
+{
+"id": "584b9e6e6998",
+"titre": "Aston Martin F1 staff quit over deal with Israeli military drone maker Ondas",
+"source": "The Guardian – business",
+"lien": "https://www.theguardian.com/sport/2026/dec/13/aston-martin-f1-staff-quit-israeli-military-drone-maker-ondas",
+"note": 2,
+"themes": [],
+"heure": "2026-12-13T09:00+01:00"
+},
+{
+"id": "b44d171d9b89",
+"titre": "L’écologie du siècle dernier. La chronique de Flora Ghebali",
+"source": "La Tribune",
+"lien": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/4786225883188/l-ecologie-du-siecle-dernier-la-chronique-de-flora-ghebali",
+"note": 2,
+"themes": [
+"Banque centrale"
+],
+"heure": "2026-12-13T08:45+01:00"
+},
+{
 "id": "d35926a1e135",
 "titre": "« Nous ne devons pas laisser l’État décider seul, ni laisser les citoyens seuls face à l’État » : le plaidoyer du président de la fédération de la Mutualité française",
 "source": "La Tribune",
@@ -828,39 +859,6 @@
 "Banque centrale"
 ],
 "heure": "2026-12-13T07:45+01:00"
-},
-{
-"id": "733804ba435e",
-"titre": "Gregory Clerc, directeur général du groupe Castel : « J’ai promis à Pierre Castel de protéger son héritage »",
-"source": "La Tribune",
-"lien": "https://www.latribune.fr/article/la-tribune-dimanche/dimanche-eco/38834974138863/gregory-clerc-directeur-general-du-groupe-castel-j-ai-promis-a-pierre-castel-de-proteger-son-heritage",
-"note": 2,
-"themes": [
-"Emploi & croissance"
-],
-"heure": "2026-12-13T07:15+01:00"
-},
-{
-"id": "9583811376ad",
-"titre": "PEA : changer de banque ou de courtier, un transfert qui peut virer au parcours du combattant",
-"source": "Le Monde – économie",
-"lien": "https://www.lemonde.fr/argent/article/2026/12/13/pea-changer-de-banque-ou-de-courtier-un-transfert-qui-peut-virer-au-parcours-du-combattant_6821343_1657007.html",
-"note": 2,
-"themes": [
-"Marchés"
-],
-"heure": "2026-12-13T06:00+01:00"
-},
-{
-"id": "137fef3b65b0",
-"titre": "These investors didn’t blink when their retirement accounts fell 30%",
-"source": "MarketWatch",
-"lien": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
-"note": 2,
-"themes": [
-"Marchés"
-],
-"heure": "2026-12-12T19:41+01:00"
 }
 ],
 "wraps_du_mois": [
@@ -874,5 +872,5 @@
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "24120151f4d79314"
+"empreinte": "6e4d2acf6d6c88f8"
 }

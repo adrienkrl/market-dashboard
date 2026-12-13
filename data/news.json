@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T08:41+01:00",
+ "updated_at": "2026-12-13T10:41+01:00",
  "keep_hours": 48,
  "items": [
   {
@@ -99,6 +99,48 @@
    "first_seen": "2026-12-11T22:39+01:00"
   },
   {
+   "id": "9660110e94bf",
+   "title": "FFF, droits TV… En coulisses, le football français règle ses comptes",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/sports/68490389830219/fff-droits-tv-en-coulisses-le-football-francais-regle-ses-comptes",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-13T09:45+01:00",
+   "themes": [
+    "Banque centrale"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-13T10:41+01:00"
+  },
+  {
+   "id": "584b9e6e6998",
+   "title": "Aston Martin F1 staff quit over deal with Israeli military drone maker Ondas",
+   "link": "https://www.theguardian.com/sport/2026/dec/13/aston-martin-f1-staff-quit-israeli-military-drone-maker-ondas",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-13T09:00+01:00",
+   "themes": [],
+   "assets": [
+    "dollar"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-13T10:41+01:00"
+  },
+  {
+   "id": "b44d171d9b89",
+   "title": "L’écologie du siècle dernier. La chronique de Flora Ghebali",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/4786225883188/l-ecologie-du-siecle-dernier-la-chronique-de-flora-ghebali",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-13T08:45+01:00",
+   "themes": [
+    "Banque centrale"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-13T10:41+01:00"
+  },
+  {
    "id": "d35926a1e135",
    "title": "« Nous ne devons pas laisser l’État décider seul, ni laisser les citoyens seuls face à l’État » : le plaidoyer du président de la fédération de la Mutualité française",
    "link": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/4562162199795/nous-ne-devons-pas-laisser-l-etat-decider-seul-ni-laisser-les-citoyens-seuls-face-a-l-etat-le-plaidoyer-du-president-de-la-federation-de-la-mutualite-francaise",
@@ -182,6 +224,20 @@
    "assets": [],
    "score": 2,
    "first_seen": "2026-12-12T23:12+01:00"
+  },
+  {
+   "id": "9360b5949f7d",
+   "title": "UK seeks Trump backing for major debt deal for poorer countries",
+   "link": "https://www.theguardian.com/world/2026/dec/12/uk-seeks-trump-backing-for-major-debt-deal-for-poorer-countries",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-12T18:00+01:00",
+   "themes": [
+    "Budget & souverains"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-13T10:41+01:00"
   },
   {
    "id": "25d25ef31120",
@@ -787,18 +843,66 @@
    "first_seen": "2026-12-11T22:39+01:00"
   },
   {
-   "id": "3a08986e9b6e",
-   "title": "Face à Amazon, New York veut mettre fin au « Far West » du secteur de la livraison du dernier kilomètre",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/11/face-a-amazon-new-york-veut-mettre-fin-au-far-west-du-secteur-de-la-livraison-du-dernier-kilometre_6820675_3234.html",
+   "id": "9affba9a4430",
+   "title": "Affaire Nvidia : « Pour gagner la course à l’IA, les Etats-Unis comptent plus sur leur puissance militaire et économique que sur leur supériorité technologique »",
+   "link": "https://www.lemonde.fr/idees/article/2026/12/13/affaire-nvidia-pour-gagner-la-course-a-l-ia-les-etats-unis-comptent-plus-sur-leur-puissance-militaire-et-economique-que-sur-leur-superiorite-technologique_6821364_3232.html",
    "source": "Le Monde – économie",
    "reliability": 2,
-   "published": "2026-12-11T09:30+01:00",
+   "published": "2026-12-13T10:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-13T10:41+01:00"
+  },
+  {
+   "id": "2636db0e0189",
+   "title": "Belgique : faute d'accord sur le budget, le Premier ministre Bart De Wever jette l'éponge",
+   "link": "https://www.latribune.fr/article/economie/international/45483692642512/belgique-faute-daccord-sur-le-budget-le-premier-ministre-bart-de-wever-jette-leponge",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-13T09:58+01:00",
    "themes": [
-    "Emploi & croissance"
+    "Budget & souverains"
    ],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-11T22:39+01:00"
+   "score": 1,
+   "first_seen": "2026-12-13T10:41+01:00"
+  },
+  {
+   "id": "d50623654663",
+   "title": "UK and Denmark exploring youth mobility scheme to get round exclusion from EU deal",
+   "link": "https://www.theguardian.com/world/2026/dec/13/uk-and-denmark-exploring-youth-mobility-scheme-to-get-round-exclusion-from-eu-deal",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-13T09:40+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-13T10:41+01:00"
+  },
+  {
+   "id": "092e97c1da01",
+   "title": "Clément Beaune haut-commissaire à la Stratégie et au Plan : « Parcoursup n’est qu’un révélateur de problèmes »",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/politique/5196336002136414/clement-beaune-haut-commissaire-a-la-strategie-et-au-plan-parcoursup-n-est-qu-un-revelateur-de-problemes",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-13T09:15+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-13T10:41+01:00"
+  },
+  {
+   "id": "f9b23073b6c5",
+   "title": "OPINION. « ONU : la France ne peut pas se dérober », par Pierre-Henri Guignard, ancien secrétaire général de la COP21",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/41319030992096/opinion-onu-la-france-ne-peut-pas-se-derober-par-pierre-henri-guignard-ancien-secretaire-general-de-la-cop21",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-13T08:45+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-13T10:41+01:00"
   },
   {
    "id": "46d262ed1a02",
@@ -887,6 +991,18 @@
    "first_seen": "2026-12-13T08:41+01:00"
   },
   {
+   "id": "393b80fc6c30",
+   "title": "Palace warning over Andrew bankers' North Korea links",
+   "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-13T07:01+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-13T10:41+01:00"
+  },
+  {
    "id": "dda466e341cf",
    "title": "Can Europe create a rival to Elon Musk’s Starlink?",
    "link": "https://www.theguardian.com/business/2026/dec/13/can-europe-create-satellite-rival-to-elon-musk-starlink",
@@ -897,6 +1013,18 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-13T08:41+01:00"
+  },
+  {
+   "id": "fd2a1dcc2351",
+   "title": "The four key items in Andy Burnham’s bulging in-tray",
+   "link": "https://www.theguardian.com/global/2026/dec/13/the-four-key-items-in-andy-burnhams-bulging-in-tray",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-13T07:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-13T10:41+01:00"
   },
   {
    "id": "fd2f0a7c7797",
@@ -1021,6 +1149,30 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-13T08:41+01:00"
+  },
+  {
+   "id": "3e291854af13",
+   "title": "How to keep your parcels safe from thieves ahead of Christmas",
+   "link": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-13T02:30+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-13T10:41+01:00"
+  },
+  {
+   "id": "d09c49a748d8",
+   "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+   "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-13T01:27+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-13T10:41+01:00"
   },
   {
    "id": "d4774922ef7b",
@@ -1189,6 +1341,18 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-12T23:12+01:00"
+  },
+  {
+   "id": "72424a68bfbc",
+   "title": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
+   "link": "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-12T18:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-13T10:41+01:00"
   },
   {
    "id": "f7e2fe5641dc",
@@ -2229,92 +2393,6 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-11T22:39+01:00"
-  },
-  {
-   "id": "a4c4d1f02c52",
-   "title": "OPINION. « Géopolitique des Corridors et Supply Chains : enjeux et opportunités »",
-   "link": "https://www.latribune.fr/article/idees/3183962997017914/opinion-geopolitique-des-corridors-et-supply-chains-enjeux-et-opportunites",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-11T10:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-11T22:39+01:00"
-  },
-  {
-   "id": "f68a42577fa1",
-   "title": "STMICROELECTRONICS : Une perspective «terrifiante», l&#039;arrêt d&#039;un gigantesque chantier de centre de données secoue les valeurs de l&#039;IA, Schneider Electric et STMicro reculent à Paris",
-   "link": "https://www.tradingsat.com/stmicroelectronics-NL0000226223/actualites/stmicroelectronics-une-perspective-terrifiante-l-arret-d-un-gigantesque-chantier-de-centre-de-donnees-secoue-les-valeurs-de-l-ia-schneider-electric-et-stmicro-reculent-a-paris-1175440.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-11T09:57+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-11T22:39+01:00"
-  },
-  {
-   "id": "3e2ada25346a",
-   "title": "BAE Systems wins £3.9bn deal with RAF weeks after revealing job cut plans",
-   "link": "https://www.theguardian.com/business/2026/dec/11/bae-systems-wins-deal-with-raf-weeks-after-revealing-job-cut-plans",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-11T09:53+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-11T22:39+01:00"
-  },
-  {
-   "id": "e59ffffb1696",
-   "title": "OPINION. « Frais coupe-files, quotas de médecine esthétique : la rémunération des médecins en jeu ? »",
-   "link": "https://www.latribune.fr/article/idees/43154815969684/opinion-frais-coupe-files-quotas-de-medecine-esthetique-la-remuneration-des-medecins-en-jeu",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-11T09:35+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-11T22:39+01:00"
-  },
-  {
-   "id": "efd9215eeb1e",
-   "title": "Where Trump and Democrats could compromise on US energy policy",
-   "link": "https://www.ft.com/content/293169d2-7f91-4d49-b0d6-e1d0df39c964?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-11T09:07+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-12T23:12+01:00"
-  },
-  {
-   "id": "8305032ccf6a",
-   "title": "AYVENS (ex-ALD)  : Structure en englobante haussière",
-   "link": "https://www.tradingsat.com/ayvens-ex-ald-FR0013258662/conseils/ayvens-ex-ald-structure-en-englobante-haussiere-1175436.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-11T09:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-11T22:39+01:00"
-  },
-  {
-   "id": "a23d10800254",
-   "title": "CAC 40 : L’indice parisien a ouvert la séance en baisse de -1.52%",
-   "link": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-lindice-parisien-a-ouvert-la-seance-en-baisse-de-152-1175437.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-11T09:00+01:00",
-   "themes": [],
-   "assets": [
-    "cac 40"
-   ],
-   "score": 1,
-   "first_seen": "2026-12-12T23:12+01:00"
   }
  ],
  "errors": {},
