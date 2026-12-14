@@ -1,8 +1,8 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-12-13T10:41+01:00",
-"date": "2026-12-13",
-"jour": "dimanche",
+"genere_le": "2026-12-14T08:43+01:00",
+"date": "2026-12-14",
+"jour": "lundi",
 "drapeaux": {
 "rapport_mensuel_a_ecrire": false,
 "lendemain_reunion": [],
@@ -13,7 +13,7 @@
 "id": "fed_upper",
 "groupe": "policy",
 "libelle": "Fed funds – borne haute",
-"date": "2026-12-12",
+"date": "2026-12-13",
 "valeur": "4,00 – 4,25 %",
 "var_1j": "+0 pb",
 "var_1sem": "+25 pb",
@@ -29,7 +29,8 @@
 "var_1j": "+0 pb",
 "var_1sem": "+0 pb",
 "var_ytd": "+50 pb",
-"var_mois": "+0 pb"
+"var_mois": "+0 pb",
+"attention": "Source en erreur, dernière valeur connue : source injoignable (ReadTimeout)"
 },
 {
 "id": "boe_bank",
@@ -46,9 +47,9 @@
 "id": "boj_call",
 "groupe": "policy",
 "libelle": "BoJ – taux call JJ (cible de politique)",
-"date": "2026-12-09",
+"date": "2026-12-10",
 "valeur": "1,23 %",
-"var_1j": "+0 pb",
+"var_1j": "-0 pb",
 "var_1sem": "+0 pb",
 "var_ytd": "+50 pb",
 "var_mois": "+0 pb"
@@ -62,7 +63,8 @@
 "var_1j": "-0 pb",
 "var_1sem": "-0 pb",
 "var_ytd": "+52 pb",
-"var_mois": "-0 pb"
+"var_mois": "-0 pb",
+"attention": "Source en erreur, dernière valeur connue : source injoignable (ReadTimeout)"
 },
 {
 "id": "sofr",
@@ -172,12 +174,12 @@
 "id": "jp10y",
 "groupe": "govt",
 "libelle": "JGB 10 ans",
-"date": "2026-12-10",
-"valeur": "2,68 %",
-"var_1j": "-1 pb",
-"var_1sem": "-13 pb",
-"var_ytd": "+62 pb",
-"var_mois": "-3 pb"
+"date": "2026-12-11",
+"valeur": "2,59 %",
+"var_1j": "-10 pb",
+"var_1sem": "-20 pb",
+"var_ytd": "+52 pb",
+"var_mois": "-12 pb"
 },
 {
 "id": "oat_bund",
@@ -256,34 +258,34 @@
 "id": "eurusd",
 "groupe": "fx",
 "libelle": "EUR/USD",
-"date": "2026-12-11",
-"valeur": "1,0762",
-"var_1j": "-1,20 %",
-"var_1sem": "-0,47 %",
-"var_ytd": "-8,39 %",
-"var_mois": "-1,57 %"
+"date": "2026-12-14",
+"valeur": "1,0782",
+"var_1j": "+0,18 %",
+"var_1sem": "-0,37 %",
+"var_ytd": "-8,22 %",
+"var_mois": "-1,39 %"
 },
 {
 "id": "usdjpy",
 "groupe": "fx",
 "libelle": "USD/JPY",
-"date": "2026-12-11",
-"valeur": "161,56",
-"var_1j": "+0,29 %",
-"var_1sem": "+0,39 %",
-"var_ytd": "+3,29 %",
-"var_mois": "+1,25 %"
+"date": "2026-12-14",
+"valeur": "161,63",
+"var_1j": "+0,04 %",
+"var_1sem": "+0,55 %",
+"var_ytd": "+3,34 %",
+"var_mois": "+1,30 %"
 },
 {
 "id": "gbpusd",
 "groupe": "fx",
 "libelle": "GBP/USD",
-"date": "2026-12-12",
-"valeur": "1,2918",
-"var_1j": "+0,08 %",
-"var_1sem": "-0,54 %",
-"var_ytd": "-4,08 %",
-"var_mois": "-1,36 %"
+"date": "2026-12-14",
+"valeur": "1,2904",
+"var_1j": "-0,10 %",
+"var_1sem": "-0,62 %",
+"var_ytd": "-4,18 %",
+"var_mois": "-1,47 %"
 },
 {
 "id": "eurgbp",
@@ -300,34 +302,34 @@
 "id": "usdchf",
 "groupe": "fx",
 "libelle": "USD/CHF",
-"date": "2026-12-13",
-"valeur": "0,8625",
-"var_1j": "+0,00 %",
-"var_1sem": "+1,30 %",
-"var_ytd": "+8,94 %",
-"var_mois": "+3,10 %"
+"date": "2026-12-14",
+"valeur": "0,8639",
+"var_1j": "+0,16 %",
+"var_1sem": "+1,21 %",
+"var_ytd": "+9,12 %",
+"var_mois": "+3,27 %"
 },
 {
 "id": "usdcny",
 "groupe": "fx",
 "libelle": "USD/CNY",
-"date": "2026-12-13",
-"valeur": "6,6762",
-"var_1j": "+0,06 %",
-"var_1sem": "+0,32 %",
-"var_ytd": "-4,57 %",
-"var_mois": "+0,18 %"
+"date": "2026-12-14",
+"valeur": "6,6859",
+"var_1j": "+0,15 %",
+"var_1sem": "+0,24 %",
+"var_ytd": "-4,43 %",
+"var_mois": "+0,33 %"
 },
 {
 "id": "dxy",
 "groupe": "fx",
 "libelle": "Dollar Index (DXY)",
-"date": "2026-12-11",
-"valeur": "105,51",
-"var_1j": "-0,15 %",
-"var_1sem": "+0,58 %",
-"var_ytd": "+7,36 %",
-"var_mois": "+1,07 %"
+"date": "2026-12-14",
+"valeur": "105,57",
+"var_1j": "+0,05 %",
+"var_1sem": "+0,89 %",
+"var_ytd": "+7,41 %",
+"var_mois": "+1,13 %"
 },
 {
 "id": "spx",
@@ -399,23 +401,23 @@
 "id": "nikkei",
 "groupe": "equity",
 "libelle": "Nikkei 225",
-"date": "2026-12-11",
-"valeur": "57 564,60",
-"var_1j": "-3,76 %",
-"var_1sem": "-3,97 %",
-"var_ytd": "+14,35 %",
-"var_mois": "-4,17 %"
+"date": "2026-12-14",
+"valeur": "58 683,60",
+"var_1j": "+1,94 %",
+"var_1sem": "-1,58 %",
+"var_ytd": "+16,58 %",
+"var_mois": "-2,31 %"
 },
 {
 "id": "hsi",
 "groupe": "equity",
 "libelle": "Hang Seng",
-"date": "2026-12-11",
-"valeur": "22 227,40",
-"var_1j": "-0,88 %",
-"var_1sem": "-0,20 %",
-"var_ytd": "-13,28 %",
-"var_mois": "-2,95 %"
+"date": "2026-12-14",
+"valeur": "22 350,20",
+"var_1j": "+0,55 %",
+"var_1sem": "-0,01 %",
+"var_ytd": "-12,80 %",
+"var_mois": "-2,41 %"
 },
 {
 "id": "em",
@@ -481,23 +483,23 @@
 "id": "brent",
 "groupe": "commo",
 "libelle": "Brent ($/b)",
-"date": "2026-12-11",
-"valeur": "83,04",
-"var_1j": "-7,92 %",
-"var_1sem": "-9,37 %",
-"var_ytd": "+36,47 %",
-"var_mois": "-13,19 %"
+"date": "2026-12-14",
+"valeur": "83,67",
+"var_1j": "-1,30 %",
+"var_1sem": "-6,92 %",
+"var_ytd": "+37,50 %",
+"var_mois": "-12,53 %"
 },
 {
 "id": "wti",
 "groupe": "commo",
 "libelle": "WTI ($/b)",
-"date": "2026-12-11",
-"valeur": "77,20",
-"var_1j": "-5,75 %",
-"var_1sem": "-7,16 %",
-"var_ytd": "+34,45 %",
-"var_mois": "-6,31 %"
+"date": "2026-12-14",
+"valeur": "77,74",
+"var_1j": "+0,70 %",
+"var_1sem": "-4,72 %",
+"var_ytd": "+35,39 %",
+"var_mois": "-5,66 %"
 },
 {
 "id": "ttf",
@@ -514,45 +516,45 @@
 "id": "gold",
 "groupe": "commo",
 "libelle": "Or ($/oz)",
-"date": "2026-12-11",
-"valeur": "3 743,7",
-"var_1j": "-0,06 %",
-"var_1sem": "-1,05 %",
-"var_ytd": "-13,76 %",
-"var_mois": "+2,13 %"
+"date": "2026-12-14",
+"valeur": "3 723,8",
+"var_1j": "-0,53 %",
+"var_1sem": "-1,61 %",
+"var_ytd": "-14,22 %",
+"var_mois": "+1,58 %"
 },
 {
 "id": "silver",
 "groupe": "commo",
 "libelle": "Argent ($/oz)",
-"date": "2026-12-11",
-"valeur": "43,68",
-"var_1j": "-0,50 %",
-"var_1sem": "-4,38 %",
-"var_ytd": "-37,72 %",
-"var_mois": "+1,78 %"
+"date": "2026-12-14",
+"valeur": "43,19",
+"var_1j": "-0,25 %",
+"var_1sem": "-3,25 %",
+"var_ytd": "-38,43 %",
+"var_mois": "+0,62 %"
 },
 {
 "id": "copper",
 "groupe": "commo",
 "libelle": "Cuivre ($/lb)",
-"date": "2026-12-11",
-"valeur": "5,464",
-"var_1j": "-0,20 %",
-"var_1sem": "-2,04 %",
-"var_ytd": "-2,95 %",
-"var_mois": "+0,04 %"
+"date": "2026-12-14",
+"valeur": "5,405",
+"var_1j": "+0,31 %",
+"var_1sem": "-1,16 %",
+"var_ytd": "-3,99 %",
+"var_mois": "-1,03 %"
 },
 {
 "id": "btc",
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
-"date": "2026-12-13",
-"valeur": "48 230",
-"var_1j": "+1,32 %",
-"var_1sem": "+3,92 %",
-"var_ytd": "-44,89 %",
-"var_mois": "-18,99 %"
+"date": "2026-12-14",
+"valeur": "47 390",
+"var_1j": "-0,41 %",
+"var_1sem": "-0,03 %",
+"var_ytd": "-45,85 %",
+"var_mois": "-20,40 %"
 },
 {
 "id": "us_cpi",
@@ -661,34 +663,17 @@
 "raison": "Données propriétaires S&P Global / HCOB, non redistribuables gratuitement."
 }
 ],
-"agenda_3_jours": [],
+"agenda_3_jours": [
+{
+"date": "2026-12-16",
+"heure_paris": "14:30",
+"evenement": "Ventes au détail US",
+"importance": 2,
+"consensus": "n.d."
+}
+],
 "publie_depuis_hier": [],
 "evenements_de_la_semaine": [
-{
-"date": "2026-12-07",
-"heure_paris": "11:00",
-"evenement": "PIB zone euro",
-"importance": 2,
-"consensus": "n.d.",
-"valeurs": [
-{
-"serie": "PIB zone euro (t/t)",
-"precedent": "0,4 %"
-}
-]
-},
-{
-"date": "2026-12-07",
-"heure_paris": "19:00",
-"evenement": "Adjudication Trésor US – 3-Year Note",
-"importance": 1,
-"consensus": "n.d.",
-"rendement_precedent": "4,627 %",
-"rendement_servi": "4,819 %",
-"bid_to_cover": "2,74",
-"variation": "+19,2 pb",
-"note": "Montant offert : 58 Md$"
-},
 {
 "date": "2026-12-08",
 "heure_paris": "19:00",
@@ -747,6 +732,43 @@
 ],
 "top10_actualites": [
 {
+"id": "9d6963ef2fa2",
+"titre": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+"source": "MarketWatch",
+"lien": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+"note": 4,
+"themes": [
+"Banque centrale",
+"Inflation"
+],
+"heure": "2026-12-13T16:56+01:00"
+},
+{
+"id": "834bf7488613",
+"titre": "Bank of England expected to raise interest rates for second month in row",
+"source": "The Guardian – business",
+"lien": "https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row",
+"note": 4,
+"themes": [
+"Banque centrale",
+"Inflation"
+],
+"heure": "2026-12-13T16:00+01:00"
+},
+{
+"id": "f76bbfa3b29e",
+"titre": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
+"source": "MarketWatch",
+"lien": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
+"note": 4,
+"themes": [
+"Banque centrale",
+"Emploi & croissance",
+"Marchés"
+],
+"heure": "2026-12-13T15:00+01:00"
+},
+{
 "id": "d2bd2e14ddf7",
 "titre": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
 "source": "MarketWatch",
@@ -759,29 +781,27 @@
 "heure": "2026-12-12T20:50+01:00"
 },
 {
-"id": "16aab0f403ec",
-"titre": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-"source": "MarketWatch",
-"lien": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
-"note": 4,
-"themes": [
-"Banque centrale",
-"Marchés",
-"Budget & souverains"
-],
-"heure": "2026-12-11T22:41+01:00"
-},
-{
-"id": "8af967f48c05",
-"titre": "US stocks recover after sell-off",
+"id": "d561303bd15a",
+"titre": "US stocks to shake off AI jitters with double-digit gains in 2027, say Wall Street banks",
 "source": "Financial Times",
-"lien": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
-"note": 4,
+"lien": "https://www.ft.com/content/4349e327-add7-47de-bdfe-8de83ab09af1?syn-25a6b1a6=1",
+"note": 3,
 "themes": [
 "Risque & crédit",
 "Marchés"
 ],
-"heure": "2026-12-11T22:09+01:00"
+"heure": "2026-12-14T06:00+01:00"
+},
+{
+"id": "1994d5efc09f",
+"titre": "Bank of Japan Accounts (December 10)",
+"source": "Banque du Japon",
+"lien": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
+"note": 3,
+"themes": [
+"Banque centrale"
+],
+"heure": "2026-12-14T02:00+01:00"
 },
 {
 "id": "e7f354047077",
@@ -808,69 +828,39 @@
 "heure": "2026-12-12T18:00+01:00"
 },
 {
-"id": "1087fe3c9fae",
-"titre": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+"id": "2a8078b1f2e3",
+"titre": "North Sea oil and gas drillers may be forced to fund carbon capture scheme",
 "source": "The Guardian – business",
-"lien": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
-"note": 3,
-"themes": [
-"Banque centrale"
-],
-"heure": "2026-12-11T13:00+01:00"
-},
-{
-"id": "9660110e94bf",
-"titre": "FFF, droits TV… En coulisses, le football français règle ses comptes",
-"source": "La Tribune",
-"lien": "https://www.latribune.fr/article/la-tribune-dimanche/sports/68490389830219/fff-droits-tv-en-coulisses-le-football-francais-regle-ses-comptes",
-"note": 2,
-"themes": [
-"Banque centrale"
-],
-"heure": "2026-12-13T09:45+01:00"
-},
-{
-"id": "584b9e6e6998",
-"titre": "Aston Martin F1 staff quit over deal with Israeli military drone maker Ondas",
-"source": "The Guardian – business",
-"lien": "https://www.theguardian.com/sport/2026/dec/13/aston-martin-f1-staff-quit-israeli-military-drone-maker-ondas",
+"lien": "https://www.theguardian.com/business/2026/dec/14/north-sea-oil-gas-drillers-carbon-capture-scheme",
 "note": 2,
 "themes": [],
-"heure": "2026-12-13T09:00+01:00"
+"heure": "2026-12-14T08:00+01:00"
 },
 {
-"id": "b44d171d9b89",
-"titre": "L’écologie du siècle dernier. La chronique de Flora Ghebali",
-"source": "La Tribune",
-"lien": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/4786225883188/l-ecologie-du-siecle-dernier-la-chronique-de-flora-ghebali",
+"id": "c6fa543558a3",
+"titre": "Stocks rise as traders hold out hope for ‘Santa rally’",
+"source": "Financial Times",
+"lien": "https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070?syn-25a6b1a6=1",
 "note": 2,
 "themes": [
-"Banque centrale"
+"Marchés"
 ],
-"heure": "2026-12-13T08:45+01:00"
-},
-{
-"id": "d35926a1e135",
-"titre": "« Nous ne devons pas laisser l’État décider seul, ni laisser les citoyens seuls face à l’État » : le plaidoyer du président de la fédération de la Mutualité française",
-"source": "La Tribune",
-"lien": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/4562162199795/nous-ne-devons-pas-laisser-l-etat-decider-seul-ni-laisser-les-citoyens-seuls-face-a-l-etat-le-plaidoyer-du-president-de-la-federation-de-la-mutualite-francaise",
-"note": 2,
-"themes": [
-"Banque centrale"
-],
-"heure": "2026-12-13T07:45+01:00"
+"heure": "2026-12-14T07:19+01:00"
 }
 ],
 "wraps_du_mois": [
 "content/wraps/2026-12-04.md",
 "content/wraps/2026-12-11.md"
 ],
-"alertes_sources": {},
+"alertes_sources": {
+"ecb_dfr": "source injoignable (ReadTimeout)",
+"estr": "source injoignable (ReadTimeout)"
+},
 "controles_du_mois": {
 "mois": "2026-12",
-"textes_controles": 22,
+"textes_controles": 24,
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "6e4d2acf6d6c88f8"
+"empreinte": "f72f6ca53b8edbe2"
 }
