@@ -1,46 +1,7 @@
 {
- "refreshed_at": "2026-12-14T08:43+01:00",
- "updated_at": "2026-12-14T08:43+01:00",
+ "refreshed_at": "2026-12-15T08:41+01:00",
+ "updated_at": "2026-12-15T08:41+01:00",
  "events": [
-  {
-   "id": "ea_gdp-2026-12-07",
-   "kind": "macro",
-   "label": "PIB zone euro",
-   "stars": 2,
-   "date": "2026-12-07",
-   "time_paris": "2026-12-07T11:00+01:00",
-   "series": "ea_gdp",
-   "series2": null,
-   "source": "Eurostat – calendrier de diffusion",
-   "url": "https://ec.europa.eu/eurostat/news/release-calendar",
-   "values": {
-    "ea_gdp": {
-     "label": "PIB zone euro (t/t)",
-     "unit": "%",
-     "previous": 0.4,
-     "previous_period": "2026-07-01"
-    }
-   }
-  },
-  {
-   "id": "ust-91282CSB8-2026-12-07",
-   "kind": "auction",
-   "cusip": "91282CSB8",
-   "sec_type": "Note",
-   "term": "3-Year",
-   "label": "Adjudication Trésor US – 3-Year Note",
-   "stars": 1,
-   "date": "2026-12-07",
-   "time_paris": "2026-12-07T19:00+01:00",
-   "note": "Montant offert : 58 Md$",
-   "source": "TreasuryDirect",
-   "url": "https://www.treasurydirect.gov/auctions/upcoming/",
-   "previous": 4.627,
-   "previous_date": "2026-11-09",
-   "actual": 4.819,
-   "bid_to_cover": 2.74,
-   "change_bp": 19.2
-  },
   {
    "id": "ust-91282CRX1-2026-12-08",
    "kind": "auction",
