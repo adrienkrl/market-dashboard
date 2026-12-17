@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T19:28+01:00",
+ "updated_at": "2026-12-17T23:49+01:00",
  "keep_hours": 48,
  "items": [
   {
@@ -18,6 +18,22 @@
    "assets": [],
    "score": 5,
    "first_seen": "2026-12-16T08:42+01:00"
+  },
+  {
+   "id": "b4314e635f40",
+   "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+   "source": "Fed – communiqués",
+   "reliability": 3,
+   "published": "2026-12-17T21:30+01:00",
+   "themes": [
+    "Banque centrale"
+   ],
+   "assets": [
+    "dollar"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-17T23:49+01:00"
   },
   {
    "id": "588ee64bdaee",
@@ -333,6 +349,34 @@
    "assets": [],
    "score": 3,
    "first_seen": "2026-12-16T18:15+01:00"
+  },
+  {
+   "id": "c74017536a03",
+   "title": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
+   "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-17T23:27+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-17T23:49+01:00"
+  },
+  {
+   "id": "c99479ceef26",
+   "title": "How Friday’s record $9 trillion ‘triple witching’ could clear a path for a monster year-end rally",
+   "link": "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-17T21:43+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-17T23:49+01:00"
   },
   {
    "id": "292a288adabd",
@@ -1216,63 +1260,102 @@
    "first_seen": "2026-12-16T08:42+01:00"
   },
   {
-   "id": "d15e2ca10116",
-   "title": "We wish you a miserable Christmas",
-   "link": "https://www.ft.com/content/d4057925-6f9e-44a5-9596-9017963f7dd1?syn-25a6b1a6=1",
+   "id": "92ab4e3bebac",
+   "title": "For the first time since the 1930s, more people left the U.S. than moved here. Here’s what it means for Social Security.",
+   "link": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-17T23:31+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-17T23:49+01:00"
+  },
+  {
+   "id": "95522b213dbf",
+   "title": "FirstFT: Nasdaq soars as AI optimism returns",
+   "link": "https://www.ft.com/content/e1ec8814-a5fd-4137-a4f8-8ed94122995c?syn-25a6b1a6=1",
    "source": "Financial Times",
    "reliability": 2,
-   "published": "2026-12-15T22:00+01:00",
-   "themes": [
-    "Marchés"
+   "published": "2026-12-17T22:43+01:00",
+   "themes": [],
+   "assets": [
+    "nasdaq"
    ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-16T08:42+01:00"
+   "score": 1,
+   "first_seen": "2026-12-17T23:49+01:00"
   },
   {
-   "id": "316ef0a9858e",
-   "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
-   "link": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
-   "source": "CNBC – marchés",
-   "reliability": 2,
-   "published": "2026-12-15T21:25+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-16T08:42+01:00"
-  },
-  {
-   "id": "404f10b5a91d",
-   "title": "Budget 2027 : des lignes de TER menacées dans trois régions en raison d’une baisse des compensations annuelles versées par l’Etat",
-   "link": "https://www.lemonde.fr/politique/article/2026/12/15/budget-2027-des-lignes-de-ter-menacees-dans-trois-regions-en-raison-d-une-baisse-des-compensations-annuelles-versees-par-l-etat_6821910_823448.html",
+   "id": "edc09a19756b",
+   "title": "SNCF : la grève sur la ligne L, en banlieue ouest de Paris, reconduite jusqu’à lundi",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/17/sncf-la-greve-sur-la-ligne-l-en-banlieue-ouest-de-paris-reconduite-jusqu-a-lundi_6822623_3234.html",
    "source": "Le Monde – économie",
    "reliability": 2,
-   "published": "2026-12-15T20:39+01:00",
-   "themes": [
-    "Budget & souverains"
-   ],
+   "published": "2026-12-17T22:43+01:00",
+   "themes": [],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-16T08:42+01:00"
+   "score": 1,
+   "first_seen": "2026-12-17T23:49+01:00"
   },
   {
-   "id": "3e268951cce1",
-   "title": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
-   "link": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
+   "id": "40c3cf6b0ec3",
+   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+   "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-17T22:20+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-17T23:49+01:00"
+  },
+  {
+   "id": "62b8b2ab5862",
+   "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+   "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-17T21:47+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-17T23:49+01:00"
+  },
+  {
+   "id": "3f428e0e8374",
+   "title": "Paris-Toulouse : des « dégâts très importants » sur 200 kilomètres de voies sur la ligne Intercités, selon la SNCF",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/17/paris-toulouse-des-degats-tres-importants-sur-200-kilometres-de-voies-sur-la-ligne-intercites-selon-la-sncf_6822617_3234.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-17T20:51+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-17T23:49+01:00"
+  },
+  {
+   "id": "d8378a8818a1",
+   "title": "Labour is finally getting serious about cutting energy costs. About time too | Nils Pratley",
+   "link": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/17/labour-cutting-energy-costs",
    "source": "The Guardian – business",
    "reliability": 2,
-   "published": "2026-12-15T20:02+01:00",
-   "themes": [
-    "Budget & souverains"
-   ],
-   "assets": [
-    "oil",
-    "gas"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-16T08:42+01:00"
+   "published": "2026-12-17T19:29+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-17T23:49+01:00"
+  },
+  {
+   "id": "d020e16f8faa",
+   "title": "OPINION. « Usines, nucléaire, IA : et si les Français étaient bien plus « YIMBY » qu’on ne le croit ? », par Joan Larroumec, président du Cercle Hypérion",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/12760787340102/opinion-usines-nucleaire-ia-et-si-les-francais-etaient-bien-plus-yimby-qu-on-ne-le-croit-par-joan-larroumec-president-du-cercle-hyperion",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-17T19:29+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-17T23:49+01:00"
   },
   {
    "id": "ab4ecc79afed",
@@ -3426,174 +3509,6 @@
    "source": "Financial Times",
    "reliability": 2,
    "published": "2026-12-16T01:01+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T08:42+01:00"
-  },
-  {
-   "id": "fb8392ef6d4e",
-   "title": "Warren Buffett’s will: Radical transparency or TMI?",
-   "link": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-15T23:48+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T08:42+01:00"
-  },
-  {
-   "id": "648bc9e12471",
-   "title": "Principal Financial’s 401(k) plans are back online following cybersecurity outage",
-   "link": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-15T23:30+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T08:42+01:00"
-  },
-  {
-   "id": "09543a7a786f",
-   "title": "London tube drivers’ strike called off after last-minute talks",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/15/tube-drivers-strike-called-off-last-minute-talks-tfl-london-uk",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-15T23:26+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T08:42+01:00"
-  },
-  {
-   "id": "18d5e13673d9",
-   "title": "Rand Paul’s new proposal: No Social Security for the children of rich people",
-   "link": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-15T22:44+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T08:42+01:00"
-  },
-  {
-   "id": "bd0975990b5d",
-   "title": "Trump talks up fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
-   "link": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-15T22:24+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T08:42+01:00"
-  },
-  {
-   "id": "6cccb643390a",
-   "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
-   "link": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-15T22:08+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T08:42+01:00"
-  },
-  {
-   "id": "20a28d2747cf",
-   "title": "OPINION. «  Lire c’est vivre ! » , par Luce Perrot, présidente-fondatrice de Lire la Société",
-   "link": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/30107509896115/opinion-lire-c-est-vivre-par-luce-perrot-presidente-fondatrice-de-lire-la-societe",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-15T21:45+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T08:42+01:00"
-  },
-  {
-   "id": "f5b80dcbb850",
-   "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
-   "link": "https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html",
-   "source": "CNBC – marchés",
-   "reliability": 2,
-   "published": "2026-12-15T21:10+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T08:42+01:00"
-  },
-  {
-   "id": "c3308d5ec572",
-   "title": "Nigeria conducting ‘witch-hunt’ against ex-petroleum minister, UK court told",
-   "link": "https://www.ft.com/content/0049aa96-7352-4714-a0df-0029c54f281c?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-15T20:47+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T08:42+01:00"
-  },
-  {
-   "id": "a8692959e697",
-   "title": "Marché du timbre : un 1 franc vermillon à 150 000 euros et un 5 francs « Empire » rarissime à 125 000 euros",
-   "link": "https://www.lemonde.fr/argent/article/2026/12/15/marche-du-timbre-un-1-franc-vermillon-a-150-000-euros-et-un-5-francs-empire-rarissime-a-125-000-euros_6821904_1657007.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-15T20:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T08:42+01:00"
-  },
-  {
-   "id": "babbcc75a5e3",
-   "title": "« Un réseau fragile et figé depuis un siècle » : la Cour des comptes appelle à faire le ménage dans les sous-préfectures",
-   "link": "https://www.lemonde.fr/politique/article/2026/12/15/un-reseau-fragile-et-fige-depuis-un-siecle-la-cour-des-comptes-appelle-a-faire-le-menage-dans-les-sous-prefectures_6821905_823448.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-15T20:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T08:42+01:00"
-  },
-  {
-   "id": "8d45148da52e",
-   "title": "SNP stands in way of Burnham’s plan to water down UK electric vehicle target",
-   "link": "https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-15T19:40+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T08:42+01:00"
-  },
-  {
-   "id": "c4ee16bf2a3e",
-   "title": "The Guardian view on Andy Burnham’s 10-year plan: taking back control of the cost of living | Editorial",
-   "link": "https://www.theguardian.com/commentisfree/2026/dec/15/the-guardian-view-on-andy-burnhams-10-year-plan-taking-back-control-of-the-cost-of-living",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-15T19:30+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T08:42+01:00"
-  },
-  {
-   "id": "ed27c3c2705c",
-   "title": "Pour atténuer les nuisances aériennes, l’aide à l’insonorisation des habitations proches des aéroports est améliorée",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/15/pour-attenuer-les-nuisances-dues-aux-avions-l-aide-a-l-insonorisation-des-habitations-proches-des-aeroports-est-amelioree_6821899_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-15T19:30+01:00",
    "themes": [],
    "assets": [],
    "score": 1,
