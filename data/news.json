@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T19:08+01:00",
+ "updated_at": "2026-12-18T22:34+01:00",
  "keep_hours": 48,
  "items": [
   {
@@ -364,6 +364,77 @@
    "assets": [],
    "score": 3,
    "first_seen": "2026-12-17T08:42+01:00"
+  },
+  {
+   "id": "9300250b8464",
+   "title": "Gas bills to rise by £237 a year from January",
+   "link": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-18T22:26+01:00",
+   "themes": [],
+   "assets": [
+    "gas"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-18T22:34+01:00"
+  },
+  {
+   "id": "b2c71e1346b8",
+   "title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
+   "link": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-18T21:47+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-18T22:34+01:00"
+  },
+  {
+   "id": "f02dea7cfad8",
+   "title": "My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do.",
+   "link": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-18T19:24+01:00",
+   "themes": [
+    "Banque centrale"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-18T22:34+01:00"
+  },
+  {
+   "id": "f49b2b6b19a5",
+   "title": "We traveled to Italy on a Social Security budget — and saved hundreds using AI",
+   "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-18T19:14+01:00",
+   "themes": [
+    "Budget & souverains"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-18T22:34+01:00"
+  },
+  {
+   "id": "ec47a3d373c7",
+   "title": "It is back to basics for investors",
+   "link": "https://www.ft.com/content/78e73d8c-1ef8-4301-9bc1-616503642dfa?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-12-18T19:00+01:00",
+   "themes": [
+    "Marchés",
+    "Budget & souverains"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-18T22:34+01:00"
   },
   {
    "id": "83b8b2ac7cae",
@@ -1313,133 +1384,102 @@
    "first_seen": "2026-12-17T08:42+01:00"
   },
   {
-   "id": "36891419f2dc",
-   "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
-   "link": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
+   "id": "4308eeb40d96",
+   "title": "Citi duped by staff to take on client owned by sanctioned bank, US alleges",
+   "link": "https://www.ft.com/content/2c74d4a4-008d-412b-96cf-ba8b365b8aaa?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-12-18T21:10+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-18T22:34+01:00"
+  },
+  {
+   "id": "b932eca5cb12",
+   "title": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-18T20:38+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-18T22:34+01:00"
+  },
+  {
+   "id": "1f345144a9e4",
+   "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+   "link": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-18T20:37+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-18T22:34+01:00"
+  },
+  {
+   "id": "4503600da225",
+   "title": "Le BHV sera liquidé en janvier, près de 660 salariés vont être licenciés",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/18/le-bhv-sera-liquide-en-janvier-pres-de-660-salaries-vont-etre-licencies_6822882_3234.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-18T19:52+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-18T22:34+01:00"
+  },
+  {
+   "id": "fb8392ef6d4e",
+   "title": "Warren Buffett’s will is full of information — but is it too much information?",
+   "link": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "reliability": 2,
-   "published": "2026-12-16T22:13+01:00",
-   "themes": [
-    "Marchés"
-   ],
+   "published": "2026-12-18T19:37+01:00",
+   "themes": [],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-17T08:42+01:00"
+   "score": 1,
+   "first_seen": "2026-12-18T22:34+01:00"
   },
   {
-   "id": "7297bde9bf79",
-   "title": "France Télévisions : malgré un budget bouclé in extremis, le personnel est appelé à se mettre en grève jeudi",
-   "link": "https://www.lemonde.fr/actualite-medias/article/2026/12/16/france-televisions-malgre-un-budget-boucle-in-extremis-les-personnels-sont-appeles-a-se-mettre-en-greve-jeudi-17-decembre_6822274_3236.html",
-   "source": "Le Monde – économie",
+   "id": "8ab5497bf488",
+   "title": "Robinhood users trading with Grok AI can opt out of human controls",
+   "link": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725?syn-25a6b1a6=1",
+   "source": "Financial Times",
    "reliability": 2,
-   "published": "2026-12-16T21:00+01:00",
+   "published": "2026-12-18T19:34+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-18T22:34+01:00"
+  },
+  {
+   "id": "09806c3bbf61",
+   "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
+   "link": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-18T19:18+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-18T22:34+01:00"
+  },
+  {
+   "id": "7729fe24d38b",
+   "title": "Budget : le Haut Conseil juge crédible la cible des 5 % en 2027... au prix d'une fiscalité alourdie",
+   "link": "https://www.latribune.fr/article/economie/51882197996278/budget-le-haut-conseil-juge-credible-la-cible-des-5-en-2027-au-prix-dune-fiscalite-alourdie",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-18T19:05+01:00",
    "themes": [
     "Budget & souverains"
    ],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-17T08:42+01:00"
-  },
-  {
-   "id": "9206808f78fd",
-   "title": "US extends $5bn loan to geothermal group with ties to energy secretary",
-   "link": "https://www.ft.com/content/616c28ce-1be7-4025-b94b-0d6db58806f3?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-16T20:38+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-17T08:42+01:00"
-  },
-  {
-   "id": "84b5d93c05ef",
-   "title": "Thank you for playing the markets",
-   "link": "https://www.ft.com/content/b8f7bc77-c2f0-425c-aec0-b6eee2deb73a",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-16T19:35+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-17T08:42+01:00"
-  },
-  {
-   "id": "8cad924babfe",
-   "title": "The Guardian view on Trump’s G20: a pseudo-event instead of the solutions we need | Editorial",
-   "link": "https://www.theguardian.com/commentisfree/2026/dec/16/the-guardian-view-on-trumps-g20-a-pseudo-event-instead-of-the-solutions-we-need",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-16T19:35+01:00",
-   "themes": [
-    "Emploi & croissance"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-17T08:42+01:00"
-  },
-  {
-   "id": "3741b9bbfd28",
-   "title": "US ‘debanking’ probe alleges political bias but finds no legal violations",
-   "link": "https://www.ft.com/content/b5c2cded-f5ce-4ff4-a9eb-906b76d774f8?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-16T19:33+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-17T08:42+01:00"
-  },
-  {
-   "id": "6440beeb957e",
-   "title": "Au Royaume-Uni, tous les foyers paieront une taxe pour financer la BBC",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/16/au-royaume-uni-tous-les-foyers-paieront-une-taxe-pour-financer-la-bbc_6822262_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-16T19:30+01:00",
-   "themes": [
-    "Budget & souverains"
-   ],
-   "assets": [
-    "sterling"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-17T08:42+01:00"
-  },
-  {
-   "id": "edaa5e3648b7",
-   "title": "Burnham’s 10-year plan must reverse Britain’s betrayal of its young – or it’s worthless | Aditya Chakrabortty",
-   "link": "https://www.theguardian.com/commentisfree/2026/dec/16/burnhams-10-year-plan-must-reverse-britains-betrayal-of-its-young-or-its-worthless",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-16T19:27+01:00",
-   "themes": [
-    "Risque & crédit"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-17T08:42+01:00"
-  },
-  {
-   "id": "caea21f89ede",
-   "title": "The 'Santa Claus' rally looks in doubt. Here's how to hedge",
-   "link": "https://www.cnbc.com/2026/12/16/santa-claus-rally-qqq-put-spread-hedge.html",
-   "source": "CNBC – marchés",
-   "reliability": 2,
-   "published": "2026-12-16T19:19+01:00",
-   "themes": [
-    "Risque & crédit",
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-17T08:42+01:00"
+   "score": 1,
+   "first_seen": "2026-12-18T22:34+01:00"
   },
   {
    "id": "2031527f4f63",
@@ -1466,6 +1506,18 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-18T19:08+01:00"
+  },
+  {
+   "id": "ffac438cb694",
+   "title": "Directors’ Deals: Metlen chair increases family stake",
+   "link": "https://www.ft.com/content/21252d5b-a72b-4a30-b0f7-ae389e4b05ae",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-12-18T19:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-18T22:34+01:00"
   },
   {
    "id": "bb2b4e6eda9e",
@@ -3511,162 +3563,6 @@
    "source": "Financial Times",
    "reliability": 2,
    "published": "2026-12-16T22:55+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T08:42+01:00"
-  },
-  {
-   "id": "1b6cd94ff30d",
-   "title": "New BBC £150 licence fee plan for every household set out by culture secretary",
-   "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-16T22:27+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T08:42+01:00"
-  },
-  {
-   "id": "4494dbe0692a",
-   "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-   "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-16T22:15+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T08:42+01:00"
-  },
-  {
-   "id": "3f52678ee10d",
-   "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-   "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-16T22:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T08:42+01:00"
-  },
-  {
-   "id": "58217b9f6128",
-   "title": "Au Brésil, la semaine de travail de cinq jours entre en vigueur",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/16/au-bresil-la-semaine-de-travail-de-cinq-jours-entre-en-vigueur_6822280_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-16T21:45+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T08:42+01:00"
-  },
-  {
-   "id": "93595fd72307",
-   "title": "À Sarcelles, François Hollande propose d’abaisser l’âge du vote à 16 ans",
-   "link": "https://www.latribune.fr/article/la-tribune-dimanche/politique/63042110415451/a-sarcelles-francois-hollande-propose-d-abaisser-l-age-du-vote-a-16-ans",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-16T21:29+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T08:42+01:00"
-  },
-  {
-   "id": "9ffb7e865d46",
-   "title": "‘Best part was leaving’: AI-hyped Christmas winter wonderland leaves families cold",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/16/polar-kingdom-hyped-christmas-winter-wonderland",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-16T21:16+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T08:42+01:00"
-  },
-  {
-   "id": "3c02bd242df6",
-   "title": "L’Oréal et EssilorLuxottica entrent au capital d’Armani",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/16/l-oreal-et-essilorluxottica-entrent-au-capital-d-armani_6822271_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-16T20:30+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T08:42+01:00"
-  },
-  {
-   "id": "b82dd37129da",
-   "title": "Quatre ans de prison avec sursis requis contre Vincent Bolloré pour corruption au Togo",
-   "link": "https://www.lemonde.fr/societe/article/2026/12/16/quatre-ans-de-prison-avec-sursis-requis-contre-vincent-bollore-pour-corruption-au-togo_6822268_3224.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-16T20:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T08:42+01:00"
-  },
-  {
-   "id": "3292557a0d55",
-   "title": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
-   "link": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-16T19:58+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T08:42+01:00"
-  },
-  {
-   "id": "dbf9edce86f5",
-   "title": "SNCF : la ligne Intercités Paris-Toulouse perturbée jusqu’à fin décembre après le déraillement d’une rame d’essai",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/16/sncf-la-ligne-intercites-paris-toulouse-perturbee-jusqu-a-fin-decembre-apres-le-deraillement-d-une-rame-d-essai_6822264_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-16T19:50+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T08:42+01:00"
-  },
-  {
-   "id": "2bb850b10ba1",
-   "title": "MPs slam UK regulator over botched car finance compensation scheme",
-   "link": "https://www.ft.com/content/ee5c6850-960d-42cf-b707-841f8193a38d?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-16T19:46+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T08:42+01:00"
-  },
-  {
-   "id": "e7fb96d9304c",
-   "title": "Avenir des bureaux de poste : pas d’accord trouvé entre les maires et La Poste",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/16/avenir-des-bureaux-de-poste-pas-d-accord-trouve-entre-les-maires-et-la-poste_6822261_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-16T19:19+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T08:42+01:00"
-  },
-  {
-   "id": "9047f74ac054",
-   "title": "UK investment trusts undergo biggest manager shake-up on record",
-   "link": "https://www.ft.com/content/a389dd25-d941-4364-a59f-eba95516337a?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-16T19:10+01:00",
    "themes": [],
    "assets": [],
    "score": 1,

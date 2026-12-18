@@ -1,6 +1,6 @@
 {
- "refreshed_at": "2026-12-18T08:42+01:00",
- "updated_at": "2026-12-18T19:08+01:00",
+ "refreshed_at": "2026-12-18T22:34+01:00",
+ "updated_at": "2026-12-18T22:34+01:00",
  "events": [
   {
    "id": "us_retail-2026-12-16",
@@ -159,6 +159,54 @@
    "url": "https://www.treasurydirect.gov/auctions/upcoming/",
    "previous": 2.367,
    "previous_date": "2026-10-22"
+  },
+  {
+   "id": "ust-91282CSC6-2026-12-28",
+   "kind": "auction",
+   "cusip": "91282CSC6",
+   "sec_type": "Note",
+   "term": "2-Year",
+   "label": "Adjudication Trésor US – 2-Year Note",
+   "stars": 1,
+   "date": "2026-12-28",
+   "time_paris": "2026-12-28T19:00+01:00",
+   "note": null,
+   "source": "TreasuryDirect",
+   "url": "https://www.treasurydirect.gov/auctions/upcoming/",
+   "previous": 4.7,
+   "previous_date": "2026-11-23"
+  },
+  {
+   "id": "ust-91282CSD4-2026-12-28",
+   "kind": "auction",
+   "cusip": "91282CSD4",
+   "sec_type": "Note",
+   "term": "5-Year",
+   "label": "Adjudication Trésor US – 5-Year Note",
+   "stars": 1,
+   "date": "2026-12-28",
+   "time_paris": "2026-12-28T19:00+01:00",
+   "note": null,
+   "source": "TreasuryDirect",
+   "url": "https://www.treasurydirect.gov/auctions/upcoming/",
+   "previous": 4.719,
+   "previous_date": "2026-11-24"
+  },
+  {
+   "id": "ust-91282CSE2-2026-12-29",
+   "kind": "auction",
+   "cusip": "91282CSE2",
+   "sec_type": "Note",
+   "term": "7-Year",
+   "label": "Adjudication Trésor US – 7-Year Note",
+   "stars": 1,
+   "date": "2026-12-29",
+   "time_paris": "2026-12-29T19:00+01:00",
+   "note": null,
+   "source": "TreasuryDirect",
+   "url": "https://www.treasurydirect.gov/auctions/upcoming/",
+   "previous": 4.708,
+   "previous_date": "2026-11-25"
   }
  ],
  "warnings": [],
