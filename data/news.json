@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T22:34+01:00",
+ "updated_at": "2026-12-18T22:59+01:00",
  "keep_hours": 48,
  "items": [
   {
@@ -364,6 +364,34 @@
    "assets": [],
    "score": 3,
    "first_seen": "2026-12-17T08:42+01:00"
+  },
+  {
+   "id": "95d6ed5f79ad",
+   "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
+   "link": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-18T22:47+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-18T22:59+01:00"
+  },
+  {
+   "id": "273d7f54ed19",
+   "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
+   "link": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-18T22:37+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-18T22:59+01:00"
   },
   {
    "id": "9300250b8464",
@@ -1351,35 +1379,6 @@
     "Banque centrale"
    ],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-17T08:42+01:00"
-  },
-  {
-   "id": "86815d894677",
-   "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
-   "link": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-16T22:54+01:00",
-   "themes": [
-    "Emploi & croissance",
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-17T08:42+01:00"
-  },
-  {
-   "id": "f2d0fa691a6f",
-   "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
-   "link": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-16T22:41+01:00",
-   "themes": [],
-   "assets": [
-    "s&p 500"
-   ],
    "score": 2,
    "first_seen": "2026-12-17T08:42+01:00"
   },
@@ -3551,18 +3550,6 @@
    "source": "The Guardian – business",
    "reliability": 2,
    "published": "2026-12-16T23:30+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T08:42+01:00"
-  },
-  {
-   "id": "3e0d0ba5d864",
-   "title": "Argentina cancels 2027 primary elections in boost to Milei",
-   "link": "https://www.ft.com/content/e8ebf4a9-e296-4b8d-a351-bdad5a1823ec?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-16T22:55+01:00",
    "themes": [],
    "assets": [],
    "score": 1,
