@@ -1,6 +1,6 @@
 {
  "refreshed_at": "2026-12-18T08:42+01:00",
- "updated_at": "2026-12-18T08:42+01:00",
+ "updated_at": "2026-12-18T13:46+01:00",
  "events": [
   {
    "id": "us_retail-2026-12-16",
@@ -53,7 +53,10 @@
    "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
    "note": null,
    "previous": 4.0,
-   "previous_low": null
+   "previous_low": null,
+   "actual": 4.0,
+   "actual_low": null,
+   "change_bp": 0
   },
   {
    "id": "ecb-2026-12-17",

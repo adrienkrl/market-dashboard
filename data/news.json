@@ -1,7 +1,71 @@
 {
- "updated_at": "2026-12-18T08:42+01:00",
+ "updated_at": "2026-12-18T13:46+01:00",
  "keep_hours": 48,
  "items": [
+  {
+   "id": "acbcdaa0cec0",
+   "title": "The S&P 500 just jumped 4.4% in two days. Merrill Lynch’s former head of technical analysis sees a 12% drop ahead.",
+   "link": "https://www.marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-18T13:13+01:00",
+   "themes": [
+    "Banque centrale",
+    "Marchés"
+   ],
+   "assets": [
+    "s&p 500"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-18T13:46+01:00"
+  },
+  {
+   "id": "24d44aadbc7b",
+   "title": "The ‘leading indicator of leading indicators’ is flashing warning signs for profit growth next year",
+   "link": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-18T11:16+01:00",
+   "themes": [
+    "Banque centrale",
+    "Emploi & croissance"
+   ],
+   "assets": [],
+   "score": 4,
+   "first_seen": "2026-12-18T13:46+01:00"
+  },
+  {
+   "id": "f8dac7b984e1",
+   "title": "Bank of Japan raises rates amid inflation pressure and yen weakness",
+   "link": "https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-12-18T10:38+01:00",
+   "themes": [
+    "Banque centrale",
+    "Inflation"
+   ],
+   "assets": [
+    "yen"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-18T13:46+01:00"
+  },
+  {
+   "id": "01cd84fd7f07",
+   "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-18T09:12+01:00",
+   "themes": [
+    "Banque centrale",
+    "Inflation"
+   ],
+   "assets": [],
+   "score": 4,
+   "first_seen": "2026-12-18T13:46+01:00"
+  },
   {
    "id": "833f44754ca0",
    "title": "Momentum vs volatility vs fundamentals",
@@ -156,20 +220,18 @@
    "first_seen": "2026-12-16T18:15+01:00"
   },
   {
-   "id": "462b49e15ec7",
-   "title": "UK inflation holds at 3.6% despite pressure from fuel and energy prices",
-   "link": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-16T09:27+01:00",
+   "id": "6f01335ae08c",
+   "title": "ECB wage tracker at 2.7% in 2027",
+   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+   "source": "BCE – communiqués",
+   "reliability": 3,
+   "published": "2026-12-18T10:00+01:00",
    "themes": [
-    "Banque centrale",
-    "Inflation",
-    "Emploi & croissance"
+    "Banque centrale"
    ],
    "assets": [],
-   "score": 4,
-   "first_seen": "2026-12-16T18:15+01:00"
+   "score": 3,
+   "first_seen": "2026-12-18T13:46+01:00"
   },
   {
    "id": "92426dad69cd",
@@ -335,32 +397,134 @@
    "first_seen": "2026-12-16T18:15+01:00"
   },
   {
-   "id": "fbba013831f4",
-   "title": "Announcement of the publication of the Governor's interview transcript",
-   "link": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
-   "source": "Bank of England",
-   "reliability": 3,
-   "published": "2026-12-16T11:00+01:00",
+   "id": "2073449e417c",
+   "title": "Illegal construction cartel rigged bids for repairs on schools, hospitals and charities, CMA says – business live",
+   "link": "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-18T13:45+01:00",
    "themes": [
     "Banque centrale"
    ],
    "assets": [],
-   "score": 3,
-   "first_seen": "2026-12-16T18:15+01:00"
+   "score": 2,
+   "first_seen": "2026-12-18T13:46+01:00"
   },
   {
-   "id": "36b701317c9a",
-   "title": "BOJ Current Account Balances by Sector (Nov.)",
-   "link": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
-   "source": "Banque du Japon",
-   "reliability": 3,
-   "published": "2026-12-16T09:00+01:00",
+   "id": "3ab3fd568d94",
+   "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+   "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-18T13:20+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-18T13:46+01:00"
+  },
+  {
+   "id": "4572303c2aa7",
+   "title": "CAC 40 : La Banque du Japon relève ses taux directeurs, le CAC 40 gagne du terrain",
+   "link": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-la-banque-du-japon-releve-ses-taux-directeurs-le-cac-40-gagne-du-terrain-1175954.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-18T13:15+01:00",
    "themes": [
     "Banque centrale"
    ],
+   "assets": [
+    "cac 40"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-18T13:46+01:00"
+  },
+  {
+   "id": "1b99f9db94d4",
+   "title": "This week’s sharp stock-market rally was right on schedule. Here’s why it might not last, according to these strategists.",
+   "link": "https://www.marketwatch.com/story/this-weeks-sharp-stock-market-rally-was-right-on-schedule-heres-why-it-might-not-last-according-to-these-strategists-c696e147?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-18T13:00+01:00",
+   "themes": [
+    "Marchés"
+   ],
    "assets": [],
-   "score": 3,
-   "first_seen": "2026-12-16T18:15+01:00"
+   "score": 2,
+   "first_seen": "2026-12-18T13:46+01:00"
+  },
+  {
+   "id": "910c3f7d11ae",
+   "title": "Retail sales in Great Britain rise as Grand Theft Auto VI helps defy expected fall",
+   "link": "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-18T10:41+01:00",
+   "themes": [
+    "Emploi & croissance"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-18T13:46+01:00"
+  },
+  {
+   "id": "c123b4c9ef52",
+   "title": "Stellantis met en pause 40 % de ses usines en Europe et aux Etats-Unis pour conjurer une demande anémique",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/18/stellantis-met-en-pause-40-de-ses-usines-en-europe-et-aux-etats-unis-face-a-une-demande-anemique_6822796_3234.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-18T10:30+01:00",
+   "themes": [
+    "Emploi & croissance"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-18T13:46+01:00"
+  },
+  {
+   "id": "0cab2a485ffe",
+   "title": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
+   "link": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-18T10:07+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-18T13:46+01:00"
+  },
+  {
+   "id": "f6d182480fda",
+   "title": "Croissance, emploi, pouvoir d’achat… Le tableau noir de l’économie française",
+   "link": "https://www.latribune.fr/article/economie/13307092886117/croissance-emploi-pouvoir-d-achat-le-tableau-noir-de-l-economie-francaise",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-18T09:16+01:00",
+   "themes": [
+    "Emploi & croissance"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-18T13:46+01:00"
+  },
+  {
+   "id": "c35c2c0e634b",
+   "title": "CAC 40  : Wall Street se rebiffe, la réaaction est plus timide en Europe",
+   "link": "https://www.tradingsat.com/cac-40-FR0003500008/conseils/cac-40-wall-street-se-rebiffe-la-reaaction-est-plus-timide-en-europe-1175918.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-18T08:36+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [
+    "cac 40"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-18T13:46+01:00"
   },
   {
    "id": "d945dc6710f1",
@@ -377,6 +541,20 @@
    "first_seen": "2026-12-18T08:42+01:00"
   },
   {
+   "id": "5f1ccf4c817d",
+   "title": "India’s Motel 6 owner Oyo goes public on third attempt",
+   "link": "https://www.ft.com/content/2c5b609a-9b2b-4d54-8bb2-efe3c709c715?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-12-18T08:17+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-18T13:46+01:00"
+  },
+  {
    "id": "5356a1d59f6d",
    "title": "Asian stocks post modest gains after big Wall Street jump",
    "link": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
@@ -391,6 +569,20 @@
    ],
    "score": 2,
    "first_seen": "2026-12-18T08:42+01:00"
+  },
+  {
+   "id": "a1666c73f89a",
+   "title": "'Judge me on the cost of living' says PM",
+   "link": "https://www.bbc.co.uk/news/videos/cr15eed3kzyeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-18T07:00+01:00",
+   "themes": [],
+   "assets": [
+    "gas"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-18T13:46+01:00"
   },
   {
    "id": "c34d5f6dd21b",
@@ -1310,46 +1502,214 @@
    "first_seen": "2026-12-16T18:15+01:00"
   },
   {
-   "id": "a3838441ba7b",
-   "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
-   "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-16T12:01+01:00",
-   "themes": [],
-   "assets": [
-    "gas"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-16T18:15+01:00"
-  },
-  {
-   "id": "cd62463176ce",
-   "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-   "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-16T10:11+01:00",
-   "themes": [
-    "Inflation"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-18T08:42+01:00"
-  },
-  {
-   "id": "b16f47f87169",
-   "title": "Nucléaire : EDF investit, par le biais de sa filiale Framatome, 1 milliard d’euros dans une nouvelle forge au Creusot",
-   "link": "https://www.lemonde.fr/planete/article/2026/12/16/nucleaire-edf-investit-par-le-biais-de-sa-filiale-framatome-1-milliard-d-euros-dans-une-nouvelle-forge-au-creusot_6822159_3244.html",
+   "id": "8ff166ddab9f",
+   "title": "Serge Moati : disparition d’un « seigneur de la prise de vue » et compagnon de route de François Mitterrand",
+   "link": "https://www.lemonde.fr/disparitions/article/2026/12/18/serge-moati-disparition-d-un-seigneur-de-la-prise-de-vue-et-compagnon-de-route-de-francois-mitterrand_6822823_3382.html",
    "source": "Le Monde – économie",
    "reliability": 2,
-   "published": "2026-12-16T08:56+01:00",
+   "published": "2026-12-18T13:30+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-18T13:46+01:00"
+  },
+  {
+   "id": "6f614492caf9",
+   "title": "AI profits are ‘on steroids’ and it’s going to be bad news if there’s a decline in spending, says famed short seller",
+   "link": "https://www.marketwatch.com/story/ai-profits-are-on-steroids-and-its-going-to-be-bad-news-if-theres-a-decline-in-spending-says-famed-short-seller-5629fcd6?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-18T12:40+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-18T13:46+01:00"
+  },
+  {
+   "id": "07ddb0380c98",
+   "title": "Maintenance de systèmes : Aqmo joue la carte de la proximité avec ses clients",
+   "link": "https://air-cosmos.latribune.fr/article/innovation-technologies/84516780960591/maintenance-de-systemes-aqmo-joue-la-carte-de-la-proximite-avec-ses-clients",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-18T12:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-18T13:46+01:00"
+  },
+  {
+   "id": "ef22d32255c0",
+   "title": "Plus de 300 milliards de dollars regagnés en Bourse en une journée… Pourquoi l&#039;audition du secrétaire américain au Commerce a catapulté de près de 12% de l&#039;action Nvidia",
+   "link": "https://www.tradingsat.com/actualites/informations-societes/plus-de-300-milliards-de-dollars-regagnes-en-bourse-en-une-journee-pourquoi-l-audition-du-secretaire-americain-au-commerce-a-catapulte-de-pres-de-12-de-l-action-nvidia-1175947.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-18T11:55+01:00",
    "themes": [
-    "Emploi & croissance"
+    "Marchés"
    ],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-16T18:15+01:00"
+   "score": 1,
+   "first_seen": "2026-12-18T13:46+01:00"
+  },
+  {
+   "id": "c224b46238ea",
+   "title": "Industrie : Diamidex révolutionne le contrôle microbiologique de l’eau",
+   "link": "https://www.latribune.fr/article/entreprises-finance/92792388300844/industrie-diamidex-revolutionne-le-controle-microbiologique-de-l-eau",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-18T11:39+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-18T13:46+01:00"
+  },
+  {
+   "id": "5b456cb4ff0b",
+   "title": "D.A.T.E : Objectif de chiffre d&#039;affaires abaissé et rendez-vous manqué avec le marché pour D.A.T.E, qui recule en Bourse",
+   "link": "https://www.tradingsat.com/date-FR0014018PW8/actualites/date-objectif-de-chiffre-d-affaires-abaisse-et-rendez-vous-manque-avec-le-marche-pour-date-qui-recule-en-bourse-1175938.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-18T11:31+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-18T13:46+01:00"
+  },
+  {
+   "id": "da7edd1271b4",
+   "title": "Flood of console sales for GTA 6 drives up UK retail activity",
+   "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-18T11:28+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-18T13:46+01:00"
+  },
+  {
+   "id": "245b27f7d90b",
+   "title": "Le grossiste Metro, témoin des turbulences dans la restauration depuis le 17 octobre",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/18/le-grossiste-metro-temoin-des-turbulences-dans-la-restauration-depuis-le-17-octobre_6822806_3234.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-18T11:28+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-18T13:46+01:00"
+  },
+  {
+   "id": "774d274ed451",
+   "title": "UK car production slumps to lowest November level since 1952",
+   "link": "https://www.theguardian.com/business/2026/dec/18/uk-car-production-lowest-level-november-since-1952",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-18T11:25+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-18T13:46+01:00"
+  },
+  {
+   "id": "31a0f67b9a2d",
+   "title": "PRA, FCA and Lloyd’s implement coordinated approach to appointments for the Lloyd’s market",
+   "link": "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market",
+   "source": "Bank of England",
+   "reliability": 3,
+   "published": "2026-12-18T11:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-18T13:46+01:00"
+  },
+  {
+   "id": "effa355ca82e",
+   "title": "Vente de SFR : après le volet social, le consortium doit régler les derniers blocages avec Altice avant de signer",
+   "link": "https://www.latribune.fr/article/tech/telecoms/7215995572747/vente-de-sfr-apres-le-volet-social-le-consortium-doit-regler-les-derniers-blocages-avec-altice-avant-de-signer",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-18T10:54+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-18T13:46+01:00"
+  },
+  {
+   "id": "3354db467abc",
+   "title": "NANOBIOTIX : Le décalage du calendrier de son étude phare dans le cancer de la tête et du cou constitue un «net revers» pour Nanobiotix, qui plonge de 25% à la Bourse de Paris",
+   "link": "https://www.tradingsat.com/nanobiotix-FR0011341205/actualites/nanobiotix-le-decalage-du-calendrier-de-son-etude-phare-dans-le-cancer-de-la-tete-et-du-cou-constitue-un-net-revers-pour-nanobiotix-qui-plonge-de-25-a-la-bourse-de-paris-1175935.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-18T10:33+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-18T13:46+01:00"
+  },
+  {
+   "id": "0a0aa6b32fe8",
+   "title": "« Privilégier le profit au détriment du bien-être » : l'UE inflige une amende record à TikTok pour son design addictif",
+   "link": "https://www.latribune.fr/article/tech/43833683765133/privilegier-le-profit-au-detriment-du-bien-etre-lue-inflige-une-amende-record-a-tiktok-pour-son-design-addictif",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-18T10:31+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-18T13:46+01:00"
+  },
+  {
+   "id": "a380ee36224d",
+   "title": "Le sud de la Sarthe aux prises avec les fermetures d’entreprise : « Ça a duré un quart d’heure, on nous a présenté trois slides et c’était terminé »",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/18/le-sud-de-la-sarthe-aux-prises-avec-les-fermetures-d-entreprise-ca-a-dure-un-quart-d-heure-on-nous-a-presente-trois-slides-et-c-etait-termine_6822791_3234.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-18T10:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-18T13:46+01:00"
+  },
+  {
+   "id": "58ccc5103aad",
+   "title": "Dans le vivier d’aptitude 2027",
+   "link": "https://air-cosmos.latribune.fr/article/defense/2149038089325/dans-le-vivier-d-aptitude-2027",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-18T10:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-18T13:46+01:00"
+  },
+  {
+   "id": "03c39bfd2b8d",
+   "title": "CAPGEMINI  : Un historique récent encourageant",
+   "link": "https://www.tradingsat.com/capgemini-FR0000125338/conseils/capgemini-un-historique-recent-encourageant-1175919.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-18T09:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-18T13:46+01:00"
+  },
+  {
+   "id": "530afba06bf7",
+   "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+   "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-18T08:48+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-18T13:46+01:00"
   },
   {
    "id": "e032f8d3c561",
@@ -1604,6 +1964,18 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-18T08:42+01:00"
+  },
+  {
+   "id": "26ed773834d3",
+   "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
+   "link": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-18T01:42+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-18T13:46+01:00"
   },
   {
    "id": "03c63dd3fbdc",
@@ -2445,6 +2817,20 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-17T14:08+01:00"
+  },
+  {
+   "id": "e3aa2835fb71",
+   "title": "CAC 40 : L’indice parisien a ouvert la séance en hausse de +0.46%",
+   "link": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-lindice-parisien-a-ouvert-la-seance-en-hausse-de-046-1175826.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-17T09:00+01:00",
+   "themes": [],
+   "assets": [
+    "cac 40"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-18T13:46+01:00"
   },
   {
    "id": "e123651d853e",
@@ -3347,318 +3733,6 @@
    "source": "Le Monde – économie",
    "reliability": 2,
    "published": "2026-12-16T14:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T18:15+01:00"
-  },
-  {
-   "id": "084f2455a664",
-   "title": "Why cyber hacking is helping revive technology many thought obsolete",
-   "link": "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-16T13:39+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T18:15+01:00"
-  },
-  {
-   "id": "40bdd26225dc",
-   "title": "What is happening to UK prices?",
-   "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-16T13:28+01:00",
-   "themes": [
-    "Inflation"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T18:15+01:00"
-  },
-  {
-   "id": "ff8dffefef9b",
-   "title": "Kourtney Kardashian Barker’s gummy supplements brand sold for reported $1bn",
-   "link": "https://www.theguardian.com/business/2026/dec/16/kourtney-kardashian-barker-gummy-supplements-brand-lemme-sold-for-1bn",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-16T13:25+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T18:15+01:00"
-  },
-  {
-   "id": "68f8d72360c5",
-   "title": "Un rapport parlementaire au vitriol démolit méthodiquement le groupe franco-allemand KNDS",
-   "link": "https://www.latribune.fr/article/defense-aerospatiale/defense/22216640714692/un-rapport-parlementaire-au-vitriol-demolit-methodiquement-le-groupe-franco-allemand-knds",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-16T13:24+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T18:15+01:00"
-  },
-  {
-   "id": "dffa0447854a",
-   "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-   "link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-16T13:01+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T18:15+01:00"
-  },
-  {
-   "id": "2651e01cc6d9",
-   "title": "Location touristique : pourquoi multiplier les plateformes peut augmenter votre imposition",
-   "link": "https://www.lemonde.fr/argent/article/2026/12/16/location-touristique-pourquoi-multiplier-les-plateformes-peut-augmenter-votre-imposition_6822192_1657007.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-16T13:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T18:15+01:00"
-  },
-  {
-   "id": "56b988ecac8a",
-   "title": "The world should tell China to strengthen its currency",
-   "link": "https://www.ft.com/content/805a508b-e611-4828-8f6d-f88eb74dea27",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-16T12:44+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T18:15+01:00"
-  },
-  {
-   "id": "b726b19c5096",
-   "title": "STELLANTIS : Signe de sa déchéance boursière (-71% en 2026), Stellantis pèse désormais moins en Bourse que Renault alors qu&#039;il vend plus du double d&#039;automobiles",
-   "link": "https://www.tradingsat.com/stellantis-NL00150001Q9/actualites/stellantis-signe-de-sa-decheance-boursiere-71-en-2026-stellantis-pese-desormais-moins-en-bourse-que-renault-alors-qu-il-vend-plus-du-double-d-automobiles-1175753.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-16T12:40+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T18:15+01:00"
-  },
-  {
-   "id": "30d7e3b0de85",
-   "title": "Dans l’affaire « Cumcum », une fraude à l’impôt sur les dividendes, une victoire nette pour l’administration fiscale face à la Société générale",
-   "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/16/affaire-cumcum-l-administration-fiscale-confortee-face-a-la-societe-generale_6822187_4355770.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-16T12:30+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T18:15+01:00"
-  },
-  {
-   "id": "ff15a2989f21",
-   "title": "OPINION. « Gouverner sans compter » (Michel Santi)",
-   "link": "https://www.latribune.fr/article/idees/47397794472762/opinion-gouverner-sans-compter-michel-santi",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-16T12:30+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T18:15+01:00"
-  },
-  {
-   "id": "df471f10f1fa",
-   "title": "BT takeover of TalkTalk cleared by Lisa Nandy despite competition watchdog concerns",
-   "link": "https://www.theguardian.com/business/2026/dec/16/bt-takeover-talktalk-cleared-lisa-nandy",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-16T12:23+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T18:15+01:00"
-  },
-  {
-   "id": "4a49dfca01e3",
-   "title": "Le missile balistique de théâtre entre en scène",
-   "link": "https://air-cosmos.latribune.fr/article/strategies/98402599081071/le-missile-balistique-de-theatre-entre-en-scene",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-16T12:15+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T18:15+01:00"
-  },
-  {
-   "id": "278c940f4575",
-   "title": "STMICROELECTRONICS : Un deuxième mégacontrat avec Amazon Web Services et un rachat dans les lasers «important pour l&#039;entreprise» propulsent STMicroelectronics en Bourse",
-   "link": "https://www.tradingsat.com/stmicroelectronics-NL0000226223/actualites/stmicroelectronics-un-deuxieme-megacontrat-avec-amazon-web-services-et-un-rachat-dans-les-lasers-important-pour-l-entreprise-propulsent-stmicroelectronics-en-bourse-1175742.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-16T12:05+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T18:15+01:00"
-  },
-  {
-   "id": "b6f262ae0ecb",
-   "title": "Tuna sourced from fishery accused of forced labour should have ecolabel suspended, say campaigners",
-   "link": "https://www.theguardian.com/environment/2026/dec/16/msc-tuna-fishers-forced-labour-suspend-certification-unions-urge",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-16T12:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T18:15+01:00"
-  },
-  {
-   "id": "11ec64c674ea",
-   "title": "LVMH Moet Vuitton : Elle tire parti de sa «capacité à devancer les attentes des consommateurs»… Pour la première fois depuis 2017, la maison mère de Zara vaut plus en Bourse que le numéro un du luxe LVMH Moet Vuitton",
-   "link": "https://www.tradingsat.com/lvmh-FR0000121014/actualites/lvmh-elle-tire-parti-de-sa-capacite-a-devancer-les-attentes-des-consommateurs-pour-la-premiere-fois-depuis-2017-la-maison-mere-de-zara-vaut-plus-en-bourse-que-le-numero-un-du-luxe-lvmh-1175749.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-16T11:45+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T18:15+01:00"
-  },
-  {
-   "id": "9632286c019d",
-   "title": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
-   "link": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-16T10:47+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T18:15+01:00"
-  },
-  {
-   "id": "1ba74b8b04b9",
-   "title": "L’UE conclut un accord sur les quotas de pêche en 2027, avec une baisse pour la sole",
-   "link": "https://www.lemonde.fr/planete/article/2026/12/16/l-union-europeenne-conclut-un-accord-sur-les-quotas-de-peche-en-2027-avec-une-baisse-pour-la-sole_6822176_3244.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-16T10:46+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T18:15+01:00"
-  },
-  {
-   "id": "8927b8f88c71",
-   "title": "Grève très suivie sur la ligne L du Transilien, première ligne ferroviaire ouverte à la concurrence en Ile-de-France",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/16/greve-tres-suivie-sur-la-ligne-l-du-transilien-premiere-ligne-ferroviaire-ouverte-a-la-concurrence-en-ile-de-france_6822174_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-16T10:36+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T18:15+01:00"
-  },
-  {
-   "id": "38fa424b8c0a",
-   "title": "Alex Karp, le fondateur de Palentir qui méprise l’Europe pour mieux s’y réfugier",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/16/le-patron-de-palantir-alex-karp-grand-pourfendeur-de-l-europe-se-fait-batir-une-villa-de-luxe-au-liechtenstein_6822169_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-16T10:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T18:15+01:00"
-  },
-  {
-   "id": "980ffd509ad9",
-   "title": "Point recommandations des analystes: Dassault Aviation, Axa, Scor",
-   "link": "https://www.tradingsat.com/actualites/marches-financiers/point-recommandations-des-analystes-dassault-aviation-axa-scor-1175731.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-16T09:57+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T18:15+01:00"
-  },
-  {
-   "id": "582abeb584db",
-   "title": "Have you protected your passwords? What to do if you’re caught in a data hack",
-   "link": "https://www.theguardian.com/technology/2026/dec/16/what-to-do-if-your-data-is-caught-in-a-hack",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-16T09:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T18:15+01:00"
-  },
-  {
-   "id": "8353dcf49c1f",
-   "title": "UK’s first robotic stone carving factory aims to revive dwindling craft",
-   "link": "https://www.theguardian.com/technology/2026/dec/16/first-robot-stone-carving-factory",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-16T09:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T18:15+01:00"
-  },
-  {
-   "id": "530fa7e34712",
-   "title": "FIGEAC AERO  : Dans de bonnes dispositions graphiques",
-   "link": "https://www.tradingsat.com/figeac-aero-FR0011665280/conseils/figeac-aero-dans-de-bonnes-dispositions-graphiques-1175717.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-16T09:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-16T18:15+01:00"
-  },
-  {
-   "id": "10442cf71557",
-   "title": "CAC 40 : L’indice parisien a ouvert la séance en baisse de -0.78%",
-   "link": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-lindice-parisien-a-ouvert-la-seance-en-baisse-de-078-1175723.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-16T09:00+01:00",
-   "themes": [],
-   "assets": [
-    "cac 40"
-   ],
-   "score": 1,
-   "first_seen": "2026-12-17T14:08+01:00"
-  },
-  {
-   "id": "5e9ade631be2",
-   "title": "IA : Donald Trump veut réguler seul ou avec les « véritables leaders » comme la Chine",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/16/ia-donald-trump-veut-reguler-seul-ou-avec-les-veritables-leaders-comme-la-chine_6822158_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-16T08:55+01:00",
    "themes": [],
    "assets": [],
    "score": 1,

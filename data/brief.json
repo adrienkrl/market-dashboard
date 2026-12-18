@@ -1,6 +1,6 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-12-18T08:42+01:00",
+"genere_le": "2026-12-18T13:46+01:00",
 "date": "2026-12-18",
 "jour": "vendredi",
 "drapeaux": {
@@ -37,7 +37,7 @@
 "id": "boe_bank",
 "groupe": "policy",
 "libelle": "BoE – Bank Rate",
-"date": "2026-12-16",
+"date": "2026-12-17",
 "valeur": "4,00 %",
 "var_1j": "+0 pb",
 "var_1sem": "+0 pb",
@@ -123,23 +123,23 @@
 "id": "de2y",
 "groupe": "govt",
 "libelle": "Bund 2 ans",
-"date": "2026-12-17",
-"valeur": "2,97 %",
-"var_1j": "+4 pb",
-"var_1sem": "-6 pb",
-"var_ytd": "+86 pb",
-"var_mois": "-10 pb"
+"date": "2026-12-18",
+"valeur": "3,03 %",
+"var_1j": "+6 pb",
+"var_1sem": "+6 pb",
+"var_ytd": "+92 pb",
+"var_mois": "-4 pb"
 },
 {
 "id": "de10y",
 "groupe": "govt",
 "libelle": "Bund 10 ans",
-"date": "2026-12-17",
-"valeur": "3,21 %",
+"date": "2026-12-18",
+"valeur": "3,25 %",
 "var_1j": "+4 pb",
-"var_1sem": "-3 pb",
-"var_ytd": "+27 pb",
-"var_mois": "-13 pb"
+"var_1sem": "+5 pb",
+"var_ytd": "+31 pb",
+"var_mois": "-9 pb"
 },
 {
 "id": "fr10y_m",
@@ -163,12 +163,12 @@
 "id": "gb10y",
 "groupe": "govt",
 "libelle": "Gilt 10 ans",
-"date": "2026-12-15",
-"valeur": "4,94 %",
-"var_1j": "-4 pb",
-"var_1sem": "-15 pb",
-"var_ytd": "+47 pb",
-"var_mois": "-21 pb"
+"date": "2026-12-16",
+"valeur": "4,93 %",
+"var_1j": "-1 pb",
+"var_1sem": "-16 pb",
+"var_ytd": "+46 pb",
+"var_mois": "-22 pb"
 },
 {
 "id": "jp10y",
@@ -214,12 +214,12 @@
 "id": "de2s10s",
 "groupe": "spreads",
 "libelle": "Pente Allemagne 2s10s",
-"date": "2026-12-17",
-"valeur": "24 pb",
-"var_1j": "+0 pb",
-"var_1sem": "+3 pb",
-"var_ytd": "-59 pb",
-"var_mois": "-3 pb"
+"date": "2026-12-18",
+"valeur": "22 pb",
+"var_1j": "-2 pb",
+"var_1sem": "-1 pb",
+"var_ytd": "-61 pb",
+"var_mois": "-5 pb"
 },
 {
 "id": "us_be10",
@@ -247,89 +247,89 @@
 "id": "eu_proxy",
 "groupe": "expect",
 "libelle": "Proxy : Bund 2 ans – taux de dépôt BCE",
-"date": "2026-12-17",
-"valeur": "47 pb",
-"var_1j": "+4 pb",
-"var_1sem": "-6 pb",
-"var_ytd": "+36 pb",
-"var_mois": "-10 pb"
+"date": "2026-12-18",
+"valeur": "53 pb",
+"var_1j": "+6 pb",
+"var_1sem": "+6 pb",
+"var_ytd": "+42 pb",
+"var_mois": "-4 pb"
 },
 {
 "id": "eurusd",
 "groupe": "fx",
 "libelle": "EUR/USD",
 "date": "2026-12-18",
-"valeur": "1,0723",
-"var_1j": "+0,48 %",
-"var_1sem": "-0,36 %",
-"var_ytd": "-8,72 %",
-"var_mois": "-1,93 %"
+"valeur": "1,0715",
+"var_1j": "+0,40 %",
+"var_1sem": "-0,44 %",
+"var_ytd": "-8,79 %",
+"var_mois": "-2,00 %"
 },
 {
 "id": "usdjpy",
 "groupe": "fx",
 "libelle": "USD/JPY",
 "date": "2026-12-18",
-"valeur": "161,25",
-"var_1j": "-0,55 %",
-"var_1sem": "-0,19 %",
-"var_ytd": "+3,09 %",
-"var_mois": "+1,06 %"
+"valeur": "161,49",
+"var_1j": "-0,41 %",
+"var_1sem": "-0,05 %",
+"var_ytd": "+3,24 %",
+"var_mois": "+1,21 %"
 },
 {
 "id": "gbpusd",
 "groupe": "fx",
 "libelle": "GBP/USD",
 "date": "2026-12-18",
-"valeur": "1,2789",
-"var_1j": "+0,23 %",
-"var_1sem": "-0,92 %",
-"var_ytd": "-5,03 %",
-"var_mois": "-2,34 %"
+"valeur": "1,2798",
+"var_1j": "+0,29 %",
+"var_1sem": "-0,85 %",
+"var_ytd": "-4,97 %",
+"var_mois": "-2,28 %"
 },
 {
 "id": "eurgbp",
 "groupe": "fx",
 "libelle": "EUR/GBP",
 "date": "2026-12-18",
-"valeur": "0,8381",
-"var_1j": "+0,22 %",
-"var_1sem": "+0,53 %",
-"var_ytd": "-3,91 %",
-"var_mois": "+0,40 %"
+"valeur": "0,8369",
+"var_1j": "+0,08 %",
+"var_1sem": "+0,39 %",
+"var_ytd": "-4,05 %",
+"var_mois": "+0,26 %"
 },
 {
 "id": "usdchf",
 "groupe": "fx",
 "libelle": "USD/CHF",
 "date": "2026-12-18",
-"valeur": "0,8664",
-"var_1j": "-0,71 %",
-"var_1sem": "+0,16 %",
-"var_ytd": "+9,44 %",
-"var_mois": "+3,57 %"
+"valeur": "0,8679",
+"var_1j": "-0,54 %",
+"var_1sem": "+0,33 %",
+"var_ytd": "+9,63 %",
+"var_mois": "+3,75 %"
 },
 {
 "id": "usdcny",
 "groupe": "fx",
 "libelle": "USD/CNY",
 "date": "2026-12-18",
-"valeur": "6,7037",
-"var_1j": "-0,11 %",
-"var_1sem": "+0,38 %",
-"var_ytd": "-4,18 %",
-"var_mois": "+0,60 %"
+"valeur": "6,6931",
+"var_1j": "-0,27 %",
+"var_1sem": "+0,22 %",
+"var_ytd": "-4,33 %",
+"var_mois": "+0,44 %"
 },
 {
 "id": "dxy",
 "groupe": "fx",
 "libelle": "Dollar Index (DXY)",
 "date": "2026-12-18",
-"valeur": "106,01",
-"var_1j": "-0,04 %",
-"var_1sem": "+0,48 %",
-"var_ytd": "+7,87 %",
-"var_mois": "+1,55 %"
+"valeur": "106,15",
+"var_1j": "+0,09 %",
+"var_1sem": "+0,60 %",
+"var_ytd": "+8,00 %",
+"var_mois": "+1,68 %"
 },
 {
 "id": "spx",
@@ -357,45 +357,45 @@
 "id": "sx5e",
 "groupe": "equity",
 "libelle": "Euro Stoxx 50",
-"date": "2026-12-17",
-"valeur": "6 051,28",
-"var_1j": "+1,72 %",
-"var_1sem": "-1,14 %",
-"var_ytd": "+4,40 %",
-"var_mois": "-0,67 %"
+"date": "2026-12-18",
+"valeur": "6 094,10",
+"var_1j": "+0,71 %",
+"var_1sem": "+0,31 %",
+"var_ytd": "+5,14 %",
+"var_mois": "+0,03 %"
 },
 {
 "id": "cac",
 "groupe": "equity",
 "libelle": "CAC 40",
-"date": "2026-12-17",
-"valeur": "8 074,45",
-"var_1j": "+0,77 %",
-"var_1sem": "-2,26 %",
-"var_ytd": "-0,92 %",
-"var_mois": "-0,93 %"
+"date": "2026-12-18",
+"valeur": "8 127,01",
+"var_1j": "+0,65 %",
+"var_1sem": "-1,25 %",
+"var_ytd": "-0,28 %",
+"var_mois": "-0,28 %"
 },
 {
 "id": "dax",
 "groupe": "equity",
 "libelle": "DAX",
-"date": "2026-12-17",
-"valeur": "25 175,50",
-"var_1j": "+1,42 %",
-"var_1sem": "-1,68 %",
-"var_ytd": "+2,80 %",
-"var_mois": "-0,78 %"
+"date": "2026-12-18",
+"valeur": "25 366,70",
+"var_1j": "+0,76 %",
+"var_1sem": "+0,20 %",
+"var_ytd": "+3,58 %",
+"var_mois": "-0,03 %"
 },
 {
 "id": "ftse",
 "groupe": "equity",
 "libelle": "FTSE 100",
-"date": "2026-12-17",
-"valeur": "10 596,30",
-"var_1j": "+0,95 %",
-"var_1sem": "-2,58 %",
-"var_ytd": "+6,69 %",
-"var_mois": "-0,92 %"
+"date": "2026-12-18",
+"valeur": "10 639,70",
+"var_1j": "+0,41 %",
+"var_1sem": "-1,40 %",
+"var_ytd": "+7,13 %",
+"var_mois": "-0,52 %"
 },
 {
 "id": "nikkei",
@@ -413,11 +413,11 @@
 "groupe": "equity",
 "libelle": "Hang Seng",
 "date": "2026-12-18",
-"valeur": "21 954,40",
-"var_1j": "+0,37 %",
-"var_1sem": "-1,23 %",
-"var_ytd": "-14,34 %",
-"var_mois": "-4,14 %"
+"valeur": "22 006,60",
+"var_1j": "+0,61 %",
+"var_1sem": "-0,99 %",
+"var_ytd": "-14,14 %",
+"var_mois": "-3,91 %"
 },
 {
 "id": "em",
@@ -434,12 +434,12 @@
 "id": "vix",
 "groupe": "vol",
 "libelle": "VIX",
-"date": "2026-12-17",
-"valeur": "20,38",
-"var_1j": "-14,26 %",
-"var_1sem": "-22,30 %",
-"var_ytd": "+36,32 %",
-"var_mois": "-7,19 %"
+"date": "2026-12-18",
+"valeur": "20,65",
+"var_1j": "+1,32 %",
+"var_1sem": "-11,18 %",
+"var_ytd": "+38,13 %",
+"var_mois": "-5,97 %"
 },
 {
 "id": "move",
@@ -484,77 +484,77 @@
 "groupe": "commo",
 "libelle": "Brent ($/b)",
 "date": "2026-12-18",
-"valeur": "87,37",
-"var_1j": "-2,55 %",
-"var_1sem": "+3,07 %",
-"var_ytd": "+43,58 %",
-"var_mois": "-8,67 %"
+"valeur": "87,19",
+"var_1j": "-2,75 %",
+"var_1sem": "+2,85 %",
+"var_ytd": "+43,29 %",
+"var_mois": "-8,85 %"
 },
 {
 "id": "wti",
 "groupe": "commo",
 "libelle": "WTI ($/b)",
 "date": "2026-12-18",
-"valeur": "80,59",
-"var_1j": "-1,13 %",
-"var_1sem": "+4,39 %",
-"var_ytd": "+40,35 %",
-"var_mois": "-2,20 %"
+"valeur": "80,23",
+"var_1j": "-1,57 %",
+"var_1sem": "+3,92 %",
+"var_ytd": "+39,72 %",
+"var_mois": "-2,63 %"
 },
 {
 "id": "ttf",
 "groupe": "commo",
 "libelle": "Gaz TTF (€/MWh)",
-"date": "2026-12-17",
-"valeur": "69,79",
-"var_1j": "+4,17 %",
-"var_1sem": "-10,68 %",
-"var_ytd": "+147,84 %",
-"var_mois": "-18,68 %"
+"date": "2026-12-18",
+"valeur": "70,36",
+"var_1j": "+0,81 %",
+"var_1sem": "-5,77 %",
+"var_ytd": "+149,85 %",
+"var_mois": "-18,02 %"
 },
 {
 "id": "gold",
 "groupe": "commo",
 "libelle": "Or ($/oz)",
 "date": "2026-12-18",
-"valeur": "3 690,9",
-"var_1j": "-1,17 %",
-"var_1sem": "-1,41 %",
-"var_ytd": "-14,98 %",
-"var_mois": "+0,68 %"
+"valeur": "3 675,8",
+"var_1j": "-1,57 %",
+"var_1sem": "-1,81 %",
+"var_ytd": "-15,33 %",
+"var_mois": "+0,27 %"
 },
 {
 "id": "silver",
 "groupe": "commo",
 "libelle": "Argent ($/oz)",
 "date": "2026-12-18",
-"valeur": "42,92",
-"var_1j": "-0,92 %",
-"var_1sem": "-0,85 %",
-"var_ytd": "-38,80 %",
-"var_mois": "+0,02 %"
+"valeur": "42,81",
+"var_1j": "-1,18 %",
+"var_1sem": "-1,11 %",
+"var_ytd": "-38,96 %",
+"var_mois": "-0,25 %"
 },
 {
 "id": "copper",
 "groupe": "commo",
 "libelle": "Cuivre ($/lb)",
 "date": "2026-12-18",
-"valeur": "5,461",
-"var_1j": "+0,91 %",
-"var_1sem": "+1,34 %",
-"var_ytd": "-3,00 %",
-"var_mois": "-0,02 %"
+"valeur": "5,449",
+"var_1j": "+0,70 %",
+"var_1sem": "+1,12 %",
+"var_ytd": "-3,21 %",
+"var_mois": "-0,23 %"
 },
 {
 "id": "btc",
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
 "date": "2026-12-18",
-"valeur": "44 826",
-"var_1j": "+0,12 %",
-"var_1sem": "-4,48 %",
-"var_ytd": "-48,78 %",
-"var_mois": "-24,71 %"
+"valeur": "44 421",
+"var_1j": "-0,79 %",
+"var_1sem": "-5,35 %",
+"var_ytd": "-49,24 %",
+"var_mois": "-25,39 %"
 },
 {
 "id": "us_cpi",
@@ -696,7 +696,9 @@
 "evenement": "BoE – décision du MPC",
 "importance": 2,
 "consensus": "n.d.",
-"taux_avant": "4,00 %"
+"taux_avant": "4,00 %",
+"taux_apres": "4,00 %",
+"variation": "+0 pb"
 },
 {
 "date": "2026-12-17",
@@ -740,7 +742,9 @@
 "evenement": "BoE – décision du MPC",
 "importance": 2,
 "consensus": "n.d.",
-"taux_avant": "4,00 %"
+"taux_avant": "4,00 %",
+"taux_apres": "4,00 %",
+"variation": "+0 pb"
 },
 {
 "date": "2026-12-17",
@@ -761,6 +765,54 @@
 }
 ],
 "top10_actualites": [
+{
+"id": "acbcdaa0cec0",
+"titre": "The S&P 500 just jumped 4.4% in two days. Merrill Lynch’s former head of technical analysis sees a 12% drop ahead.",
+"source": "MarketWatch",
+"lien": "https://www.marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10?mod=mw_rss_topstories",
+"note": 4,
+"themes": [
+"Banque centrale",
+"Marchés"
+],
+"heure": "2026-12-18T13:13+01:00"
+},
+{
+"id": "24d44aadbc7b",
+"titre": "The ‘leading indicator of leading indicators’ is flashing warning signs for profit growth next year",
+"source": "MarketWatch",
+"lien": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories",
+"note": 4,
+"themes": [
+"Banque centrale",
+"Emploi & croissance"
+],
+"heure": "2026-12-18T11:16+01:00"
+},
+{
+"id": "f8dac7b984e1",
+"titre": "Bank of Japan raises rates amid inflation pressure and yen weakness",
+"source": "Financial Times",
+"lien": "https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b",
+"note": 4,
+"themes": [
+"Banque centrale",
+"Inflation"
+],
+"heure": "2026-12-18T10:38+01:00"
+},
+{
+"id": "01cd84fd7f07",
+"titre": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+"source": "BBC Business",
+"lien": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+"note": 4,
+"themes": [
+"Banque centrale",
+"Inflation"
+],
+"heure": "2026-12-18T09:12+01:00"
+},
 {
 "id": "833f44754ca0",
 "titre": "Momentum vs volatility vs fundamentals",
@@ -831,54 +883,6 @@
 "Banque centrale"
 ],
 "heure": "2026-12-17T15:00+01:00"
-},
-{
-"id": "a918da5c0ce0",
-"titre": "Monetary policy decisions",
-"source": "BCE – communiqués",
-"lien": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
-"note": 4,
-"themes": [
-"Événement clé",
-"Banque centrale"
-],
-"heure": "2026-12-17T14:15+01:00"
-},
-{
-"id": "78158eefa30e",
-"titre": "Monetary Policy Committee dates for 2028",
-"source": "Bank of England",
-"lien": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
-"note": 4,
-"themes": [
-"Événement clé",
-"Banque centrale"
-],
-"heure": "2026-12-17T13:00+01:00"
-},
-{
-"id": "ac9848c32d0d",
-"titre": "Pound sinks after inflation data casts doubt on extent of rate rises",
-"source": "Financial Times",
-"lien": "https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e?syn-25a6b1a6=1",
-"note": 4,
-"themes": [
-"Banque centrale",
-"Inflation"
-],
-"heure": "2026-12-16T18:12+01:00"
-},
-{
-"id": "36de70605835",
-"titre": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
-"source": "MarketWatch",
-"lien": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
-"note": 4,
-"themes": [
-"Banque centrale",
-"Inflation"
-],
-"heure": "2026-12-16T17:42+01:00"
 }
 ],
 "wraps_du_mois": [
@@ -892,5 +896,5 @@
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "88a0d8e7b2ad6233"
+"empreinte": "912bd3d094c2b0d0"
 }
