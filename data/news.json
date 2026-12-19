@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T18:06+01:00",
+ "updated_at": "2026-12-19T21:16+01:00",
  "keep_hours": 48,
  "items": [
   {
@@ -931,20 +931,128 @@
    "first_seen": "2026-12-17T23:49+01:00"
   },
   {
-   "id": "292a288adabd",
-   "title": "Un bond de l&#039;action de 80% en trois semaines… Après des débuts en dents de scie, Anthropic s&#039;envole à Wall Street, ses revenus pourraient atteindre 1.000 milliards de dollars en 2031 (mais cette hyper-croissance aura un prix)",
-   "link": "https://www.tradingsat.com/actualites/informations-societes/un-bond-de-l-action-de-80-en-trois-semaines-apres-des-debuts-en-dents-de-scie-anthropic-s-envole-a-wall-street-ses-revenus-pourraient-atteindre-1000-milliards-de-dollars-en-2031-mais-cette-hyper-croissance-aura-un-prix-1175905.html",
-   "source": "BFM Bourse",
+   "id": "ab2937b56dac",
+   "title": "Édouard Philippe : « J’ai trois mois pour démontrer ma capacité à rompre »",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/politique/15898643018239/edouard-philippe-j-ai-trois-mois-pour-demontrer-ma-capacite-a-rompre",
+   "source": "La Tribune",
    "reliability": 1,
-   "published": "2026-12-17T18:23+01:00",
+   "published": "2026-12-19T21:02+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-19T21:16+01:00"
+  },
+  {
+   "id": "34b6059db66f",
+   "title": "OPINION. « De quoi la France est-elle pleine ? », par Emmanuelle Duez et Éric Newton",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/29053234352739/opinion-de-quoi-la-france-est-elle-pleine-par-emmanuelle-duez-et-eric-newton",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-19T20:39+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-19T21:16+01:00"
+  },
+  {
+   "id": "4718b0985066",
+   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-19T20:31+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-19T21:16+01:00"
+  },
+  {
+   "id": "14974a825c31",
+   "title": "SONDAGE. 7 Français sur 10 envisagent de réduire leurs dépenses pour les fêtes",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/dimanche-eco/18898127584194/sondage-7-francais-sur-10-envisagent-de-reduire-leurs-depenses-pour-les-fetes",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-19T20:22+01:00",
    "themes": [
-    "Emploi & croissance",
-    "Marchés",
     "Budget & souverains"
    ],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-17T19:28+01:00"
+   "score": 1,
+   "first_seen": "2026-12-19T21:16+01:00"
+  },
+  {
+   "id": "891604e0b3fe",
+   "title": "BAROMÈTRE. Lisnard poursuit sa percée, Glucksmann progresse",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/politique/21629500609646/barometre-lisnard-poursuit-sa-percee-glucksmann-progresse",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-19T19:58+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-19T21:16+01:00"
+  },
+  {
+   "id": "4f9735470b31",
+   "title": "« Du fond de la piscine au ciel » : Les handballeuses françaises affrontent l'Allemagne en finale de l'Euro",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/sports/11227184736784/du-fond-de-la-piscine-au-ciel-les-handballeuses-francaises-affrontent-lallemagne-en-finale-de-leuro",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-19T19:41+01:00",
+   "themes": [],
+   "assets": [
+    "euro"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-19T21:16+01:00"
+  },
+  {
+   "id": "f6a8d66205f0",
+   "title": "Choux farcis aux Saint-Jacques, sauce crémée aux barbes. La recette d’Anne Etorre",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/culture-lifestyle/gastronomie-sorties/18636073011305/choux-farcis-aux-saint-jacques-sauce-cremee-aux-barbes-la-recette-d-anne-etorre",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-19T19:30+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-19T21:16+01:00"
+  },
+  {
+   "id": "29c8833dace3",
+   "title": "Alain Chabat : « Je suis le premier spectateur de mes films »",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/culture-lifestyle/cinema-ecrans/31123254500025/alain-chabat-je-suis-le-premier-spectateur-de-mes-films",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-19T19:10+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-19T21:16+01:00"
+  },
+  {
+   "id": "5e0c19cf2f10",
+   "title": "« Il est rare que les comédies résistent à l'épreuve du temps » : Alain Chabat rembobine la folle aventure d'« Astérix et Obélix : Mission Cléopâtre »",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/culture-lifestyle/cinema-ecrans/1260382425698714/il-est-rare-que-les-comedies-resistent-a-lepreuve-du-temps-alain-chabat-rembobine-la-folle-aventure-d-asterix-et-obelix-mission-cleopatre",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-19T19:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-19T21:16+01:00"
+  },
+  {
+   "id": "0a5d666f9e61",
+   "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+   "link": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-19T18:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-19T21:16+01:00"
   },
   {
    "id": "362b1b5cc0ea",
@@ -2659,102 +2767,6 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-17T23:49+01:00"
-  },
-  {
-   "id": "3f428e0e8374",
-   "title": "Paris-Toulouse : des « dégâts très importants » sur 200 kilomètres de voies sur la ligne Intercités, selon la SNCF",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/17/paris-toulouse-des-degats-tres-importants-sur-200-kilometres-de-voies-sur-la-ligne-intercites-selon-la-sncf_6822617_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-17T20:51+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T23:49+01:00"
-  },
-  {
-   "id": "d8378a8818a1",
-   "title": "Labour is finally getting serious about cutting energy costs. About time too | Nils Pratley",
-   "link": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/17/labour-cutting-energy-costs",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-17T19:29+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T23:49+01:00"
-  },
-  {
-   "id": "d020e16f8faa",
-   "title": "OPINION. « Usines, nucléaire, IA : et si les Français étaient bien plus « YIMBY » qu’on ne le croit ? », par Joan Larroumec, président du Cercle Hypérion",
-   "link": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/12760787340102/opinion-usines-nucleaire-ia-et-si-les-francais-etaient-bien-plus-yimby-qu-on-ne-le-croit-par-joan-larroumec-president-du-cercle-hyperion",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-17T19:29+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T23:49+01:00"
-  },
-  {
-   "id": "ab4ecc79afed",
-   "title": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing",
-   "link": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-17T18:47+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "6a426302018d",
-   "title": "How will Andy Burnham pay for his 10-year plan for Britain?",
-   "link": "https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-17T18:39+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "9d506a4ef20f",
-   "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
-   "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-17T18:26+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-18T08:42+01:00"
-  },
-  {
-   "id": "a68b8b147837",
-   "title": "« Le Parisien » : un plan stratégique attendu début 2027, après 35 millions d’euros de pertes en 2026",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/17/le-parisien-un-plan-strategique-attendu-debut-2027-apres-35-millions-d-euros-de-pertes-en-2026_6822599_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-17T18:19+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "62195ce9e9e2",
-   "title": "Antimissile européen : le consortium Hydis2DP est sélectionné",
-   "link": "https://air-cosmos.latribune.fr/article/strategies/85627881280421/antimissile-europeen-le-consortium-hydis2dp-est-selectionne",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-17T18:19+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T19:28+01:00"
   }
  ],
  "errors": {},
