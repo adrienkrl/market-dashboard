@@ -1,14 +1,12 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-12-18T23:00+01:00",
-"date": "2026-12-18",
-"jour": "vendredi",
+"genere_le": "2026-12-19T08:41+01:00",
+"date": "2026-12-19",
+"jour": "samedi",
 "drapeaux": {
 "rapport_mensuel_a_ecrire": false,
-"lendemain_reunion": [
-"ecb"
-],
-"vendredi": true
+"lendemain_reunion": [],
+"vendredi": false
 },
 "chiffres": [
 {
@@ -203,12 +201,12 @@
 "id": "us2s10s",
 "groupe": "spreads",
 "libelle": "Pente US 2s10s",
-"date": "2026-12-17",
-"valeur": "18 pb",
+"date": "2026-12-18",
+"valeur": "17 pb",
 "var_1j": "-1 pb",
 "var_1sem": "+3 pb",
-"var_ytd": "-53 pb",
-"var_mois": "-1 pb"
+"var_ytd": "-54 pb",
+"var_mois": "-2 pb"
 },
 {
 "id": "de2s10s",
@@ -225,12 +223,12 @@
 "id": "us_be10",
 "groupe": "expect",
 "libelle": "Point mort d'inflation US 10 ans",
-"date": "2026-12-17",
-"valeur": "2,13 %",
-"var_1j": "+4 pb",
-"var_1sem": "+0 pb",
-"var_ytd": "-12 pb",
-"var_mois": "-2 pb"
+"date": "2026-12-18",
+"valeur": "2,14 %",
+"var_1j": "+1 pb",
+"var_1sem": "+5 pb",
+"var_ytd": "-11 pb",
+"var_mois": "-1 pb"
 },
 {
 "id": "us_proxy",
@@ -258,78 +256,78 @@
 "id": "eurusd",
 "groupe": "fx",
 "libelle": "EUR/USD",
-"date": "2026-12-18",
-"valeur": "1,0670",
-"var_1j": "-0,01 %",
-"var_1sem": "-0,85 %",
-"var_ytd": "-9,17 %",
-"var_mois": "-2,41 %"
+"date": "2026-12-19",
+"valeur": "1,0669",
+"var_1j": "-0,58 %",
+"var_1sem": "-0,86 %",
+"var_ytd": "-9,18 %",
+"var_mois": "-2,42 %"
 },
 {
 "id": "usdjpy",
 "groupe": "fx",
 "libelle": "USD/JPY",
 "date": "2026-12-18",
-"valeur": "161,78",
-"var_1j": "-0,22 %",
-"var_1sem": "+0,14 %",
-"var_ytd": "+3,43 %",
-"var_mois": "+1,39 %"
+"valeur": "161,50",
+"var_1j": "-0,40 %",
+"var_1sem": "-0,04 %",
+"var_ytd": "+3,25 %",
+"var_mois": "+1,21 %"
 },
 {
 "id": "gbpusd",
 "groupe": "fx",
 "libelle": "GBP/USD",
-"date": "2026-12-18",
-"valeur": "1,2770",
-"var_1j": "+0,08 %",
-"var_1sem": "-1,06 %",
-"var_ytd": "-5,17 %",
-"var_mois": "-2,49 %"
+"date": "2026-12-19",
+"valeur": "1,2772",
+"var_1j": "-0,16 %",
+"var_1sem": "-1,13 %",
+"var_ytd": "-5,16 %",
+"var_mois": "-2,48 %"
 },
 {
 "id": "eurgbp",
 "groupe": "fx",
 "libelle": "EUR/GBP",
-"date": "2026-12-18",
-"valeur": "0,8352",
-"var_1j": "-0,13 %",
-"var_1sem": "+0,18 %",
+"date": "2026-12-19",
+"valeur": "0,8351",
+"var_1j": "-0,44 %",
+"var_1sem": "+0,17 %",
 "var_ytd": "-4,25 %",
-"var_mois": "+0,05 %"
+"var_mois": "+0,04 %"
 },
 {
 "id": "usdchf",
 "groupe": "fx",
 "libelle": "USD/CHF",
 "date": "2026-12-18",
-"valeur": "0,8690",
-"var_1j": "-0,42 %",
-"var_1sem": "+0,45 %",
-"var_ytd": "+9,76 %",
-"var_mois": "+3,87 %"
+"valeur": "0,8668",
+"var_1j": "-0,67 %",
+"var_1sem": "+0,20 %",
+"var_ytd": "+9,48 %",
+"var_mois": "+3,61 %"
 },
 {
 "id": "usdcny",
 "groupe": "fx",
 "libelle": "USD/CNY",
-"date": "2026-12-18",
-"valeur": "6,6950",
-"var_1j": "-0,24 %",
-"var_1sem": "+0,25 %",
-"var_ytd": "-4,30 %",
-"var_mois": "+0,47 %"
+"date": "2026-12-19",
+"valeur": "6,7034",
+"var_1j": "-0,03 %",
+"var_1sem": "+0,47 %",
+"var_ytd": "-4,18 %",
+"var_mois": "+0,59 %"
 },
 {
 "id": "dxy",
 "groupe": "fx",
 "libelle": "Dollar Index (DXY)",
 "date": "2026-12-18",
-"valeur": "106,45",
-"var_1j": "+0,38 %",
-"var_1sem": "+0,89 %",
-"var_ytd": "+8,31 %",
-"var_mois": "+1,97 %"
+"valeur": "106,29",
+"var_1j": "+0,23 %",
+"var_1sem": "+0,74 %",
+"var_ytd": "+8,15 %",
+"var_mois": "+1,82 %"
 },
 {
 "id": "spx",
@@ -484,77 +482,77 @@
 "groupe": "commo",
 "libelle": "Brent ($/b)",
 "date": "2026-12-18",
-"valeur": "88,21",
-"var_1j": "-1,62 %",
-"var_1sem": "+4,06 %",
-"var_ytd": "+44,96 %",
-"var_mois": "-7,79 %"
+"valeur": "90,02",
+"var_1j": "+0,40 %",
+"var_1sem": "+6,19 %",
+"var_ytd": "+47,94 %",
+"var_mois": "-5,90 %"
 },
 {
 "id": "wti",
 "groupe": "commo",
 "libelle": "WTI ($/b)",
 "date": "2026-12-18",
-"valeur": "81,07",
-"var_1j": "-0,54 %",
-"var_1sem": "+5,01 %",
-"var_ytd": "+41,19 %",
-"var_mois": "-1,61 %"
+"valeur": "81,25",
+"var_1j": "-0,32 %",
+"var_1sem": "+5,25 %",
+"var_ytd": "+41,50 %",
+"var_mois": "-1,40 %"
 },
 {
 "id": "ttf",
 "groupe": "commo",
 "libelle": "Gaz TTF (€/MWh)",
 "date": "2026-12-18",
-"valeur": "70,45",
-"var_1j": "+0,95 %",
-"var_1sem": "-5,64 %",
-"var_ytd": "+150,19 %",
-"var_mois": "-17,91 %"
+"valeur": "71,69",
+"var_1j": "+2,72 %",
+"var_1sem": "-3,98 %",
+"var_ytd": "+154,59 %",
+"var_mois": "-16,47 %"
 },
 {
 "id": "gold",
 "groupe": "commo",
 "libelle": "Or ($/oz)",
 "date": "2026-12-18",
-"valeur": "3 674,1",
-"var_1j": "-1,62 %",
-"var_1sem": "-1,86 %",
-"var_ytd": "-15,36 %",
-"var_mois": "+0,23 %"
+"valeur": "3 677,9",
+"var_1j": "-1,52 %",
+"var_1sem": "-1,76 %",
+"var_ytd": "-15,28 %",
+"var_mois": "+0,33 %"
 },
 {
 "id": "silver",
 "groupe": "commo",
 "libelle": "Argent ($/oz)",
 "date": "2026-12-18",
-"valeur": "43,09",
-"var_1j": "-0,52 %",
-"var_1sem": "-0,46 %",
-"var_ytd": "-38,55 %",
-"var_mois": "+0,41 %"
+"valeur": "42,75",
+"var_1j": "-1,33 %",
+"var_1sem": "-1,26 %",
+"var_ytd": "-39,05 %",
+"var_mois": "-0,40 %"
 },
 {
 "id": "copper",
 "groupe": "commo",
 "libelle": "Cuivre ($/lb)",
 "date": "2026-12-18",
-"valeur": "5,465",
-"var_1j": "+1,00 %",
-"var_1sem": "+1,42 %",
-"var_ytd": "-2,92 %",
-"var_mois": "+0,06 %"
+"valeur": "5,383",
+"var_1j": "-0,53 %",
+"var_1sem": "-0,11 %",
+"var_ytd": "-4,39 %",
+"var_mois": "-1,45 %"
 },
 {
 "id": "btc",
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
-"date": "2026-12-18",
-"valeur": "45 976",
-"var_1j": "+2,69 %",
-"var_1sem": "-2,03 %",
-"var_ytd": "-47,46 %",
-"var_mois": "-22,78 %"
+"date": "2026-12-19",
+"valeur": "47 176",
+"var_1j": "+3,22 %",
+"var_1sem": "-0,90 %",
+"var_ytd": "-46,09 %",
+"var_mois": "-20,76 %"
 },
 {
 "id": "us_cpi",
@@ -663,52 +661,14 @@
 "raison": "Données propriétaires S&P Global / HCOB, non redistribuables gratuitement."
 }
 ],
-"agenda_3_jours": [
+"agenda_3_jours": [],
+"publie_depuis_hier": [
 {
 "date": "2026-12-18",
 "evenement": "BoJ – décision de politique monétaire",
 "importance": 2,
 "consensus": "n.d.",
 "note": "Heure non fixe (en général fin de matinée à Tokyo, soit tôt le matin à Paris)."
-}
-],
-"publie_depuis_hier": [
-{
-"date": "2026-12-17",
-"heure_paris": "11:00",
-"evenement": "HICP zone euro – chiffre définitif",
-"importance": 1,
-"consensus": "n.d.",
-"valeurs": [
-{
-"serie": "HICP zone euro (a/a)",
-"precedent": "3,7 %"
-},
-{
-"serie": "HICP core zone euro (a/a)",
-"precedent": "2,4 %"
-}
-]
-},
-{
-"date": "2026-12-17",
-"heure_paris": "13:00",
-"evenement": "BoE – décision du MPC",
-"importance": 2,
-"consensus": "n.d.",
-"taux_avant": "4,00 %",
-"taux_apres": "4,00 %",
-"variation": "+0 pb"
-},
-{
-"date": "2026-12-17",
-"heure_paris": "14:15",
-"evenement": "BCE – décision de politique monétaire",
-"importance": 3,
-"consensus": "n.d.",
-"taux_avant": "2,50 %",
-"taux_apres": "2,75 %",
-"variation": "+25 pb"
 }
 ],
 "evenements_de_la_semaine": [
@@ -893,9 +853,9 @@
 "alertes_sources": {},
 "controles_du_mois": {
 "mois": "2026-12",
-"textes_controles": 32,
+"textes_controles": 34,
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "c03bb6ff9ca17352"
+"empreinte": "2df6e3269fb58085"
 }
