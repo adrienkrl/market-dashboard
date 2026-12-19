@@ -1,7 +1,23 @@
 {
- "updated_at": "2026-12-19T13:09+01:00",
+ "updated_at": "2026-12-19T18:06+01:00",
  "keep_hours": 48,
  "items": [
+  {
+   "id": "fb09a53da4ab",
+   "title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
+   "link": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-19T14:31+01:00",
+   "themes": [
+    "Risque & crédit",
+    "Marchés",
+    "Budget & souverains"
+   ],
+   "assets": [],
+   "score": 4,
+   "first_seen": "2026-12-19T18:06+01:00"
+  },
   {
    "id": "acbcdaa0cec0",
    "title": "The S&P 500 just jumped 4.4% in two days. Merrill Lynch’s former head of technical analysis sees a 12% drop ahead.",
@@ -128,51 +144,20 @@
    "first_seen": "2026-12-17T23:49+01:00"
   },
   {
-   "id": "588ee64bdaee",
-   "title": "La BCE relève ses taux directeurs face à l'inflation",
-   "link": "https://www.latribune.fr/article/banques-finance/33129980915831/bce-releve-ses-taux-directeurs-face-a-linflation",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-17T15:19+01:00",
+   "id": "4b91197efa3c",
+   "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+   "link": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-19T15:00+01:00",
    "themes": [
     "Banque centrale",
-    "Inflation"
-   ],
-   "assets": [
-    "euro"
-   ],
-   "score": 4,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "0e2da7c80598",
-   "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
-   "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
-   "source": "BCE – communiqués",
-   "reliability": 3,
-   "published": "2026-12-17T15:00+01:00",
-   "themes": [
-    "Événement clé",
-    "Banque centrale"
+    "Inflation",
+    "Emploi & croissance"
    ],
    "assets": [],
-   "score": 4,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "a918da5c0ce0",
-   "title": "Monetary policy decisions",
-   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
-   "source": "BCE – communiqués",
-   "reliability": 3,
-   "published": "2026-12-17T14:15+01:00",
-   "themes": [
-    "Événement clé",
-    "Banque centrale"
-   ],
-   "assets": [],
-   "score": 4,
-   "first_seen": "2026-12-17T19:28+01:00"
+   "score": 3,
+   "first_seen": "2026-12-19T18:06+01:00"
   },
   {
    "id": "d5d572e57028",
@@ -232,48 +217,35 @@
    "first_seen": "2026-12-18T13:46+01:00"
   },
   {
-   "id": "92426dad69cd",
-   "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
-   "link": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
-   "source": "Bank of England",
-   "reliability": 3,
-   "published": "2026-12-17T16:00+01:00",
+   "id": "39c0098e040b",
+   "title": "OPINION. « G7, G20… À quoi servent encore les grands sommets ? », par Sébastien Boussois, docteur en sciences politiques, consultant et chercheur en géopolitique",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/54129785200484/opinion-g7-g20-a-quoi-servent-encore-les-grands-sommets-par-sebastien-boussois-docteur-en-sciences-politiques-consultant-et-chercheur-en-geopolitique",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-19T16:28+01:00",
    "themes": [
-    "Banque centrale"
+    "Risque & crédit"
    ],
    "assets": [],
-   "score": 3,
-   "first_seen": "2026-12-17T19:28+01:00"
+   "score": 2,
+   "first_seen": "2026-12-19T18:06+01:00"
   },
   {
-   "id": "49687c54f018",
-   "title": "Bank of England holds interest rates at 4%, against expectations",
-   "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-   "source": "CNBC – économie",
-   "reliability": 2,
-   "published": "2026-12-17T13:34+01:00",
-   "themes": [
-    "Banque centrale",
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 3,
-   "first_seen": "2026-12-17T14:08+01:00"
-  },
-  {
-   "id": "339103b8e61d",
-   "title": "The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters.",
-   "link": "https://www.marketwatch.com/story/the-two-months-that-could-shape-jensen-huangs-future-at-nvidia-heres-why-lutnicks-testimony-matters-edbdfa92?mod=mw_rss_topstories",
+   "id": "3cdf78042b9f",
+   "title": "Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw",
+   "link": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "reliability": 2,
-   "published": "2026-12-17T13:15+01:00",
+   "published": "2026-12-19T14:20+01:00",
    "themes": [
-    "Événement clé",
     "Marchés"
    ],
-   "assets": [],
-   "score": 3,
-   "first_seen": "2026-12-17T14:08+01:00"
+   "assets": [
+    "dollar",
+    "oil"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-19T18:06+01:00"
   },
   {
    "id": "97ed5809258f",
@@ -975,180 +947,174 @@
    "first_seen": "2026-12-17T19:28+01:00"
   },
   {
-   "id": "e074f42bd8b9",
-   "title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
-   "link": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-17T17:57+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [
-    "nasdaq"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "f31aeb22b774",
-   "title": "CAC 40 : Relancé par l&#039;euphorie à Wall Street, le CAC 40 brise sa spirale baissière",
-   "link": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-relance-par-l-euphorie-a-wall-street-le-cac-40-brise-sa-spirale-baissiere-1175894.html",
-   "source": "BFM Bourse",
+   "id": "362b1b5cc0ea",
+   "title": "Harry Potter revient à Poudlard en série sur fond de controverses autour de son autrice",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/culture-lifestyle/15144204312553/harry-potter-revient-a-poudlard-en-serie-sur-fond-de-controverses-autour-de-son-autrice",
+   "source": "La Tribune",
    "reliability": 1,
-   "published": "2026-12-17T17:47+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [
-    "cac 40"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "1fee98f84e92",
-   "title": "En Europe, en rehaussant les taux, la BCE prend le risque d’étouffer peu à peu l’économie : « On dirait Don Quichotte qui se bat contre les moulins à vent ! »",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/17/en-europe-en-rehaussant-les-taux-la-bce-prend-le-risque-d-etouffer-peu-a-peu-l-economie-on-dirait-don-quichotte-qui-se-bat-contre-les-moulins-a-vent_6822585_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-17T17:38+01:00",
-   "themes": [
-    "Banque centrale"
-   ],
+   "published": "2026-12-19T18:00+01:00",
+   "themes": [],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-17T19:28+01:00"
+   "score": 1,
+   "first_seen": "2026-12-19T18:06+01:00"
   },
   {
-   "id": "41dcf1aa0827",
-   "title": "Why AMD and Broadcom are among Wells Fargo’s top chip stocks for next year — but Micron isn’t",
-   "link": "https://www.marketwatch.com/story/why-amd-and-broadcom-are-among-wells-fargos-top-chip-stocks-for-next-year-but-micron-isnt-d9cadfe7?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-17T17:28+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "4010a9edc5a9",
-   "title": "Bank of England leaves interest rates on hold at 4%",
-   "link": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-17T17:19+01:00",
-   "themes": [
-    "Banque centrale"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "657db3d308b5",
-   "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-   "source": "Fed – communiqués",
-   "reliability": 3,
-   "published": "2026-12-17T17:00+01:00",
-   "themes": [
-    "Banque centrale"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "8bfcff3c6858",
-   "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
-   "source": "Fed – communiqués",
-   "reliability": 3,
-   "published": "2026-12-17T17:00+01:00",
-   "themes": [
-    "Banque centrale"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "e638d2fd48b0",
-   "title": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
-   "link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-17T16:57+01:00",
-   "themes": [
-    "Inflation"
-   ],
-   "assets": [
-    "oil"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "8a4652cd885b",
-   "title": "Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return",
-   "link": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-17T16:35+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "7ac715073952",
-   "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
-   "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-17T16:34+01:00",
-   "themes": [
-    "Banque centrale"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-19T08:41+01:00"
-  },
-  {
-   "id": "362530409060",
-   "title": "Poundland sold to little-known Blackburn property investor, saving 10,000 jobs",
-   "link": "https://www.theguardian.com/business/2026/dec/17/poundland-sold-to-little-known-blackburn-property-investor-saving-10000-jobs",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-17T13:47+01:00",
+   "id": "eb8fd1333c81",
+   "title": "« Disparition du Pass’sport : un mauvais tour de passe-passe », par Amélie Oudéa-Castéra, présidente du Comité national olympique et sportif français (CNOSF)",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/13656534975615/disparition-du-pass-sport-un-mauvais-tour-de-passe-passe-par-amelie-oudea-castera-presidente-du-comite-national-olympique-et-sportif-francais-cnosf",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-19T17:37+01:00",
    "themes": [
     "Budget & souverains"
    ],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-17T14:08+01:00"
+   "score": 1,
+   "first_seen": "2026-12-19T18:06+01:00"
   },
   {
-   "id": "bf77678d38c2",
-   "title": "CAC 40 : En attendant l&#039;issue de la réunion de la BCE, le CAC 40 gagne du terrain, les semi-conducteurs sont propulsés par Anthropic",
-   "link": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-en-attendant-l-issue-de-la-reunion-de-la-bce-le-cac-40-gagne-du-terrain-les-semi-conducteurs-sont-propulses-par-anthropic-1175862.html",
-   "source": "BFM Bourse",
+   "id": "f83b97031807",
+   "title": "En Corée du Sud, la grande ruée sur les calendriers des banques, censés porter chance",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/19/en-coree-du-sud-la-grande-ruee-sur-les-calendriers-des-banques-censes-porter-chance_6823432_3234.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-19T17:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-19T18:06+01:00"
+  },
+  {
+   "id": "b19865703632",
+   "title": "OPINION. « Présidentielle : la révolution de l'IA n'a pas (encore) de candidat », par Marc Landré, associé Sia et ex-rédacteur en chef au Figaro",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/62434220646329/opinion-presidentielle-la-revolution-de-lia-na-pas-encore-de-candidat-par-marc-landre-associe-sia-et-ex-redacteur-en-chef-au-figaro",
+   "source": "La Tribune",
    "reliability": 1,
-   "published": "2026-12-17T13:46+01:00",
-   "themes": [
-    "Banque centrale"
-   ],
-   "assets": [
-    "cac 40"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-17T14:08+01:00"
+   "published": "2026-12-19T16:42+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-19T18:06+01:00"
+  },
+  {
+   "id": "9c666c4adb0b",
+   "title": "OPINION. « Relancer la compétitivité européenne : misons sur la puissance motrice de nos entreprises », par Daniele Chiarella, Directeur Général de McKinsey France",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/54981760277576/opinion-relancer-la-competitivite-europeenne-misons-sur-la-puissance-motrice-de-nos-entreprises-par-daniele-chiarella-directeur-general-de-mckinsey-france",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-19T16:30+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-19T18:06+01:00"
+  },
+  {
+   "id": "6874971a9131",
+   "title": "Shoplifter jailed for using homemade flame-thrower on supermarket staff",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-19T16:19+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-19T18:06+01:00"
+  },
+  {
+   "id": "9c5c3004d22d",
+   "title": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
+   "link": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-19T16:13+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-19T18:06+01:00"
+  },
+  {
+   "id": "3f52678ee10d",
+   "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+   "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-19T16:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-19T18:06+01:00"
+  },
+  {
+   "id": "bc611a35c442",
+   "title": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
+   "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-19T16:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-19T18:06+01:00"
+  },
+  {
+   "id": "eec795efd12e",
+   "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+   "link": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-19T15:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-19T18:06+01:00"
+  },
+  {
+   "id": "cd576ba723ac",
+   "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+   "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-19T14:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-19T18:06+01:00"
+  },
+  {
+   "id": "cd24f801044d",
+   "title": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage",
+   "link": "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-19T14:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-19T18:06+01:00"
+  },
+  {
+   "id": "c995e303c916",
+   "title": "Toulouse, perpétuellement embouteillée, cherche des voies de sortie",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/19/toulouse-perpetuellement-embouteillee-cherche-des-voies-de-sortie_6823426_3234.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-19T14:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-19T18:06+01:00"
+  },
+  {
+   "id": "55a6fa48088f",
+   "title": "« Frontières », un organe d’influence à but très lucratif pour Erik Tegnér : « Je suis plus chef d’entreprise que journaliste »",
+   "link": "https://www.lemonde.fr/politique/article/2026/12/19/frontieres-un-organe-d-influence-a-but-lucratif-pour-erik-tegner-je-suis-plus-chef-d-entreprise-que-journaliste_6823418_823448.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-19T13:39+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-19T18:06+01:00"
   },
   {
    "id": "20b48b46446a",
@@ -1161,6 +1127,30 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-19T13:09+01:00"
+  },
+  {
+   "id": "c52e07bc5f5c",
+   "title": "From cyber-attacks to natural disasters, how to be prepared for any emergency",
+   "link": "https://www.theguardian.com/society/2026/dec/19/how-to-be-prepared-for-any-emergency-cyber-attacks-natural-disasters",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-19T13:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-19T18:06+01:00"
+  },
+  {
+   "id": "2c0deb85597d",
+   "title": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
+   "link": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-19T13:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-19T18:06+01:00"
   },
   {
    "id": "41b0c2c2109b",
@@ -2765,386 +2755,6 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "d57e3cac90b9",
-   "title": "Nvidia : au Congrès, le ministre du commerce, Howard Lutnick, se défend de « laxisme »",
-   "link": "https://www.lemonde.fr/international/article/2026/12/17/nvidia-au-congres-le-ministre-du-commerce-americain-howard-lutnick-se-defend-de-laxisme_6822592_3210.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-17T17:59+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "16dc57122493",
-   "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-   "link": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-17T17:30+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "19816abca3e4",
-   "title": "« Les Régions seraient plus puissantes si elles co-pilotaient avec l'État un certain nombre de politiques stratégiques »",
-   "link": "https://www.latribune.fr/article/economie/2206239216492914/les-regions-seraient-plus-puissantes-si-elles-co-pilotaient-avec-letat-un-certain-nombre-de-politiques-strategiques",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-17T17:30+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "f46687bcb776",
-   "title": "STELLANTIS : À l&#039;agonie en Bourse (-72 %) en 2026, Stellantis écarte une augmentation de capital et le titre respire (un peu)",
-   "link": "https://www.tradingsat.com/stellantis-NL00150001Q9/actualites/stellantis-a-l-agonie-en-bourse-72-en-2026-stellantis-ecarte-une-augmentation-de-capital-et-le-titre-respire-un-peu-1175891.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-17T17:21+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "51d380a2b82d",
-   "title": "La Société générale prévoit de supprimer 229 postes en France d’ici à la fin de 2028",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/17/la-societe-generale-prevoit-de-supprimer-700-postes-en-informatique-dont-229-en-france-alertent-les-syndicats-du-groupe_6822579_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-17T17:09+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "bfcb5a897391",
-   "title": "Airbus construira les premiers satellites d’alerte avancée d’Europe",
-   "link": "https://air-cosmos.latribune.fr/article/espace/6975668972438/airbus-construira-les-premiers-satellites-d-alerte-avancee-d-europe",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-17T17:06+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "2ac59edcc0d8",
-   "title": "Gen Z and millennials are saving in their 401(k)s earlier than any generation before them. So why are they raiding them?",
-   "link": "https://www.marketwatch.com/story/gen-z-and-millennials-are-saving-in-their-401-k-s-earlier-than-any-generation-before-them-so-why-are-they-raiding-them-ab4a207e?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-17T17:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "f2e3b50443ca",
-   "title": "Et si l’absurdité des « bullshit jobs » avait quand même une forme d’utilité ?",
-   "link": "https://www.lemonde.fr/m-perso/article/2026/12/17/et-si-l-absurdite-des-bullshit-jobs-avait-quand-meme-une-forme-d-utilite_6822574_4497916.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-17T17:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "4811e94dd90c",
-   "title": "The store that lost its way: historic Paris emporium BHV facing collapse",
-   "link": "https://www.theguardian.com/world/2026/dec/17/bhv-facing-collapse-paris-france",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-17T16:49+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "f34bdcb03d85",
-   "title": "Failing water companies to become public-owned or not for profit, says Burnham",
-   "link": "https://www.theguardian.com/business/2026/dec/17/failing-water-companies-public-owned-not-for-profit-burnham-10-year-plan",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-17T16:32+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "eb1ba1d714cb",
-   "title": "Les deux derniers pandas du ZooParc de Beauval ont quitté la France pour la Chine, en attendant un nouveau couple",
-   "link": "https://www.lemonde.fr/international/article/2026/12/17/les-deux-derniers-pandas-du-zoo-de-beauval-ont-quitte-la-france-pour-la-chine-en-attendant-un-nouveau-couple_6822561_3210.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-17T15:58+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "04ec8cd1a3cb",
-   "title": "Le vaccin personnalisé de Moderna, associé au traitement phare de Merck, livre des résultats encourageants dans le cancer de la vessie à haut risque et le titre ouvre en hausse de 20% à Wall Street",
-   "link": "https://www.tradingsat.com/actualites/informations-societes/le-vaccin-personnalise-de-moderna-associe-au-traitement-phare-de-merck-livre-des-resultats-encourageants-dans-le-cancer-de-la-vessie-a-haut-risque-et-le-titre-ouvre-en-hausse-de-20-a-wall-street-1175874.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-17T15:17+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "4a4201b4d2cb",
-   "title": "Manifestation du 19 décembre : le parcours République-Nation interdit à Paris ; 70 000 policiers et gendarmes mobilisés dans tout le pays",
-   "link": "https://www.lemonde.fr/politique/article/2026/12/17/manifestation-du-19-decembre-a-paris-le-parcours-republique-nation-interdit-la-prefecture-de-police-propose-un-rassemblement-statique_6822543_823449.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-17T15:10+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "e1b56d82c005",
-   "title": "«Les limbes mais pas l&#039;enfer»… Bernstein attend une année 2027 «mouvementée» pour le luxe en Bourse, voit Kering chuter, et doute qu&#039;Hermès et LVMH Moet Vuitton rebondissent (les trois actions perdent plus de 44% cette année)",
-   "link": "https://www.tradingsat.com/actualites/informations-societes/les-limbes-mais-pas-l-enfer-bernstein-attend-une-annee-2027-mouvementee-pour-le-luxe-en-bourse-voit-kering-chuter-et-doute-qu-hermes-et-lvmh-rebondissent-les-trois-actions-perdent-plus-de-44-cette-annee-1175875.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-17T15:07+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "175fcf022cbb",
-   "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-   "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-17T15:04+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-19T13:09+01:00"
-  },
-  {
-   "id": "ad1df9e1f0ce",
-   "title": "Autoroutes : « Le péage est-il devenu un impôt que personne n’a voté ? »",
-   "link": "https://www.lemonde.fr/idees/article/2026/12/17/autoroutes-le-peage-est-il-devenu-un-impot-que-personne-n-a-vote_6822551_3232.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-17T15:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "c7bb1cf1b7c0",
-   "title": "Groupe ADP : signé, le CRE est encore loin de faire l'unanimité",
-   "link": "https://air-cosmos.latribune.fr/article/aviation-civile/14106090299521/groupe-adp-signe-le-cre-est-encore-loin-de-faire-lunanimite",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-17T15:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "6670dfcf8af0",
-   "title": "Harvey Goldsmith, concert promoter behind Live Aid and hundreds of major events, dies aged 80",
-   "link": "https://www.theguardian.com/music/2026/dec/17/harvey-goldsmith-concert-promoter-behind-live-aid-and-hundreds-of-major-events-dies-aged-80",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-17T14:58+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "fcb1ec913b06",
-   "title": "HSBC prevents AI agents from accessing customer accounts",
-   "link": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-17T14:33+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "c68d3ab28710",
-   "title": "Who runs Britain, and for whom? With this 10-year plan, this country is run by you, for you | Andy Burnham",
-   "link": "https://www.theguardian.com/commentisfree/2026/dec/17/britain-10-year-plan-andy-burnham-housing-transport-energy-water",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-17T14:31+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "6a383742a38d",
-   "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-   "link": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-17T14:16+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "1121c81ab43c",
-   "title": "Gérard Larcher dit non à la règle d’or, oui à la Corse",
-   "link": "https://www.latribune.fr/article/la-tribune-dimanche/politique/presidentielle/5815582278433/gerard-larcher-dit-non-a-la-regle-d-or-oui-a-la-corse",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-17T14:11+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "19321c75f474",
-   "title": "Why the E.U. just fined TikTok $2 billion for acting like a ‘slot machine’ — and ordered it to kill infinite scroll",
-   "link": "https://www.marketwatch.com/story/why-the-e-u-just-fined-tiktok-2-billion-for-acting-like-a-slot-machine-and-ordered-it-to-kill-infinite-scroll-a0166743?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-17T14:06+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T14:08+01:00"
-  },
-  {
-   "id": "4a997f5bb461",
-   "title": "Verts-LFI : les bons comptes font les bons alliés",
-   "link": "https://www.latribune.fr/article/la-tribune-dimanche/politique/presidentielle/74715536695681/verts-lfi-les-bons-comptes-font-les-bons-allies",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-17T14:06+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T19:28+01:00"
-  },
-  {
-   "id": "13d22bf4a63f",
-   "title": "Au Brésil, Lula dégaine sa taxe contre les plateformes numériques",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/17/au-bresil-lula-degaine-sa-taxe-contre-les-plateformes-numeriques_6822545_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-17T14:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T14:08+01:00"
-  },
-  {
-   "id": "afc99f0312b1",
-   "title": "Manifestation du 19 décembre : après les « gilets jaunes » et Solidaires, la CGT appelle à défiler samedi",
-   "link": "https://www.lemonde.fr/politique/article/2026/12/17/manifestation-du-19-decembre-apres-les-gilets-jaunes-et-solidaires-la-cgt-appelle-a-defiler-samedi_6822543_823448.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-17T13:49+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T14:08+01:00"
-  },
-  {
-   "id": "9a754a0958e8",
-   "title": "Ratcliffe-on-Soar: the UK’s last coal plant – in pictures",
-   "link": "https://www.theguardian.com/uk-news/gallery/2026/dec/17/ratcliffe-on-soar-uk-last-coal-plant-in-pictures",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-17T13:46+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T14:08+01:00"
-  },
-  {
-   "id": "0721bf9406fa",
-   "title": "La gigafactory de Verkor à Dunkerque livre enfin ses premières batteries à Renault",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/17/la-gigafactory-de-verkor-a-dunkerque-livre-enfin-ses-premieres-batteries-a-renault_6822541_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-17T13:30+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T14:08+01:00"
-  },
-  {
-   "id": "a8cde5b0fd0c",
-   "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-   "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-17T13:29+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T14:08+01:00"
-  },
-  {
-   "id": "b57d83f77c9c",
-   "title": "What's happening to UK interest rates and what does it mean for mortgages?",
-   "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-17T13:20+01:00",
-   "themes": [
-    "Banque centrale"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T14:08+01:00"
-  },
-  {
-   "id": "13ee4340b5db",
-   "title": "Moderna’s stock soars as cancer vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
-   "link": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-17T13:11+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-17T14:08+01:00"
   }
  ],
  "errors": {},

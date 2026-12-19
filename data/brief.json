@@ -1,6 +1,6 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-12-19T13:09+01:00",
+"genere_le": "2026-12-19T18:06+01:00",
 "date": "2026-12-19",
 "jour": "samedi",
 "drapeaux": {
@@ -13,7 +13,7 @@
 "id": "fed_upper",
 "groupe": "policy",
 "libelle": "Fed funds – borne haute",
-"date": "2026-12-18",
+"date": "2026-12-19",
 "valeur": "4,00 – 4,25 %",
 "var_1j": "+0 pb",
 "var_1sem": "+0 pb",
@@ -312,11 +312,11 @@
 "groupe": "fx",
 "libelle": "USD/CNY",
 "date": "2026-12-19",
-"valeur": "6,7034",
-"var_1j": "-0,03 %",
-"var_1sem": "+0,47 %",
-"var_ytd": "-4,18 %",
-"var_mois": "+0,59 %"
+"valeur": "6,6950",
+"var_1j": "-0,15 %",
+"var_1sem": "+0,34 %",
+"var_ytd": "-4,30 %",
+"var_mois": "+0,47 %"
 },
 {
 "id": "dxy",
@@ -548,11 +548,11 @@
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
 "date": "2026-12-19",
-"valeur": "47 154",
-"var_1j": "+3,17 %",
-"var_1sem": "-0,94 %",
-"var_ytd": "-46,12 %",
-"var_mois": "-20,80 %"
+"valeur": "47 160",
+"var_1j": "+3,19 %",
+"var_1sem": "-0,93 %",
+"var_ytd": "-46,11 %",
+"var_mois": "-20,79 %"
 },
 {
 "id": "us_cpi",
@@ -726,6 +726,19 @@
 ],
 "top10_actualites": [
 {
+"id": "fb09a53da4ab",
+"titre": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
+"source": "MarketWatch",
+"lien": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
+"note": 4,
+"themes": [
+"Risque & crédit",
+"Marchés",
+"Budget & souverains"
+],
+"heure": "2026-12-19T14:31+01:00"
+},
+{
 "id": "acbcdaa0cec0",
 "titre": "The S&P 500 just jumped 4.4% in two days. Merrill Lynch’s former head of technical analysis sees a 12% drop ahead.",
 "source": "MarketWatch",
@@ -821,28 +834,17 @@
 "heure": "2026-12-17T21:30+01:00"
 },
 {
-"id": "588ee64bdaee",
-"titre": "La BCE relève ses taux directeurs face à l'inflation",
-"source": "La Tribune",
-"lien": "https://www.latribune.fr/article/banques-finance/33129980915831/bce-releve-ses-taux-directeurs-face-a-linflation",
-"note": 4,
+"id": "4b91197efa3c",
+"titre": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+"source": "MarketWatch",
+"lien": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
+"note": 3,
 "themes": [
 "Banque centrale",
-"Inflation"
+"Inflation",
+"Emploi & croissance"
 ],
-"heure": "2026-12-17T15:19+01:00"
-},
-{
-"id": "0e2da7c80598",
-"titre": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
-"source": "BCE – communiqués",
-"lien": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
-"note": 4,
-"themes": [
-"Événement clé",
-"Banque centrale"
-],
-"heure": "2026-12-17T15:00+01:00"
+"heure": "2026-12-19T15:00+01:00"
 }
 ],
 "wraps_du_mois": [
@@ -857,5 +859,5 @@
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "11e4f3a7441d2d3d"
+"empreinte": "8a809914e80ffbe6"
 }
