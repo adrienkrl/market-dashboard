@@ -1,6 +1,6 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-12-19T08:41+01:00",
+"genere_le": "2026-12-19T13:09+01:00",
 "date": "2026-12-19",
 "jour": "samedi",
 "drapeaux": {
@@ -548,11 +548,11 @@
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
 "date": "2026-12-19",
-"valeur": "47 176",
-"var_1j": "+3,22 %",
-"var_1sem": "-0,90 %",
-"var_ytd": "-46,09 %",
-"var_mois": "-20,76 %"
+"valeur": "47 154",
+"var_1j": "+3,17 %",
+"var_1sem": "-0,94 %",
+"var_ytd": "-46,12 %",
+"var_mois": "-20,80 %"
 },
 {
 "id": "us_cpi",
@@ -857,5 +857,5 @@
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "2df6e3269fb58085"
+"empreinte": "11e4f3a7441d2d3d"
 }
