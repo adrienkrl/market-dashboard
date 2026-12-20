@@ -1,6 +1,6 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-12-20T08:42+01:00",
+"genere_le": "2026-12-20T13:19+01:00",
 "date": "2026-12-20",
 "jour": "dimanche",
 "drapeaux": {
@@ -548,11 +548,11 @@
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
 "date": "2026-12-20",
-"valeur": "46 515",
-"var_1j": "-1,13 %",
-"var_1sem": "-2,25 %",
-"var_ytd": "-46,85 %",
-"var_mois": "-21,87 %"
+"valeur": "46 429",
+"var_1j": "-1,31 %",
+"var_1sem": "-2,43 %",
+"var_ytd": "-46,94 %",
+"var_mois": "-22,01 %"
 },
 {
 "id": "us_cpi",
@@ -741,64 +741,28 @@
 "heure": "2026-12-19T14:31+01:00"
 },
 {
-"id": "acbcdaa0cec0",
-"titre": "The S&P 500 just jumped 4.4% in two days. Merrill Lynch’s former head of technical analysis sees a 12% drop ahead.",
-"source": "MarketWatch",
-"lien": "https://www.marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10?mod=mw_rss_topstories",
-"note": 4,
+"id": "aeb9dce97381",
+"titre": "« La crise grecque de 2010 n’a strictement rien à voir avec la situation économique de la France »",
+"source": "Le Monde – économie",
+"lien": "https://www.lemonde.fr/idees/article/2026/12/20/la-crise-grecque-de-2010-n-a-strictement-rien-a-voir-avec-la-situation-economique-de-la-france_6823724_3232.html",
+"note": 3,
 "themes": [
-"Banque centrale",
-"Marchés"
+"Risque & crédit",
+"Budget & souverains"
 ],
-"heure": "2026-12-18T13:13+01:00"
+"heure": "2026-12-20T10:00+01:00"
 },
 {
-"id": "24d44aadbc7b",
-"titre": "The ‘leading indicator of leading indicators’ is flashing warning signs for profit growth next year",
-"source": "MarketWatch",
-"lien": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories",
-"note": 4,
+"id": "d9c45d098e18",
+"titre": "« En instrumentalisant la peur d’une crise de la dette, les rentiers réclament, et obtiennent, un rendement plus élevé sur les titres souverains »",
+"source": "Le Monde – économie",
+"lien": "https://www.lemonde.fr/idees/article/2026/12/20/en-instrumentalisant-la-peur-d-une-crise-de-la-dette-les-rentiers-reclament-et-obtiennent-un-rendement-plus-eleve-sur-les-titres-souverains_6823717_3232.html",
+"note": 3,
 "themes": [
-"Banque centrale",
-"Emploi & croissance"
+"Risque & crédit",
+"Budget & souverains"
 ],
-"heure": "2026-12-18T11:16+01:00"
-},
-{
-"id": "f8dac7b984e1",
-"titre": "Bank of Japan raises rates amid inflation pressure and yen weakness",
-"source": "Financial Times",
-"lien": "https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b",
-"note": 4,
-"themes": [
-"Banque centrale",
-"Inflation"
-],
-"heure": "2026-12-18T10:38+01:00"
-},
-{
-"id": "3dd9369eac6c",
-"titre": "Bank of Japan raises rates to 31-year high",
-"source": "Financial Times",
-"lien": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1",
-"note": 4,
-"themes": [
-"Banque centrale",
-"Inflation"
-],
-"heure": "2026-12-18T10:03+01:00"
-},
-{
-"id": "01cd84fd7f07",
-"titre": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-"source": "BBC Business",
-"lien": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-"note": 4,
-"themes": [
-"Banque centrale",
-"Inflation"
-],
-"heure": "2026-12-18T09:12+01:00"
+"heure": "2026-12-20T09:00+01:00"
 },
 {
 "id": "4b91197efa3c",
@@ -846,6 +810,37 @@
 "Banque centrale"
 ],
 "heure": "2026-12-18T15:00+01:00"
+},
+{
+"id": "957bbc9fcea2",
+"titre": "OPINION. « Relocaliser la production de paracétamol : arrêtons les contre-vérités !  »",
+"source": "La Tribune",
+"lien": "https://www.latribune.fr/article/idees/140420873090614/opinion-relocaliser-la-production-de-paracetamol-arretons-les-contre-verites",
+"note": 2,
+"themes": [
+"Risque & crédit"
+],
+"heure": "2026-12-20T11:55+01:00"
+},
+{
+"id": "7e75acfe20fb",
+"titre": "Présidentielle 2027 : d’Edouard Philippe à David Lisnard, l’errance des patrons en quête de leur champion",
+"source": "Le Monde – économie",
+"lien": "https://www.lemonde.fr/economie/article/2026/12/20/presidentielle-2027-d-edouard-philippe-a-david-lisnard-l-errance-des-patrons-en-quete-de-leur-champion_6823681_3234.html",
+"note": 2,
+"themes": [],
+"heure": "2026-12-20T06:00+01:00"
+},
+{
+"id": "f953ad55c6b0",
+"titre": "Dans les médicaments, la souveraineté promise par Emmanuel Macron se fait attendre",
+"source": "Le Monde – économie",
+"lien": "https://www.lemonde.fr/economie/article/2026/12/20/dans-les-medicaments-la-souverainete-promise-par-emmanuel-macron-se-fait-attendre_6823679_3234.html",
+"note": 2,
+"themes": [
+"Risque & crédit"
+],
+"heure": "2026-12-20T06:00+01:00"
 }
 ],
 "wraps_du_mois": [
@@ -860,5 +855,5 @@
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "ff28f66698d20e68"
+"empreinte": "d42154a58db4d3fc"
 }
