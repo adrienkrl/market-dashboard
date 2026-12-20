@@ -1,6 +1,6 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-12-20T13:19+01:00",
+"genere_le": "2026-12-20T18:25+01:00",
 "date": "2026-12-20",
 "jour": "dimanche",
 "drapeaux": {
@@ -13,7 +13,7 @@
 "id": "fed_upper",
 "groupe": "policy",
 "libelle": "Fed funds – borne haute",
-"date": "2026-12-19",
+"date": "2026-12-20",
 "valeur": "4,00 – 4,25 %",
 "var_1j": "+0 pb",
 "var_1sem": "+0 pb",
@@ -312,11 +312,11 @@
 "groupe": "fx",
 "libelle": "USD/CNY",
 "date": "2026-12-20",
-"valeur": "6,7034",
-"var_1j": "+0,13 %",
-"var_1sem": "+0,41 %",
-"var_ytd": "-4,18 %",
-"var_mois": "+0,59 %"
+"valeur": "6,7025",
+"var_1j": "+0,11 %",
+"var_1sem": "+0,39 %",
+"var_ytd": "-4,20 %",
+"var_mois": "+0,58 %"
 },
 {
 "id": "dxy",
@@ -548,11 +548,11 @@
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
 "date": "2026-12-20",
-"valeur": "46 429",
-"var_1j": "-1,31 %",
-"var_1sem": "-2,43 %",
-"var_ytd": "-46,94 %",
-"var_mois": "-22,01 %"
+"valeur": "46 745",
+"var_1j": "-0,64 %",
+"var_1sem": "-1,77 %",
+"var_ytd": "-46,58 %",
+"var_mois": "-21,48 %"
 },
 {
 "id": "us_cpi",
@@ -778,69 +778,71 @@
 "heure": "2026-12-19T15:00+01:00"
 },
 {
-"id": "d5d572e57028",
-"titre": "Bowman, Opening Remarks",
-"source": "Fed – discours",
-"lien": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
-"note": 3,
+"id": "7318b0298078",
+"titre": "Crise du logement : « La médiocrité architecturale est le fruit d’un système où chacun se défausse sur l’autre »",
+"source": "Le Monde – économie",
+"lien": "https://www.lemonde.fr/idees/article/2026/12/20/crise-du-logement-la-mediocrite-architecturale-est-le-fruit-d-un-systeme-ou-chacun-se-defausse-sur-l-autre_6823760_3232.html",
+"note": 2,
+"themes": [
+"Risque & crédit"
+],
+"heure": "2026-12-20T16:30+01:00"
+},
+{
+"id": "5ccc8166324f",
+"titre": "« L'impact ne se limite pas à la boutique pillée ou cassée » : les commerçants ont vu leur chiffre d'affaires chuter de 40 % par rapport à Noël 2025",
+"source": "La Tribune",
+"lien": "https://www.latribune.fr/article/economie/15864514402879/limpact-ne-se-limite-pas-a-la-boutique-pillee-ou-cassee-les-commercants-ont-vu-leur-chiffre-daffaires-chuter-de-40-par-rapport-a-noel-2025",
+"note": 2,
 "themes": [
 "Banque centrale"
 ],
-"heure": "2026-12-18T17:00+01:00"
+"heure": "2026-12-20T15:33+01:00"
 },
 {
-"id": "04831038d2a2",
-"titre": "OPINION. « Emploi des jeunes et des seniors : plutôt que de se disputer le gâteau, faisons-le grossir ! »",
-"source": "La Tribune",
-"lien": "https://www.latribune.fr/article/idees/25807036800723/opinion-emploi-des-jeunes-et-des-seniors-plutot-que-de-se-disputer-le-gateau-faisons-le-grossir",
-"note": 3,
+"id": "169e4781a431",
+"titre": "Manifestations du 19 décembre : pour le dernier samedi avant Noël, les commerçants ont perdu 40 % de chiffre d’affaires par rapport à 2025, selon CCI France",
+"source": "Le Monde – économie",
+"lien": "https://www.lemonde.fr/economie/article/2026/12/20/manifestations-du-19-decembre-pour-le-dernier-samedi-avant-noel-les-commercants-ont-perdu-40-de-chiffre-d-affaires-par-rapport-a-2025-selon-cci-france_6823745_3234.html",
+"note": 2,
+"themes": [
+"Risque & crédit"
+],
+"heure": "2026-12-20T14:10+01:00"
+},
+{
+"id": "1b2b9a3bc62b",
+"titre": "Labour risks slide towards negative net migration for shaky £10bn savings figure | Heather Stewart",
+"source": "The Guardian – business",
+"lien": "https://www.theguardian.com/business/2026/dec/20/labour-net-migration-savings-care-workers-settlement-rules",
+"note": 2,
 "themes": [
 "Emploi & croissance",
-"Risque & crédit"
+"Budget & souverains"
 ],
-"heure": "2026-12-18T15:50+01:00"
+"heure": "2026-12-20T14:07+01:00"
 },
 {
-"id": "69c4640e8d55",
-"titre": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-"source": "BCE – communiqués",
-"lien": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
-"note": 3,
-"themes": [
-"Banque centrale"
-],
-"heure": "2026-12-18T15:00+01:00"
-},
-{
-"id": "957bbc9fcea2",
-"titre": "OPINION. « Relocaliser la production de paracétamol : arrêtons les contre-vérités !  »",
-"source": "La Tribune",
-"lien": "https://www.latribune.fr/article/idees/140420873090614/opinion-relocaliser-la-production-de-paracetamol-arretons-les-contre-verites",
+"id": "03e2d0a14979",
+"titre": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
+"source": "MarketWatch",
+"lien": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
 "note": 2,
 "themes": [
-"Risque & crédit"
+"Marchés"
 ],
-"heure": "2026-12-20T11:55+01:00"
+"heure": "2026-12-20T14:00+01:00"
 },
 {
-"id": "7e75acfe20fb",
-"titre": "Présidentielle 2027 : d’Edouard Philippe à David Lisnard, l’errance des patrons en quête de leur champion",
-"source": "Le Monde – économie",
-"lien": "https://www.lemonde.fr/economie/article/2026/12/20/presidentielle-2027-d-edouard-philippe-a-david-lisnard-l-errance-des-patrons-en-quete-de-leur-champion_6823681_3234.html",
-"note": 2,
-"themes": [],
-"heure": "2026-12-20T06:00+01:00"
-},
-{
-"id": "f953ad55c6b0",
-"titre": "Dans les médicaments, la souveraineté promise par Emmanuel Macron se fait attendre",
-"source": "Le Monde – économie",
-"lien": "https://www.lemonde.fr/economie/article/2026/12/20/dans-les-medicaments-la-souverainete-promise-par-emmanuel-macron-se-fait-attendre_6823679_3234.html",
+"id": "c2d843e9c6d3",
+"titre": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+"source": "CNBC – marchés",
+"lien": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
 "note": 2,
 "themes": [
-"Risque & crédit"
+"Marchés"
 ],
-"heure": "2026-12-20T06:00+01:00"
+"heure": "2026-12-20T13:45+01:00"
 }
 ],
 "wraps_du_mois": [
@@ -855,5 +857,5 @@
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "d42154a58db4d3fc"
+"empreinte": "4c24b1777fffa20a"
 }
