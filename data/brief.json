@@ -1,6 +1,6 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-12-20T18:25+01:00",
+"genere_le": "2026-12-20T22:38+01:00",
 "date": "2026-12-20",
 "jour": "dimanche",
 "drapeaux": {
@@ -300,23 +300,23 @@
 "id": "usdchf",
 "groupe": "fx",
 "libelle": "USD/CHF",
-"date": "2026-12-18",
-"valeur": "0,8668",
-"var_1j": "-0,67 %",
-"var_1sem": "+0,20 %",
-"var_ytd": "+9,48 %",
-"var_mois": "+3,61 %"
+"date": "2026-12-20",
+"valeur": "0,8684",
+"var_1j": "+0,19 %",
+"var_1sem": "+0,68 %",
+"var_ytd": "+9,69 %",
+"var_mois": "+3,80 %"
 },
 {
 "id": "usdcny",
 "groupe": "fx",
 "libelle": "USD/CNY",
 "date": "2026-12-20",
-"valeur": "6,7025",
-"var_1j": "+0,11 %",
-"var_1sem": "+0,39 %",
-"var_ytd": "-4,20 %",
-"var_mois": "+0,58 %"
+"valeur": "6,6950",
+"var_1j": "+0,00 %",
+"var_1sem": "+0,28 %",
+"var_ytd": "-4,30 %",
+"var_mois": "+0,47 %"
 },
 {
 "id": "dxy",
@@ -548,11 +548,11 @@
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
 "date": "2026-12-20",
-"valeur": "46 745",
-"var_1j": "-0,64 %",
-"var_1sem": "-1,77 %",
-"var_ytd": "-46,58 %",
-"var_mois": "-21,48 %"
+"valeur": "46 613",
+"var_1j": "-0,92 %",
+"var_1sem": "-2,04 %",
+"var_ytd": "-46,73 %",
+"var_mois": "-21,71 %"
 },
 {
 "id": "us_cpi",
@@ -778,6 +778,17 @@
 "heure": "2026-12-19T15:00+01:00"
 },
 {
+"id": "98d8598de134",
+"titre": "Ce que coûtent et rapportent les trottoirs et les rues de Paris, qui les finance et comment : un casse-tête exposé au grand jour",
+"source": "Le Monde – économie",
+"lien": "https://www.lemonde.fr/economie/article/2026/12/20/ce-que-coutent-et-rapportent-les-trottoirs-et-les-rues-de-paris-qui-les-financent-et-comment-un-casse-tete-expose-au-grand-jour_6823777_3234.html",
+"note": 2,
+"themes": [
+"Budget & souverains"
+],
+"heure": "2026-12-20T18:30+01:00"
+},
+{
 "id": "7318b0298078",
 "titre": "Crise du logement : « La médiocrité architecturale est le fruit d’un système où chacun se défausse sur l’autre »",
 "source": "Le Monde – économie",
@@ -832,17 +843,6 @@
 "Marchés"
 ],
 "heure": "2026-12-20T14:00+01:00"
-},
-{
-"id": "c2d843e9c6d3",
-"titre": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
-"source": "CNBC – marchés",
-"lien": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
-"note": 2,
-"themes": [
-"Marchés"
-],
-"heure": "2026-12-20T13:45+01:00"
 }
 ],
 "wraps_du_mois": [
@@ -857,5 +857,5 @@
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "4c24b1777fffa20a"
+"empreinte": "1231127aef1ab59d"
 }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T18:25+01:00",
+ "updated_at": "2026-12-20T22:38+01:00",
  "keep_hours": 48,
  "items": [
   {
@@ -63,6 +63,20 @@
    "assets": [],
    "score": 3,
    "first_seen": "2026-12-19T18:06+01:00"
+  },
+  {
+   "id": "98d8598de134",
+   "title": "Ce que coûtent et rapportent les trottoirs et les rues de Paris, qui les finance et comment : un casse-tête exposé au grand jour",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/20/ce-que-coutent-et-rapportent-les-trottoirs-et-les-rues-de-paris-qui-les-financent-et-comment-un-casse-tete-expose-au-grand-jour_6823777_3234.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-20T18:30+01:00",
+   "themes": [
+    "Budget & souverains"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-20T22:38+01:00"
   },
   {
    "id": "7318b0298078",
@@ -366,163 +380,16 @@
    "first_seen": "2026-12-18T22:59+01:00"
   },
   {
-   "id": "273d7f54ed19",
-   "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
-   "link": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
-   "source": "MarketWatch",
+   "id": "e562da7b6383",
+   "title": "La circulation du RER B restera « fortement perturbée » dans les prochains jours après un incendie à Massy-Palaiseau",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/20/la-circulation-du-rer-b-restera-fortement-perturbee-dans-les-prochains-jours-apres-un-incendie-a-massy-palaiseau_6823776_3234.html",
+   "source": "Le Monde – économie",
    "reliability": 2,
-   "published": "2026-12-18T22:37+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-18T22:59+01:00"
-  },
-  {
-   "id": "9300250b8464",
-   "title": "Gas bills to rise by £237 a year from January",
-   "link": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-18T22:26+01:00",
+   "published": "2026-12-20T18:25+01:00",
    "themes": [],
-   "assets": [
-    "gas"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-18T22:34+01:00"
-  },
-  {
-   "id": "5356a1d59f6d",
-   "title": "US stocks extend gains after one-day surge",
-   "link": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-18T22:06+01:00",
-   "themes": [
-    "Marchés"
-   ],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-20T08:42+01:00"
-  },
-  {
-   "id": "b2c71e1346b8",
-   "title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
-   "link": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-18T21:47+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-18T22:34+01:00"
-  },
-  {
-   "id": "f02dea7cfad8",
-   "title": "My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do.",
-   "link": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-18T19:24+01:00",
-   "themes": [
-    "Banque centrale"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-18T22:34+01:00"
-  },
-  {
-   "id": "f49b2b6b19a5",
-   "title": "We traveled to Italy on a Social Security budget — and saved hundreds using AI",
-   "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-18T19:14+01:00",
-   "themes": [
-    "Budget & souverains"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-18T22:34+01:00"
-  },
-  {
-   "id": "ec47a3d373c7",
-   "title": "It is back to basics for investors",
-   "link": "https://www.ft.com/content/78e73d8c-1ef8-4301-9bc1-616503642dfa?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-18T19:00+01:00",
-   "themes": [
-    "Marchés",
-    "Budget & souverains"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-18T22:34+01:00"
-  },
-  {
-   "id": "83b8b2ac7cae",
-   "title": "Why the classic 60/40 portfolio is still doing its job, even when the market gets messy",
-   "link": "https://www.marketwatch.com/story/why-the-classic-60-40-portfolio-is-still-doing-its-job-even-when-the-market-gets-messy-56fd1517?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-18T18:51+01:00",
-   "themes": [
-    "Budget & souverains"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-18T19:08+01:00"
-  },
-  {
-   "id": "24b0bd8bf2fc",
-   "title": "Germany’s MTU considers counter-offer for UK aerospace group Melrose",
-   "link": "https://www.ft.com/content/666cbe51-a150-4f6d-ba28-e54ff9235e17?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-18T18:46+01:00",
-   "themes": [],
-   "assets": [
-    "ftse"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-18T19:08+01:00"
-  },
-  {
-   "id": "12af098c2616",
-   "title": "Here’s the setup for tech stocks to rally through the end of the year",
-   "link": "https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-18T18:44+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [
-    "bitcoin",
-    "gold"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-18T19:08+01:00"
-  },
-  {
-   "id": "4a66f7ba535c",
-   "title": "People in the US: do you have student debt despite qualifying for loan forgiveness?",
-   "link": "https://www.theguardian.com/money/2026/dec/18/student-debt-callout",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-18T18:27+01:00",
-   "themes": [
-    "Banque centrale",
-    "Budget & souverains"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-18T19:08+01:00"
+   "score": 1,
+   "first_seen": "2026-12-20T22:38+01:00"
   },
   {
    "id": "6c0823da7cee",
@@ -659,6 +526,20 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-20T18:25+01:00"
+  },
+  {
+   "id": "2031527f4f63",
+   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-20T15:00+01:00",
+   "themes": [
+    "Budget & souverains"
+   ],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-20T22:38+01:00"
   },
   {
    "id": "46c9af96f326",
@@ -1823,166 +1704,6 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-19T08:41+01:00"
-  },
-  {
-   "id": "80a0330d459e",
-   "title": "Guggenheim museum lays off dozens in New York, days after opening $1bn Abu Dhabi outpost",
-   "link": "https://www.theguardian.com/culture/2026/dec/18/guggenheim-museum-new-york-layoffs",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-18T22:35+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-19T13:09+01:00"
-  },
-  {
-   "id": "4308eeb40d96",
-   "title": "Citi duped by staff to take on client owned by sanctioned bank, US alleges",
-   "link": "https://www.ft.com/content/2c74d4a4-008d-412b-96cf-ba8b365b8aaa?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-18T21:10+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-18T22:34+01:00"
-  },
-  {
-   "id": "b932eca5cb12",
-   "title": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
-   "link": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-18T20:38+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-18T22:34+01:00"
-  },
-  {
-   "id": "1f345144a9e4",
-   "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
-   "link": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-18T20:37+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-18T22:34+01:00"
-  },
-  {
-   "id": "4503600da225",
-   "title": "Le BHV sera liquidé en janvier, près de 660 salariés vont être licenciés",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/18/le-bhv-sera-liquide-en-janvier-pres-de-660-salaries-vont-etre-licencies_6822882_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-18T19:52+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-18T22:34+01:00"
-  },
-  {
-   "id": "fb8392ef6d4e",
-   "title": "Warren Buffett’s will is full of information — but is it too much information?",
-   "link": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-18T19:37+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-18T22:34+01:00"
-  },
-  {
-   "id": "8ab5497bf488",
-   "title": "Robinhood users trading with Grok AI can opt out of human controls",
-   "link": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-18T19:34+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-18T22:34+01:00"
-  },
-  {
-   "id": "09806c3bbf61",
-   "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
-   "link": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-18T19:18+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-18T22:34+01:00"
-  },
-  {
-   "id": "7729fe24d38b",
-   "title": "Budget : le Haut Conseil juge crédible la cible des 5 % en 2027... au prix d'une fiscalité alourdie",
-   "link": "https://www.latribune.fr/article/economie/51882197996278/budget-le-haut-conseil-juge-credible-la-cible-des-5-en-2027-au-prix-dune-fiscalite-alourdie",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-18T19:05+01:00",
-   "themes": [
-    "Budget & souverains"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-18T22:34+01:00"
-  },
-  {
-   "id": "2031527f4f63",
-   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-18T19:00+01:00",
-   "themes": [
-    "Budget & souverains"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-18T19:08+01:00"
-  },
-  {
-   "id": "5638fedba6e2",
-   "title": "Dans « Le Visage du capital », Laurent Binet relate sans temps mort le procès Lafarge",
-   "link": "https://www.lemonde.fr/idees/article/2026/12/18/dans-le-visage-du-capital-laurent-binet-relate-sans-temps-mort-le-proces-lafarge_6822875_3232.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-18T19:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-18T19:08+01:00"
-  },
-  {
-   "id": "ffac438cb694",
-   "title": "Directors’ Deals: Metlen chair increases family stake",
-   "link": "https://www.ft.com/content/21252d5b-a72b-4a30-b0f7-ae389e4b05ae",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-18T19:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-18T22:34+01:00"
-  },
-  {
-   "id": "bb2b4e6eda9e",
-   "title": "SNCF : le déraillement d’une rame d’essai Oxygène perturbe la ligne Paris-Orléans-Limoges-Toulouse et menace le calendrier du renouvellement des vieux trains Corail",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/18/sncf-le-deraillement-d-une-rame-d-essai-oxygene-perturbe-la-ligne-paris-orleans-limoges-toulouse-et-menace-le-calendrier-du-renouvellement-des-vieux-trains-corail_6822872_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-18T18:29+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-18T19:08+01:00"
   }
  ],
  "errors": {},
