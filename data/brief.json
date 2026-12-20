@@ -1,8 +1,8 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-12-19T21:16+01:00",
-"date": "2026-12-19",
-"jour": "samedi",
+"genere_le": "2026-12-20T08:42+01:00",
+"date": "2026-12-20",
+"jour": "dimanche",
 "drapeaux": {
 "rapport_mensuel_a_ecrire": false,
 "lendemain_reunion": [],
@@ -289,9 +289,9 @@
 "id": "eurgbp",
 "groupe": "fx",
 "libelle": "EUR/GBP",
-"date": "2026-12-19",
+"date": "2026-12-20",
 "valeur": "0,8351",
-"var_1j": "-0,44 %",
+"var_1j": "+0,00 %",
 "var_1sem": "+0,17 %",
 "var_ytd": "-4,25 %",
 "var_mois": "+0,04 %"
@@ -311,12 +311,12 @@
 "id": "usdcny",
 "groupe": "fx",
 "libelle": "USD/CNY",
-"date": "2026-12-19",
-"valeur": "6,6950",
-"var_1j": "-0,15 %",
-"var_1sem": "+0,34 %",
-"var_ytd": "-4,30 %",
-"var_mois": "+0,47 %"
+"date": "2026-12-20",
+"valeur": "6,7034",
+"var_1j": "+0,13 %",
+"var_1sem": "+0,41 %",
+"var_ytd": "-4,18 %",
+"var_mois": "+0,59 %"
 },
 {
 "id": "dxy",
@@ -482,22 +482,22 @@
 "groupe": "commo",
 "libelle": "Brent ($/b)",
 "date": "2026-12-18",
-"valeur": "90,02",
-"var_1j": "+0,40 %",
-"var_1sem": "+6,19 %",
-"var_ytd": "+47,94 %",
-"var_mois": "-5,90 %"
+"valeur": "87,80",
+"var_1j": "-2,07 %",
+"var_1sem": "+3,57 %",
+"var_ytd": "+44,29 %",
+"var_mois": "-8,22 %"
 },
 {
 "id": "wti",
 "groupe": "commo",
 "libelle": "WTI ($/b)",
 "date": "2026-12-18",
-"valeur": "81,25",
-"var_1j": "-0,32 %",
-"var_1sem": "+5,25 %",
-"var_ytd": "+41,50 %",
-"var_mois": "-1,40 %"
+"valeur": "80,69",
+"var_1j": "-1,01 %",
+"var_1sem": "+4,52 %",
+"var_ytd": "+40,53 %",
+"var_mois": "-2,08 %"
 },
 {
 "id": "ttf",
@@ -526,33 +526,33 @@
 "groupe": "commo",
 "libelle": "Argent ($/oz)",
 "date": "2026-12-18",
-"valeur": "42,75",
-"var_1j": "-1,33 %",
-"var_1sem": "-1,26 %",
-"var_ytd": "-39,05 %",
-"var_mois": "-0,40 %"
+"valeur": "43,14",
+"var_1j": "-0,42 %",
+"var_1sem": "-0,35 %",
+"var_ytd": "-38,49 %",
+"var_mois": "+0,51 %"
 },
 {
 "id": "copper",
 "groupe": "commo",
 "libelle": "Cuivre ($/lb)",
 "date": "2026-12-18",
-"valeur": "5,383",
-"var_1j": "-0,53 %",
-"var_1sem": "-0,11 %",
-"var_ytd": "-4,39 %",
-"var_mois": "-1,45 %"
+"valeur": "5,450",
+"var_1j": "+0,71 %",
+"var_1sem": "+1,13 %",
+"var_ytd": "-3,20 %",
+"var_mois": "-0,22 %"
 },
 {
 "id": "btc",
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
-"date": "2026-12-19",
-"valeur": "46 855",
-"var_1j": "+2,52 %",
-"var_1sem": "-1,57 %",
-"var_ytd": "-46,46 %",
-"var_mois": "-21,30 %"
+"date": "2026-12-20",
+"valeur": "46 515",
+"var_1j": "-1,13 %",
+"var_1sem": "-2,25 %",
+"var_ytd": "-46,85 %",
+"var_mois": "-21,87 %"
 },
 {
 "id": "us_cpi",
@@ -661,16 +661,18 @@
 "raison": "Données propriétaires S&P Global / HCOB, non redistribuables gratuitement."
 }
 ],
-"agenda_3_jours": [],
-"publie_depuis_hier": [
+"agenda_3_jours": [
 {
-"date": "2026-12-18",
-"evenement": "BoJ – décision de politique monétaire",
+"date": "2026-12-22",
+"heure_paris": "19:00",
+"evenement": "Adjudication Trésor US – 19-Year 11-Month Bond",
 "importance": 2,
 "consensus": "n.d.",
-"note": "Heure non fixe (en général fin de matinée à Tokyo, soit tôt le matin à Paris)."
+"rendement_precedent": "5,459 %",
+"note": "Montant offert : 13 Md$"
 }
 ],
+"publie_depuis_hier": [],
 "evenements_de_la_semaine": [
 {
 "date": "2026-12-16",
@@ -775,6 +777,18 @@
 "heure": "2026-12-18T10:38+01:00"
 },
 {
+"id": "3dd9369eac6c",
+"titre": "Bank of Japan raises rates to 31-year high",
+"source": "Financial Times",
+"lien": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1",
+"note": 4,
+"themes": [
+"Banque centrale",
+"Inflation"
+],
+"heure": "2026-12-18T10:03+01:00"
+},
+{
 "id": "01cd84fd7f07",
 "titre": "Japan lifts interest rate again, ending the year with most hikes since 1989",
 "source": "BBC Business",
@@ -785,53 +799,6 @@
 "Inflation"
 ],
 "heure": "2026-12-18T09:12+01:00"
-},
-{
-"id": "833f44754ca0",
-"titre": "Momentum vs volatility vs fundamentals",
-"source": "Financial Times",
-"lien": "https://www.ft.com/content/ce85d2ed-2e51-4f15-acfc-b39474a0832a?syn-25a6b1a6=1",
-"note": 4,
-"themes": [
-"Banque centrale",
-"Inflation"
-],
-"heure": "2026-12-18T07:30+01:00"
-},
-{
-"id": "1a914b4340b7",
-"titre": "En France, l’Immobilier neuf mis à terre par la hausse des taux d’intérêt, l’ancien résiste",
-"source": "Le Monde – économie",
-"lien": "https://www.lemonde.fr/economie/article/2026/12/18/en-france-l-immobilier-neuf-mis-a-terre-par-la-hausse-des-taux-d-interet-l-ancien-resiste_6822763_3234.html",
-"note": 4,
-"themes": [
-"Banque centrale",
-"Risque & crédit"
-],
-"heure": "2026-12-18T06:00+01:00"
-},
-{
-"id": "3dd9369eac6c",
-"titre": "Bank of Japan raises rates to 31-year high",
-"source": "Financial Times",
-"lien": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1",
-"note": 4,
-"themes": [
-"Banque centrale",
-"Inflation"
-],
-"heure": "2026-12-18T05:19+01:00"
-},
-{
-"id": "b4314e635f40",
-"titre": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-"source": "Fed – communiqués",
-"lien": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-"note": 4,
-"themes": [
-"Banque centrale"
-],
-"heure": "2026-12-17T21:30+01:00"
 },
 {
 "id": "4b91197efa3c",
@@ -845,6 +812,40 @@
 "Emploi & croissance"
 ],
 "heure": "2026-12-19T15:00+01:00"
+},
+{
+"id": "d5d572e57028",
+"titre": "Bowman, Opening Remarks",
+"source": "Fed – discours",
+"lien": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
+"note": 3,
+"themes": [
+"Banque centrale"
+],
+"heure": "2026-12-18T17:00+01:00"
+},
+{
+"id": "04831038d2a2",
+"titre": "OPINION. « Emploi des jeunes et des seniors : plutôt que de se disputer le gâteau, faisons-le grossir ! »",
+"source": "La Tribune",
+"lien": "https://www.latribune.fr/article/idees/25807036800723/opinion-emploi-des-jeunes-et-des-seniors-plutot-que-de-se-disputer-le-gateau-faisons-le-grossir",
+"note": 3,
+"themes": [
+"Emploi & croissance",
+"Risque & crédit"
+],
+"heure": "2026-12-18T15:50+01:00"
+},
+{
+"id": "69c4640e8d55",
+"titre": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+"source": "BCE – communiqués",
+"lien": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+"note": 3,
+"themes": [
+"Banque centrale"
+],
+"heure": "2026-12-18T15:00+01:00"
 }
 ],
 "wraps_du_mois": [
@@ -855,9 +856,9 @@
 "alertes_sources": {},
 "controles_du_mois": {
 "mois": "2026-12",
-"textes_controles": 34,
+"textes_controles": 36,
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "922376261062b25f"
+"empreinte": "ff28f66698d20e68"
 }
