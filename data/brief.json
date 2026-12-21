@@ -1,8 +1,8 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-12-20T22:38+01:00",
-"date": "2026-12-20",
-"jour": "dimanche",
+"genere_le": "2026-12-21T08:43+01:00",
+"date": "2026-12-21",
+"jour": "lundi",
 "drapeaux": {
 "rapport_mensuel_a_ecrire": false,
 "lendemain_reunion": [],
@@ -46,10 +46,10 @@
 "id": "boj_call",
 "groupe": "policy",
 "libelle": "BoJ – taux call JJ (cible de politique)",
-"date": "2026-12-16",
+"date": "2026-12-17",
 "valeur": "1,23 %",
 "var_1j": "+0 pb",
-"var_1sem": "-0 pb",
+"var_1sem": "+0 pb",
 "var_ytd": "+50 pb",
 "var_mois": "+0 pb"
 },
@@ -62,7 +62,8 @@
 "var_1j": "+0 pb",
 "var_1sem": "+0 pb",
 "var_ytd": "+52 pb",
-"var_mois": "-0 pb"
+"var_mois": "-0 pb",
+"attention": "Source en erreur, dernière valeur connue : source injoignable (ReadTimeout)"
 },
 {
 "id": "sofr",
@@ -172,12 +173,12 @@
 "id": "jp10y",
 "groupe": "govt",
 "libelle": "JGB 10 ans",
-"date": "2026-12-17",
-"valeur": "2,70 %",
-"var_1j": "+9 pb",
-"var_1sem": "+2 pb",
-"var_ytd": "+64 pb",
-"var_mois": "-1 pb"
+"date": "2026-12-18",
+"valeur": "2,73 %",
+"var_1j": "+3 pb",
+"var_1sem": "+15 pb",
+"var_ytd": "+67 pb",
+"var_mois": "+2 pb"
 },
 {
 "id": "oat_bund",
@@ -256,78 +257,78 @@
 "id": "eurusd",
 "groupe": "fx",
 "libelle": "EUR/USD",
-"date": "2026-12-19",
-"valeur": "1,0669",
-"var_1j": "-0,58 %",
-"var_1sem": "-0,86 %",
-"var_ytd": "-9,18 %",
-"var_mois": "-2,42 %"
+"date": "2026-12-21",
+"valeur": "1,0684",
+"var_1j": "+0,14 %",
+"var_1sem": "-0,94 %",
+"var_ytd": "-9,05 %",
+"var_mois": "-2,28 %"
 },
 {
 "id": "usdjpy",
 "groupe": "fx",
 "libelle": "USD/JPY",
-"date": "2026-12-18",
-"valeur": "161,50",
-"var_1j": "-0,40 %",
-"var_1sem": "-0,04 %",
-"var_ytd": "+3,25 %",
-"var_mois": "+1,21 %"
+"date": "2026-12-21",
+"valeur": "161,80",
+"var_1j": "+0,19 %",
+"var_1sem": "+0,24 %",
+"var_ytd": "+3,44 %",
+"var_mois": "+1,40 %"
 },
 {
 "id": "gbpusd",
 "groupe": "fx",
 "libelle": "GBP/USD",
-"date": "2026-12-19",
-"valeur": "1,2772",
-"var_1j": "-0,16 %",
-"var_1sem": "-1,13 %",
-"var_ytd": "-5,16 %",
-"var_mois": "-2,48 %"
+"date": "2026-12-21",
+"valeur": "1,2773",
+"var_1j": "+0,01 %",
+"var_1sem": "-1,12 %",
+"var_ytd": "-5,15 %",
+"var_mois": "-2,47 %"
 },
 {
 "id": "eurgbp",
 "groupe": "fx",
 "libelle": "EUR/GBP",
-"date": "2026-12-20",
-"valeur": "0,8351",
-"var_1j": "+0,00 %",
-"var_1sem": "+0,17 %",
-"var_ytd": "-4,25 %",
-"var_mois": "+0,04 %"
+"date": "2026-12-21",
+"valeur": "0,8361",
+"var_1j": "+0,12 %",
+"var_1sem": "+0,15 %",
+"var_ytd": "-4,14 %",
+"var_mois": "+0,16 %"
 },
 {
 "id": "usdchf",
 "groupe": "fx",
 "libelle": "USD/CHF",
-"date": "2026-12-20",
-"valeur": "0,8684",
-"var_1j": "+0,19 %",
-"var_1sem": "+0,68 %",
-"var_ytd": "+9,69 %",
-"var_mois": "+3,80 %"
+"date": "2026-12-21",
+"valeur": "0,8680",
+"var_1j": "-0,05 %",
+"var_1sem": "+0,62 %",
+"var_ytd": "+9,64 %",
+"var_mois": "+3,76 %"
 },
 {
 "id": "usdcny",
 "groupe": "fx",
 "libelle": "USD/CNY",
-"date": "2026-12-20",
-"valeur": "6,6950",
-"var_1j": "+0,00 %",
-"var_1sem": "+0,28 %",
-"var_ytd": "-4,30 %",
-"var_mois": "+0,47 %"
+"date": "2026-12-21",
+"valeur": "6,7058",
+"var_1j": "+0,16 %",
+"var_1sem": "+0,41 %",
+"var_ytd": "-4,15 %",
+"var_mois": "+0,63 %"
 },
 {
 "id": "dxy",
 "groupe": "fx",
 "libelle": "Dollar Index (DXY)",
-"date": "2026-12-18",
-"valeur": "106,29",
-"var_1j": "+0,23 %",
-"var_1sem": "+0,74 %",
-"var_ytd": "+8,15 %",
-"var_mois": "+1,82 %"
+"date": "2026-12-21",
+"valeur": "106,32",
+"var_1j": "+0,03 %",
+"var_1sem": "+0,38 %",
+"var_ytd": "+8,18 %",
+"var_mois": "+1,85 %"
 },
 {
 "id": "spx",
@@ -399,23 +400,23 @@
 "id": "nikkei",
 "groupe": "equity",
 "libelle": "Nikkei 225",
-"date": "2026-12-18",
-"valeur": "60 482,40",
-"var_1j": "+1,20 %",
-"var_1sem": "+5,07 %",
-"var_ytd": "+20,15 %",
-"var_mois": "+0,69 %"
+"date": "2026-12-21",
+"valeur": "61 438,80",
+"var_1j": "+1,58 %",
+"var_1sem": "+4,70 %",
+"var_ytd": "+22,05 %",
+"var_mois": "+2,28 %"
 },
 {
 "id": "hsi",
 "groupe": "equity",
 "libelle": "Hang Seng",
-"date": "2026-12-18",
-"valeur": "22 006,60",
-"var_1j": "+0,61 %",
-"var_1sem": "-0,99 %",
-"var_ytd": "-14,14 %",
-"var_mois": "-3,91 %"
+"date": "2026-12-21",
+"valeur": "22 210,80",
+"var_1j": "+0,93 %",
+"var_1sem": "-0,54 %",
+"var_ytd": "-13,34 %",
+"var_mois": "-3,02 %"
 },
 {
 "id": "em",
@@ -481,23 +482,23 @@
 "id": "brent",
 "groupe": "commo",
 "libelle": "Brent ($/b)",
-"date": "2026-12-18",
-"valeur": "87,80",
-"var_1j": "-2,07 %",
-"var_1sem": "+3,57 %",
-"var_ytd": "+44,29 %",
-"var_mois": "-8,22 %"
+"date": "2026-12-21",
+"valeur": "87,56",
+"var_1j": "-2,73 %",
+"var_1sem": "+3,28 %",
+"var_ytd": "+43,89 %",
+"var_mois": "-8,47 %"
 },
 {
 "id": "wti",
 "groupe": "commo",
 "libelle": "WTI ($/b)",
-"date": "2026-12-18",
-"valeur": "80,69",
-"var_1j": "-1,01 %",
-"var_1sem": "+4,52 %",
-"var_ytd": "+40,53 %",
-"var_mois": "-2,08 %"
+"date": "2026-12-21",
+"valeur": "80,55",
+"var_1j": "-0,86 %",
+"var_1sem": "+3,91 %",
+"var_ytd": "+40,28 %",
+"var_mois": "-2,25 %"
 },
 {
 "id": "ttf",
@@ -514,45 +515,45 @@
 "id": "gold",
 "groupe": "commo",
 "libelle": "Or ($/oz)",
-"date": "2026-12-18",
-"valeur": "3 677,9",
-"var_1j": "-1,52 %",
-"var_1sem": "-1,76 %",
-"var_ytd": "-15,28 %",
-"var_mois": "+0,33 %"
+"date": "2026-12-21",
+"valeur": "3 670,9",
+"var_1j": "-0,19 %",
+"var_1sem": "-0,51 %",
+"var_ytd": "-15,44 %",
+"var_mois": "+0,14 %"
 },
 {
 "id": "silver",
 "groupe": "commo",
 "libelle": "Argent ($/oz)",
-"date": "2026-12-18",
-"valeur": "43,14",
-"var_1j": "-0,42 %",
-"var_1sem": "-0,35 %",
-"var_ytd": "-38,49 %",
-"var_mois": "+0,51 %"
+"date": "2026-12-21",
+"valeur": "43,06",
+"var_1j": "+0,75 %",
+"var_1sem": "+3,20 %",
+"var_ytd": "-38,60 %",
+"var_mois": "+0,34 %"
 },
 {
 "id": "copper",
 "groupe": "commo",
 "libelle": "Cuivre ($/lb)",
-"date": "2026-12-18",
-"valeur": "5,450",
-"var_1j": "+0,71 %",
-"var_1sem": "+1,13 %",
-"var_ytd": "-3,20 %",
-"var_mois": "-0,22 %"
+"date": "2026-12-21",
+"valeur": "5,512",
+"var_1j": "+2,40 %",
+"var_1sem": "+5,29 %",
+"var_ytd": "-2,10 %",
+"var_mois": "+0,92 %"
 },
 {
 "id": "btc",
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
-"date": "2026-12-20",
-"valeur": "46 613",
-"var_1j": "-0,92 %",
-"var_1sem": "-2,04 %",
-"var_ytd": "-46,73 %",
-"var_mois": "-21,71 %"
+"date": "2026-12-21",
+"valeur": "46 043",
+"var_1j": "-0,78 %",
+"var_1sem": "+0,76 %",
+"var_ytd": "-47,39 %",
+"var_mois": "-22,66 %"
 },
 {
 "id": "us_cpi",
@@ -576,7 +577,8 @@
 "libelle": "PCE core US (a/a)",
 "date": "2026-10-01",
 "valeur": "3,3 %",
-"precedent": "3,1 %"
+"precedent": "3,1 %",
+"attention": "Donnée non mise à jour par la source depuis plusieurs jours"
 },
 {
 "id": "ea_hicp",
@@ -624,7 +626,8 @@
 "libelle": "Chômage zone euro",
 "date": "2026-10-01",
 "valeur": "6,6 %",
-"precedent": "6,5 %"
+"precedent": "6,5 %",
+"attention": "Donnée non mise à jour par la source depuis plusieurs jours"
 },
 {
 "id": "us_gdp",
@@ -670,6 +673,41 @@
 "consensus": "n.d.",
 "rendement_precedent": "5,459 %",
 "note": "Montant offert : 13 Md$"
+},
+{
+"date": "2026-12-23",
+"heure_paris": "14:30",
+"evenement": "PCE core US (revenus et dépenses)",
+"importance": 3,
+"consensus": "n.d.",
+"valeurs": [
+{
+"serie": "PCE core US (a/a)",
+"precedent": "3,3 %"
+}
+]
+},
+{
+"date": "2026-12-23",
+"heure_paris": "14:30",
+"evenement": "PIB US",
+"importance": 2,
+"consensus": "n.d.",
+"valeurs": [
+{
+"serie": "PIB US (t/t annualisé)",
+"precedent": "4,3 %"
+}
+]
+},
+{
+"date": "2026-12-23",
+"heure_paris": "19:00",
+"evenement": "Adjudication Trésor US – 4-Year 10-Month TIPS",
+"importance": 1,
+"consensus": "n.d.",
+"rendement_precedent": "2,367 %",
+"note": "Montant offert : 24 Md$"
 }
 ],
 "publie_depuis_hier": [],
@@ -778,71 +816,64 @@
 "heure": "2026-12-19T15:00+01:00"
 },
 {
-"id": "98d8598de134",
-"titre": "Ce que coûtent et rapportent les trottoirs et les rues de Paris, qui les finance et comment : un casse-tête exposé au grand jour",
-"source": "Le Monde – économie",
-"lien": "https://www.lemonde.fr/economie/article/2026/12/20/ce-que-coutent-et-rapportent-les-trottoirs-et-les-rues-de-paris-qui-les-financent-et-comment-un-casse-tete-expose-au-grand-jour_6823777_3234.html",
-"note": 2,
-"themes": [
-"Budget & souverains"
-],
-"heure": "2026-12-20T18:30+01:00"
-},
-{
-"id": "7318b0298078",
-"titre": "Crise du logement : « La médiocrité architecturale est le fruit d’un système où chacun se défausse sur l’autre »",
-"source": "Le Monde – économie",
-"lien": "https://www.lemonde.fr/idees/article/2026/12/20/crise-du-logement-la-mediocrite-architecturale-est-le-fruit-d-un-systeme-ou-chacun-se-defausse-sur-l-autre_6823760_3232.html",
-"note": 2,
-"themes": [
-"Risque & crédit"
-],
-"heure": "2026-12-20T16:30+01:00"
-},
-{
-"id": "5ccc8166324f",
-"titre": "« L'impact ne se limite pas à la boutique pillée ou cassée » : les commerçants ont vu leur chiffre d'affaires chuter de 40 % par rapport à Noël 2025",
-"source": "La Tribune",
-"lien": "https://www.latribune.fr/article/economie/15864514402879/limpact-ne-se-limite-pas-a-la-boutique-pillee-ou-cassee-les-commercants-ont-vu-leur-chiffre-daffaires-chuter-de-40-par-rapport-a-noel-2025",
-"note": 2,
-"themes": [
-"Banque centrale"
-],
-"heure": "2026-12-20T15:33+01:00"
-},
-{
-"id": "169e4781a431",
-"titre": "Manifestations du 19 décembre : pour le dernier samedi avant Noël, les commerçants ont perdu 40 % de chiffre d’affaires par rapport à 2025, selon CCI France",
-"source": "Le Monde – économie",
-"lien": "https://www.lemonde.fr/economie/article/2026/12/20/manifestations-du-19-decembre-pour-le-dernier-samedi-avant-noel-les-commercants-ont-perdu-40-de-chiffre-d-affaires-par-rapport-a-2025-selon-cci-france_6823745_3234.html",
-"note": 2,
-"themes": [
-"Risque & crédit"
-],
-"heure": "2026-12-20T14:10+01:00"
-},
-{
-"id": "1b2b9a3bc62b",
-"titre": "Labour risks slide towards negative net migration for shaky £10bn savings figure | Heather Stewart",
+"id": "1951d39eb66e",
+"titre": "Markets shrug off US export control legislation on chip sales to China – business live",
 "source": "The Guardian – business",
-"lien": "https://www.theguardian.com/business/2026/dec/20/labour-net-migration-savings-care-workers-settlement-rules",
-"note": 2,
-"themes": [
-"Emploi & croissance",
-"Budget & souverains"
-],
-"heure": "2026-12-20T14:07+01:00"
-},
-{
-"id": "03e2d0a14979",
-"titre": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
-"source": "MarketWatch",
-"lien": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
+"lien": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
 "note": 2,
 "themes": [
 "Marchés"
 ],
-"heure": "2026-12-20T14:00+01:00"
+"heure": "2026-12-21T08:33+01:00"
+},
+{
+"id": "d175d459eb1e",
+"titre": "CAC 40  : Le VIX fond",
+"source": "BFM Bourse",
+"lien": "https://www.tradingsat.com/cac-40-FR0003500008/conseils/cac-40-le-vix-fond-1176003.html",
+"note": 2,
+"themes": [],
+"heure": "2026-12-21T08:29+01:00"
+},
+{
+"id": "77eb41a0a938",
+"titre": "Thames Water’s creditors spend more than £100k on social media ads in PR effort",
+"source": "The Guardian – business",
+"lien": "https://www.theguardian.com/business/2026/dec/21/thames-water-creditors-social-media-ads-pr-effort-to-avoid-temporary-nationalisation",
+"note": 2,
+"themes": [
+"Budget & souverains"
+],
+"heure": "2026-12-21T08:00+01:00"
+},
+{
+"id": "ac4be0a24a9f",
+"titre": "Paris et Berlin visent une entrée en Bourse de KNDS en 2027 au moment où la « bulle de la défense » se dégonfle",
+"source": "Le Monde – économie",
+"lien": "https://www.lemonde.fr/economie/article/2026/12/21/paris-et-berlin-visent-une-entree-en-bourse-de-knds-en-2027-au-moment-ou-la-bulle-de-la-defense-se-degonfle_6824042_3234.html",
+"note": 2,
+"themes": [
+"Marchés"
+],
+"heure": "2026-12-21T06:41+01:00"
+},
+{
+"id": "1ffad0fb6841",
+"titre": "Le raffinage de pétrole, une industrie en sursis en France",
+"source": "Le Monde – économie",
+"lien": "https://www.lemonde.fr/economie/article/2026/12/21/le-raffinage-de-petrole-une-industrie-en-sursis-en-france_6823979_3234.html",
+"note": 2,
+"themes": [],
+"heure": "2026-12-21T06:00+01:00"
+},
+{
+"id": "3f19863eadd8",
+"titre": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
+"source": "Banque du Japon",
+"lien": "http://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
+"note": 2,
+"themes": [],
+"heure": "2026-12-21T03:00+01:00"
 }
 ],
 "wraps_du_mois": [
@@ -850,12 +881,14 @@
 "content/wraps/2026-12-11.md",
 "content/wraps/2026-12-18.md"
 ],
-"alertes_sources": {},
+"alertes_sources": {
+"estr": "source injoignable (ReadTimeout)"
+},
 "controles_du_mois": {
 "mois": "2026-12",
-"textes_controles": 36,
+"textes_controles": 38,
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "1231127aef1ab59d"
+"empreinte": "2a05c4cdd54bfe51"
 }
