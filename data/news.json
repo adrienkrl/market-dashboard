@@ -1,22 +1,51 @@
 {
- "updated_at": "2026-12-21T08:43+01:00",
+ "updated_at": "2026-12-21T16:23+01:00",
  "keep_hours": 48,
  "items": [
   {
-   "id": "fb09a53da4ab",
-   "title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
-   "link": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-19T14:31+01:00",
+   "id": "04e12cdd669f",
+   "title": "Philip R. Lane: The December 2026 monetary policy decision",
+   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+   "source": "BCE – communiqués",
+   "reliability": 3,
+   "published": "2026-12-21T01:00+01:00",
    "themes": [
-    "Risque & crédit",
-    "Marchés",
-    "Budget & souverains"
+    "Événement clé",
+    "Banque centrale"
    ],
    "assets": [],
    "score": 4,
-   "first_seen": "2026-12-19T18:06+01:00"
+   "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "462ec4034e1b",
+   "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+   "source": "BCE – communiqués",
+   "reliability": 3,
+   "published": "2026-12-21T12:00+01:00",
+   "themes": [
+    "Banque centrale"
+   ],
+   "assets": [],
+   "score": 3,
+   "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "cc83f0968d35",
+   "title": "Anglo American shuts Chilean copper mine as pollution crisis deepens",
+   "link": "https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-12-21T10:23+01:00",
+   "themes": [
+    "Risque & crédit"
+   ],
+   "assets": [
+    "copper"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-21T16:23+01:00"
   },
   {
    "id": "aeb9dce97381",
@@ -49,20 +78,190 @@
    "first_seen": "2026-12-20T13:18+01:00"
   },
   {
-   "id": "4b91197efa3c",
-   "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
-   "link": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
+   "id": "acb03d389f92",
+   "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
+   "link": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
+   "source": "CNBC – marchés",
+   "reliability": 2,
+   "published": "2026-12-21T16:09+01:00",
+   "themes": [],
+   "assets": [
+    "s&p 500",
+    "dollar"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "ac7d0c43de74",
+   "title": "Forget the dot-com bubble. The AI boom looks eerily like 1969 — and a 35% S&P 500 drop could be next.",
+   "link": "https://www.marketwatch.com/story/forget-the-dot-com-bubble-the-ai-boom-looks-eerily-like-1969-and-a-35-s-p-500-drop-could-be-next-6fb100fb?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "reliability": 2,
-   "published": "2026-12-19T15:00+01:00",
+   "published": "2026-12-21T16:05+01:00",
+   "themes": [],
+   "assets": [
+    "s&p 500"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "703fb7fddc12",
+   "title": "The firm behind 2026’s viral AI doomsday report says oral health is a good bet for 2027. Here’s what it’s warning investors about.",
+   "link": "https://www.marketwatch.com/story/the-firm-behind-2026s-viral-ai-doomsday-report-says-oral-health-is-a-good-bet-for-2027-heres-what-its-warning-investors-about-de538a7a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-21T15:59+01:00",
    "themes": [
-    "Banque centrale",
-    "Inflation",
-    "Emploi & croissance"
+    "Marchés"
    ],
    "assets": [],
-   "score": 3,
-   "first_seen": "2026-12-19T18:06+01:00"
+   "score": 2,
+   "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "d3ad24d8f73b",
+   "title": "Derrière les investissements en cryptomonnaies, de jeunes hommes toujours aussi convaincus par la performance du bitcoin",
+   "link": "https://www.lemonde.fr/argent/article/2026/12/21/derriere-les-investissements-en-cryptomonnaies-de-jeunes-hommes-toujours-aussi-convaincus-par-la-performance-du-bitcoin_6824084_1657007.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-21T15:00+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [
+    "bitcoin"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "5a6b9bf23b82",
+   "title": "European gas prices tumble as mild weather eases fears of supply crunch",
+   "link": "https://www.ft.com/content/95b375bd-b6f1-4fcb-be4f-50483e6d0e2f?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-12-21T14:38+01:00",
+   "themes": [],
+   "assets": [
+    "gas"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "ee2503d12a5a",
+   "title": "SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize",
+   "link": "https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-21T14:04+01:00",
+   "themes": [],
+   "assets": [
+    "dollar"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "7baa63e33981",
+   "title": "Look past the Santa Claus rally. Here’s where two Wall Street strategists see buying opportunities for 2027.",
+   "link": "https://www.marketwatch.com/story/look-past-the-santa-claus-rally-heres-where-two-wall-street-strategists-see-buying-opportunities-for-2027-0101b463?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-21T13:24+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "3d4f41cc147d",
+   "title": "À l&#039;aube d&#039;une semaine qui sera écourtée par les célébrations de Noël, le CAC 40 grappille du terrain",
+   "link": "https://www.tradingsat.com/actualites/marches-financiers/a-l-aube-d-une-semaine-qui-sera-ecourtee-par-les-celebrations-de-noel-le-cac-40-grappille-du-terrain-1176047.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-21T12:43+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [
+    "cac 40"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "878a9c12382d",
+   "title": "A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns",
+   "link": "https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-21T12:21+01:00",
+   "themes": [
+    "Emploi & croissance"
+   ],
+   "assets": [
+    "s&p 500"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "6f91ca6b1bbd",
+   "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+   "source": "BCE – communiqués",
+   "reliability": 3,
+   "published": "2026-12-21T12:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "64b9de3eb2cf",
+   "title": "VINCI : Une facture de près d&#039;1 milliard d&#039;euros en cumulé… Plombés par les taxes du Budget 2027, Vinci et Eiffage sabrent leurs objectifs et reculent en Bourse",
+   "link": "https://www.tradingsat.com/vinci-FR0000125486/actualites/vinci-une-facture-de-pres-d-1-milliard-d-euros-en-cumule-plombes-par-les-taxes-du-budget-2027-vinci-et-eiffage-sabrent-leurs-objectifs-et-reculent-en-bourse-1176039.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-21T11:01+01:00",
+   "themes": [
+    "Marchés",
+    "Budget & souverains"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "e8ab7a9fb486",
+   "title": "Orange confie à trois entreprises le recyclage de son impressionnante montagne de cuivre",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/21/orange-confie-a-trois-entreprises-le-recyclage-de-son-impressionnante-montagne-de-cuivre_6824064_3234.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-21T11:00+01:00",
+   "themes": [],
+   "assets": [
+    "cuivre"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "c32635e5cbf6",
+   "title": "The three pillars of a good life in old age: making the numbers add up",
+   "link": "https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261221~46e6fdb79b.en.html",
+   "source": "BCE – blog",
+   "reliability": 3,
+   "published": "2026-12-21T10:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-21T16:23+01:00"
   },
   {
    "id": "1951d39eb66e",
@@ -106,6 +305,20 @@
    "assets": [],
    "score": 2,
    "first_seen": "2026-12-21T08:43+01:00"
+  },
+  {
+   "id": "bb0ae569824f",
+   "title": "Dealing with the stronger dollar",
+   "link": "https://www.ft.com/content/0f6086bf-9eaf-485a-9f51-38ca17e00553?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-12-21T07:30+01:00",
+   "themes": [],
+   "assets": [
+    "dollar"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-21T16:23+01:00"
   },
   {
    "id": "ac4be0a24a9f",
@@ -359,78 +572,310 @@
    "first_seen": "2026-12-19T18:06+01:00"
   },
   {
-   "id": "3cdf78042b9f",
-   "title": "Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw",
-   "link": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories",
+   "id": "06bfe3792b3d",
+   "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
+   "link": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-21T16:07+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "bc611a35c442",
+   "title": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
+   "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "reliability": 2,
-   "published": "2026-12-19T14:20+01:00",
+   "published": "2026-12-21T15:59+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "cb53facabf39",
+   "title": "Automobile : les pays de l’UE échouent à se mettre d’accord sur une définition du « Made in Europe »",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/21/automobile-les-pays-de-l-ue-echouent-a-se-mettre-d-accord-sur-une-definition-du-made-in-europe_6824093_3234.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-21T15:54+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "1d5a3701ea47",
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-21T15:53+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "7c23662dbd1d",
+   "title": "RIBER : Une commande dans le quantique photonique catapulte l&#039;action Riber qui prend 140% en 2026",
+   "link": "https://www.tradingsat.com/riber-FR0000075954/actualites/riber-une-commande-dans-le-quantique-photonique-catapulte-l-action-riber-qui-prend-140-en-2026-1176060.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-21T15:34+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "28a1b3b04d77",
+   "title": "China vows measures against US laws to restrict AI chip exports",
+   "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-21T15:30+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "46cb9a7f8409",
+   "title": "Une semaine de Noël sous haute tension en Bourse ? Deutsche Bank rappelle le terrible exemple de 2018 (Wall Street avait perdu plus de 7% sur les quatre séances précédant le 25 décembre)",
+   "link": "https://www.tradingsat.com/actualites/marches-financiers/une-semaine-de-noel-sous-haute-tension-en-bourse-deutsche-bank-rappelle-le-terrible-exemple-de-2018-wall-street-avait-perdu-plus-de-7-sur-les-quatre-seances-precedant-le-25-decembre-1176057.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-21T15:09+01:00",
    "themes": [
     "Marchés"
    ],
-   "assets": [
-    "dollar",
-    "oil"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-19T18:06+01:00"
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-21T16:23+01:00"
   },
   {
-   "id": "97ed5809258f",
-   "title": "Budget 2027 : des économies sur les politiques de l’emploi et une taxation plus forte des indemnités",
-   "link": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-des-economies-sur-les-politiques-de-l-emploi-et-une-taxation-plus-forte-des-indemnites_6823415_823448.html",
+   "id": "9b9bd6e205b0",
+   "title": "En 2027, l’art de panacher ses placements financiers. L’édito de Ludovic Desautez",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/dimanche-eco/37106178517127/en-2027-l-art-de-panacher-ses-placements-financiers-l-edito-de-ludovic-desautez",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-21T15:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "6c6f93832c24",
+   "title": "Not so merry Christmas: UK festive season is tipped to be least boozy ever",
+   "link": "https://www.theguardian.com/society/2026/dec/21/christmas-least-boozy-ever-alcohol-free-drinks",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-21T14:22+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "9ec412a82c6b",
+   "title": "Financement, démographie et IA : la triple alerte de la Cour des comptes sur l'enseignement supérieur",
+   "link": "https://www.latribune.fr/article/economie/finances-publiques/38313186618483/financement-demographie-et-ia-la-triple-alerte-de-la-cour-des-comptes-sur-lenseignement-superieur",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-21T14:10+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "5cf3c131c81b",
+   "title": "Citadel Securities dodged the AI-stock slump. Now a sudden shift in how companies use the service has it turning bullish.",
+   "link": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-21T13:24+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "4809edf4ac80",
+   "title": "How to take Warren Buffett’s advice — and provide a child with a gift to lower their financial stress, possibly for a lifetime",
+   "link": "https://www.marketwatch.com/story/how-to-take-warren-buffetts-advice-and-provide-a-child-with-a-gift-to-lower-their-financial-stress-possibly-for-a-lifetime-f4ffcc82?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-21T13:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "8e31f015a501",
+   "title": "Assurance-vie : les produits structurés, une martingale coûteuse",
+   "link": "https://www.lemonde.fr/argent/article/2026/12/21/assurance-vie-les-produits-structures-une-martingale-couteuse_6824076_1657007.html",
    "source": "Le Monde – économie",
    "reliability": 2,
-   "published": "2026-12-19T12:30+01:00",
+   "published": "2026-12-21T13:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "849c60484f2d",
+   "title": "Chenonceau, Amboise, Azay-le-Rideau...7 châteaux à (re)découvrir pour un Noël féérique",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/culture-lifestyle/gastronomie-sorties/32976995682242/chenonceau-amboise-azay-le-rideau-7-chateaux-a-re-decouvrir-pour-un-noel-feerique",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-21T13:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "b27299a17266",
+   "title": "OPINION. « Le premier vote de 2027 sera fiscal »",
+   "link": "https://www.latribune.fr/article/idees/23617474564938/opinion-le-premier-vote-de-2027-sera-fiscal",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-21T12:55+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "4637c7312145",
+   "title": "«Très déçus» par son refus, les géants du tabac derrière Marlboro et Camel reviennent à la charge pour s&#039;offrir le fabricant des Gauloises",
+   "link": "https://www.tradingsat.com/actualites/informations-societes/tres-decus-par-son-refus-les-geants-du-tabac-derriere-marlboro-et-camel-reviennent-a-la-charge-pour-s-offrir-le-fabricant-des-gauloises-1176038.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-21T12:44+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "75bbc65c3b39",
+   "title": "South East Water shareholders exploring possible sale",
+   "link": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-21T11:50+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "24b4bc69a827",
+   "title": "OPINION. « La France dans le viseur de Moscou : l'enjeu d'une défense européenne plus intégrée »",
+   "link": "https://www.latribune.fr/article/idees/12126239819184/opinion-la-france-dans-le-viseur-de-moscou-lenjeu-dune-defense-europeenne-plus-integree",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-21T11:20+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "1a7e37b07c00",
+   "title": "Starship : une fuite au sol contraint SpaceX à reporter une tentative de récupération historique",
+   "link": "https://air-cosmos.latribune.fr/article/espace/lanceurs/272409662293514/starship-une-fuite-au-sol-contraint-spacex-a-reporter-une-tentative-de-recuperation-historique",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-21T10:45+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "13187b7f7458",
+   "title": "OPINION. « Budget 2027 : le sacrifice des autres » (Michel Santi)",
+   "link": "https://www.latribune.fr/article/idees/71137083896085/opinion-budget-2027-le-sacrifice-des-autres-michel-santi",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-21T10:41+01:00",
    "themes": [
-    "Emploi & croissance",
     "Budget & souverains"
    ],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-19T13:09+01:00"
+   "score": 1,
+   "first_seen": "2026-12-21T16:23+01:00"
   },
   {
-   "id": "cd9cc67dfbd8",
-   "title": "Chart of the Week: Lacklustre market returns in a volatile year",
-   "link": "https://www.ft.com/content/12b90adc-bca7-447f-b8fa-636c121a5c2d?syn-25a6b1a6=1",
-   "source": "Financial Times",
+   "id": "594fabae367d",
+   "title": "Plans for overhaul of UK corporate reporting put savers at risk, campaigners warn",
+   "link": "https://www.theguardian.com/business/2026/dec/21/uk-corporate-reporting-rules-changes-letter-campaign-groups-experts",
+   "source": "The Guardian – business",
    "reliability": 2,
-   "published": "2026-12-19T11:30+01:00",
-   "themes": [
-    "Marchés"
-   ],
+   "published": "2026-12-21T10:00+01:00",
+   "themes": [],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-19T13:09+01:00"
+   "score": 1,
+   "first_seen": "2026-12-21T16:23+01:00"
   },
   {
-   "id": "016037987418",
-   "title": "Late Christmas shopping surge 'essential' says retail association",
-   "link": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
+   "id": "c5b9c64c528f",
+   "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
+   "link": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
+   "source": "The Guardian – business",
    "reliability": 2,
-   "published": "2026-12-19T10:01+01:00",
-   "themes": [
-    "Risque & crédit"
-   ],
+   "published": "2026-12-21T09:31+01:00",
+   "themes": [],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-19T13:09+01:00"
+   "score": 1,
+   "first_seen": "2026-12-21T16:23+01:00"
   },
   {
-   "id": "fdbc57a840fd",
-   "title": "L’Allemagne signe l’acquisition de 50 % de KNDS et contrôle le groupe d’armement terrestre à parité avec la France",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/19/l-allemagne-signe-l-acquisition-de-50-de-knds-et-controle-le-groupe-d-armement-terrestre-a-parite-avec-la-france_6823397_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-19T09:40+01:00",
-   "themes": [
-    "Banque centrale"
-   ],
+   "id": "9a1246c75c13",
+   "title": "Point recommandations des analystes: Eiffage, Vinci",
+   "link": "https://www.tradingsat.com/actualites/avis-brokers/point-recommandations-des-analystes-eiffage-vinci-1176021.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-21T09:29+01:00",
+   "themes": [],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-19T13:09+01:00"
+   "score": 1,
+   "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "47f097482403",
+   "title": "ROBERTET  : Avis positif sur critères techniques",
+   "link": "https://www.tradingsat.com/robertet-FR0000039091/conseils/robertet-avis-positif-sur-criteres-techniques-1176009.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-21T09:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "c0af91f9d080",
+   "title": "CAC 40 : L’indice parisien a ouvert la séance en hausse de +0.22%",
+   "link": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-lindice-parisien-a-ouvert-la-seance-en-hausse-de-022-1176015.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-21T09:00+01:00",
+   "themes": [],
+   "assets": [
+    "cac 40"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-21T16:23+01:00"
   },
   {
    "id": "1bd4853d2ef4",
@@ -479,6 +924,18 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-21T08:43+01:00"
+  },
+  {
+   "id": "d1420e139504",
+   "title": "Controversial park homes fee could be scrapped",
+   "link": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-21T06:59+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-21T16:23+01:00"
   },
   {
    "id": "1408ad4b5232",
@@ -623,6 +1080,18 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-21T08:43+01:00"
+  },
+  {
+   "id": "fcedd58368ca",
+   "title": "US Senate passes export-control bill amid Nvidia concerns",
+   "link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-21T01:19+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-21T16:23+01:00"
   },
   {
    "id": "4a76022e19c3",
@@ -1447,300 +1916,6 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-19T18:06+01:00"
-  },
-  {
-   "id": "6874971a9131",
-   "title": "Shoplifter jailed for using homemade flame-thrower on supermarket staff",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-19T16:19+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-19T18:06+01:00"
-  },
-  {
-   "id": "9c5c3004d22d",
-   "title": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
-   "link": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-19T16:13+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-19T18:06+01:00"
-  },
-  {
-   "id": "3f52678ee10d",
-   "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-   "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-19T16:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-19T18:06+01:00"
-  },
-  {
-   "id": "bc611a35c442",
-   "title": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
-   "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-19T16:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-19T18:06+01:00"
-  },
-  {
-   "id": "28946a176168",
-   "title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
-   "link": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-19T15:25+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-21T08:43+01:00"
-  },
-  {
-   "id": "eec795efd12e",
-   "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
-   "link": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-19T15:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-19T18:06+01:00"
-  },
-  {
-   "id": "cd576ba723ac",
-   "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-   "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-19T14:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-19T18:06+01:00"
-  },
-  {
-   "id": "cd24f801044d",
-   "title": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage",
-   "link": "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-19T14:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-19T18:06+01:00"
-  },
-  {
-   "id": "c995e303c916",
-   "title": "Toulouse, perpétuellement embouteillée, cherche des voies de sortie",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/19/toulouse-perpetuellement-embouteillee-cherche-des-voies-de-sortie_6823426_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-19T14:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-19T18:06+01:00"
-  },
-  {
-   "id": "55a6fa48088f",
-   "title": "« Frontières », un organe d’influence à but très lucratif pour Erik Tegnér : « Je suis plus chef d’entreprise que journaliste »",
-   "link": "https://www.lemonde.fr/politique/article/2026/12/19/frontieres-un-organe-d-influence-a-but-lucratif-pour-erik-tegner-je-suis-plus-chef-d-entreprise-que-journaliste_6823418_823448.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-19T13:39+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-19T18:06+01:00"
-  },
-  {
-   "id": "20b48b46446a",
-   "title": "Airbus, à l’étroit dans ses sites de l’agglomération de Toulouse, divise les riverains avec son projet de nouvelle usine",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/19/airbus-a-l-etroit-dans-ses-sites-de-l-agglomeration-de-toulouse-divise-les-riverains-avec-son-projet-de-nouvelle-usine_6823416_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-19T13:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-19T13:09+01:00"
-  },
-  {
-   "id": "c52e07bc5f5c",
-   "title": "From cyber-attacks to natural disasters, how to be prepared for any emergency",
-   "link": "https://www.theguardian.com/society/2026/dec/19/how-to-be-prepared-for-any-emergency-cyber-attacks-natural-disasters",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-19T13:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-19T18:06+01:00"
-  },
-  {
-   "id": "2c0deb85597d",
-   "title": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
-   "link": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-19T13:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-19T18:06+01:00"
-  },
-  {
-   "id": "41b0c2c2109b",
-   "title": "Huge sinkhole opens up under Fourth Avenue in Brooklyn, New York – video",
-   "link": "https://www.theguardian.com/world/video/2026/dec/19/sinkhole-fourth-avenue-brooklyn-new-york-video",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-19T12:26+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-19T13:09+01:00"
-  },
-  {
-   "id": "50e6397a163e",
-   "title": "L'adieu des équipes d'Astrolab Venturi à leur première astromobile lunaire",
-   "link": "https://air-cosmos.latribune.fr/article/espace/35262482257262/ladieu-des-equipes-dastrolab-venturi-a-leur-premiere-astromobile-lunaire",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-19T12:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-19T13:09+01:00"
-  },
-  {
-   "id": "fdc096305385",
-   "title": "Malgré les introductions en Bourse record de SpaceX et d&#039;Anthropic, pourquoi l&#039;année 2026 est moins exceptionnelle qu&#039;elle n&#039;y paraît et que faut-il attendre de 2027?",
-   "link": "https://www.tradingsat.com/actualites/informations-societes/malgre-les-introductions-en-bourse-record-de-spacex-et-d-anthropic-pourquoi-l-annee-2026-est-moins-exceptionnelle-qu-elle-n-y-parait-et-que-faut-il-attendre-de-2027-1175860.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-19T12:00+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-19T13:09+01:00"
-  },
-  {
-   "id": "c2a9a99682d6",
-   "title": "Nucléaire: EDF signe le contrat de génie civil pour les six premiers EPR2",
-   "link": "https://www.latribune.fr/article/entreprises-finance/energie-environnement/1010756809800414/nucleaire-edf-signe-le-contrat-de-genie-civil-pour-les-six-premiers-epr2",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-19T11:09+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-19T13:09+01:00"
-  },
-  {
-   "id": "49f979ea2f36",
-   "title": "‘We’re having way too much fun’: the couple behind hit LaplandUK on why they won’t sell it",
-   "link": "https://www.theguardian.com/business/2026/dec/19/laplanduk-manchester-founders-interview",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-19T11:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-19T13:09+01:00"
-  },
-  {
-   "id": "337a30a5bfda",
-   "title": "Cession de SFR: les parties signent un « accord engageant »",
-   "link": "https://www.latribune.fr/article/tech/telecoms/90505672495533/cession-de-sfr-les-parties-signes-un-accord-engageant",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-19T10:45+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-19T13:09+01:00"
-  },
-  {
-   "id": "ed397f3fe51f",
-   "title": "Germany’s Diehl family enters race for TK Elevator business",
-   "link": "https://www.ft.com/content/70964d13-4dc0-4261-ac57-c332c480e996?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-19T10:35+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-19T13:09+01:00"
-  },
-  {
-   "id": "cd673ba86082",
-   "title": "IA: Anthropic franchit les 2.000 milliards de dollars de capitalisation boursière",
-   "link": "https://www.latribune.fr/article/tech/23387485154998/ia-anthropic-franchit-les-2-000-milliards-de-dollars-de-capitalisation-boursiere",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-19T10:26+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-19T13:09+01:00"
-  },
-  {
-   "id": "2a12571eba2a",
-   "title": "Un avion d’Air France reliant Paris à Miami a atterri en urgence en Islande",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/19/un-avion-d-air-france-reliant-paris-a-miami-a-atterri-en-urgence-en-islande_6823402_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-19T10:10+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-19T13:09+01:00"
-  },
-  {
-   "id": "51dfa9aca1e5",
-   "title": "Bouygues Telecom, Free et Orange concluent un accord final avec Patrick Drahi pour racheter SFR",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/19/bouygues-telecom-free-et-orange-concluent-un-accord-final-avec-patrick-drahi-pour-racheter-sfr_6823398_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-19T09:54+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-19T13:09+01:00"
-  },
-  {
-   "id": "05641b7ef502",
-   "title": "Après celui de la Sécurité sociale, le budget de l'Etat a été adopté",
-   "link": "https://www.latribune.fr/article/economie/64338360234493/apres-celui-de-la-securite-sociale-le-budget-de-letat-a-ete-adopte",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-19T09:54+01:00",
-   "themes": [
-    "Budget & souverains"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-19T13:09+01:00"
   }
  ],
  "errors": {},
