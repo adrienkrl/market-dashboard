@@ -1,6 +1,6 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-12-22T15:03+01:00",
+"genere_le": "2026-12-22T21:27+01:00",
 "date": "2026-12-22",
 "jour": "mardi",
 "drapeaux": {
@@ -257,66 +257,66 @@
 "groupe": "fx",
 "libelle": "EUR/USD",
 "date": "2026-12-22",
-"valeur": "1,0699",
-"var_1j": "+0,17 %",
-"var_1sem": "-0,42 %",
-"var_ytd": "-8,93 %",
-"var_mois": "-2,15 %"
+"valeur": "1,0705",
+"var_1j": "+0,23 %",
+"var_1sem": "-0,35 %",
+"var_ytd": "-8,87 %",
+"var_mois": "-2,08 %"
 },
 {
 "id": "usdjpy",
 "groupe": "fx",
 "libelle": "USD/JPY",
 "date": "2026-12-22",
-"valeur": "161,69",
-"var_1j": "+0,00 %",
-"var_1sem": "-0,05 %",
-"var_ytd": "+3,37 %",
-"var_mois": "+1,33 %"
+"valeur": "161,67",
+"var_1j": "-0,01 %",
+"var_1sem": "-0,06 %",
+"var_ytd": "+3,36 %",
+"var_mois": "+1,32 %"
 },
 {
 "id": "gbpusd",
 "groupe": "fx",
 "libelle": "GBP/USD",
 "date": "2026-12-22",
-"valeur": "1,2797",
-"var_1j": "+0,10 %",
-"var_1sem": "-0,40 %",
-"var_ytd": "-4,98 %",
-"var_mois": "-2,29 %"
+"valeur": "1,2794",
+"var_1j": "+0,08 %",
+"var_1sem": "-0,42 %",
+"var_ytd": "-5,00 %",
+"var_mois": "-2,31 %"
 },
 {
 "id": "eurgbp",
 "groupe": "fx",
 "libelle": "EUR/GBP",
 "date": "2026-12-22",
-"valeur": "0,8357",
-"var_1j": "+0,03 %",
-"var_1sem": "-0,05 %",
-"var_ytd": "-4,19 %",
-"var_mois": "+0,11 %"
+"valeur": "0,8365",
+"var_1j": "+0,12 %",
+"var_1sem": "+0,05 %",
+"var_ytd": "-4,10 %",
+"var_mois": "+0,20 %"
 },
 {
 "id": "usdchf",
 "groupe": "fx",
 "libelle": "USD/CHF",
 "date": "2026-12-22",
-"valeur": "0,8636",
-"var_1j": "-0,54 %",
-"var_1sem": "-0,34 %",
-"var_ytd": "+9,09 %",
-"var_mois": "+3,23 %"
+"valeur": "0,8651",
+"var_1j": "-0,37 %",
+"var_1sem": "-0,17 %",
+"var_ytd": "+9,27 %",
+"var_mois": "+3,41 %"
 },
 {
 "id": "usdcny",
 "groupe": "fx",
 "libelle": "USD/CNY",
 "date": "2026-12-22",
-"valeur": "6,6951",
-"var_1j": "-0,15 %",
-"var_1sem": "+0,25 %",
-"var_ytd": "-4,30 %",
-"var_mois": "+0,47 %"
+"valeur": "6,7060",
+"var_1j": "+0,01 %",
+"var_1sem": "+0,42 %",
+"var_ytd": "-4,15 %",
+"var_mois": "+0,63 %"
 },
 {
 "id": "dxy",
@@ -324,7 +324,7 @@
 "libelle": "Dollar Index (DXY)",
 "date": "2026-12-22",
 "valeur": "106,11",
-"var_1j": "-0,04 %",
+"var_1j": "-0,05 %",
 "var_1sem": "+0,37 %",
 "var_ytd": "+7,97 %",
 "var_mois": "+1,65 %"
@@ -333,67 +333,67 @@
 "id": "spx",
 "groupe": "equity",
 "libelle": "S&P 500",
-"date": "2026-12-21",
-"valeur": "7 349,16",
-"var_1j": "+0,66 %",
-"var_1sem": "+5,22 %",
-"var_ytd": "+7,36 %",
-"var_mois": "+0,06 %"
+"date": "2026-12-22",
+"valeur": "7 306,12",
+"var_1j": "-0,59 %",
+"var_1sem": "+5,99 %",
+"var_ytd": "+6,73 %",
+"var_mois": "-0,53 %"
 },
 {
 "id": "ndx",
 "groupe": "equity",
 "libelle": "Nasdaq 100",
-"date": "2026-12-21",
-"valeur": "27 897,90",
-"var_1j": "+0,26 %",
-"var_1sem": "+7,50 %",
-"var_ytd": "+10,49 %",
-"var_mois": "+3,08 %"
+"date": "2026-12-22",
+"valeur": "27 442,90",
+"var_1j": "-1,63 %",
+"var_1sem": "+6,66 %",
+"var_ytd": "+8,69 %",
+"var_mois": "+1,39 %"
 },
 {
 "id": "sx5e",
 "groupe": "equity",
 "libelle": "Euro Stoxx 50",
 "date": "2026-12-22",
-"valeur": "6 168,35",
-"var_1j": "+0,13 %",
-"var_1sem": "+2,66 %",
-"var_ytd": "+6,42 %",
-"var_mois": "+1,25 %"
+"valeur": "6 173,03",
+"var_1j": "+0,21 %",
+"var_1sem": "+2,74 %",
+"var_ytd": "+6,50 %",
+"var_mois": "+1,33 %"
 },
 {
 "id": "cac",
 "groupe": "equity",
 "libelle": "CAC 40",
 "date": "2026-12-22",
-"valeur": "8 268,80",
-"var_1j": "+0,57 %",
-"var_1sem": "+1,78 %",
-"var_ytd": "+1,46 %",
-"var_mois": "+1,46 %"
+"valeur": "8 267,09",
+"var_1j": "+0,55 %",
+"var_1sem": "+1,76 %",
+"var_ytd": "+1,44 %",
+"var_mois": "+1,44 %"
 },
 {
 "id": "dax",
 "groupe": "equity",
 "libelle": "DAX",
 "date": "2026-12-22",
-"valeur": "25 916,50",
-"var_1j": "+0,50 %",
-"var_1sem": "+3,08 %",
-"var_ytd": "+5,82 %",
-"var_mois": "+2,14 %"
+"valeur": "25 939,90",
+"var_1j": "+0,59 %",
+"var_1sem": "+3,17 %",
+"var_ytd": "+5,92 %",
+"var_mois": "+2,23 %"
 },
 {
 "id": "ftse",
 "groupe": "equity",
 "libelle": "FTSE 100",
 "date": "2026-12-22",
-"valeur": "10 778,10",
-"var_1j": "+0,23 %",
-"var_1sem": "+1,63 %",
-"var_ytd": "+8,53 %",
-"var_mois": "+0,78 %"
+"valeur": "10 802,30",
+"var_1j": "+0,45 %",
+"var_1sem": "+1,86 %",
+"var_ytd": "+8,77 %",
+"var_mois": "+1,00 %"
 },
 {
 "id": "nikkei",
@@ -421,138 +421,138 @@
 "id": "em",
 "groupe": "equity",
 "libelle": "MSCI EM (proxy ETF EEM, $)",
-"date": "2026-12-21",
-"valeur": "57,54",
-"var_1j": "+0,86 %",
-"var_1sem": "+1,91 %",
-"var_ytd": "+5,17 %",
-"var_mois": "-3,71 %"
+"date": "2026-12-22",
+"valeur": "56,58",
+"var_1j": "-1,67 %",
+"var_1sem": "+3,27 %",
+"var_ytd": "+3,42 %",
+"var_mois": "-5,32 %"
 },
 {
 "id": "vix",
 "groupe": "vol",
 "libelle": "VIX",
 "date": "2026-12-22",
-"valeur": "17,74",
-"var_1j": "+4,35 %",
-"var_1sem": "-30,16 %",
-"var_ytd": "+18,66 %",
-"var_mois": "-19,22 %"
+"valeur": "17,65",
+"var_1j": "+3,82 %",
+"var_1sem": "-30,51 %",
+"var_ytd": "+18,06 %",
+"var_mois": "-19,63 %"
 },
 {
 "id": "move",
 "groupe": "vol",
 "libelle": "MOVE (vol. taux US)",
-"date": "2026-12-21",
-"valeur": "86,93",
-"var_1j": "-0,13 %",
-"var_1sem": "-5,88 %",
-"var_ytd": "+35,91 %",
-"var_mois": "-7,88 %"
+"date": "2026-12-22",
+"valeur": "86,89",
+"var_1j": "-0,05 %",
+"var_1sem": "-6,17 %",
+"var_ytd": "+35,84 %",
+"var_mois": "-7,93 %"
 },
 {
 "id": "us_ig",
 "groupe": "credit",
 "libelle": "OAS Investment Grade US",
-"date": "2026-12-18",
-"var_1j": "-2 pb",
-"var_1sem": "-2 pb",
-"var_ytd": "+18 pb"
+"date": "2026-12-21",
+"var_1j": "-1 pb",
+"var_1sem": "-5 pb",
+"var_ytd": "+17 pb"
 },
 {
 "id": "us_hy",
 "groupe": "credit",
 "libelle": "OAS High Yield US",
-"date": "2026-12-18",
-"var_1j": "-6 pb",
-"var_1sem": "-15 pb",
-"var_ytd": "+84 pb"
+"date": "2026-12-21",
+"var_1j": "-8 pb",
+"var_1sem": "-28 pb",
+"var_ytd": "+76 pb"
 },
 {
 "id": "eu_hy",
 "groupe": "credit",
 "libelle": "OAS High Yield euro",
-"date": "2026-12-18",
+"date": "2026-12-21",
 "var_1j": "-5 pb",
-"var_1sem": "-7 pb",
-"var_ytd": "+90 pb"
+"var_1sem": "-11 pb",
+"var_ytd": "+85 pb"
 },
 {
 "id": "brent",
 "groupe": "commo",
 "libelle": "Brent ($/b)",
 "date": "2026-12-22",
-"valeur": "91,79",
-"var_1j": "+1,30 %",
-"var_1sem": "+10,36 %",
-"var_ytd": "+50,85 %",
-"var_mois": "-4,05 %"
+"valeur": "91,25",
+"var_1j": "+0,71 %",
+"var_1sem": "+9,72 %",
+"var_ytd": "+49,96 %",
+"var_mois": "-4,61 %"
 },
 {
 "id": "wti",
 "groupe": "commo",
 "libelle": "WTI ($/b)",
 "date": "2026-12-22",
-"valeur": "84,90",
-"var_1j": "+3,61 %",
-"var_1sem": "+11,59 %",
-"var_ytd": "+47,86 %",
-"var_mois": "+3,03 %"
+"valeur": "84,37",
+"var_1j": "+2,97 %",
+"var_1sem": "+10,90 %",
+"var_ytd": "+46,93 %",
+"var_mois": "+2,39 %"
 },
 {
 "id": "ttf",
 "groupe": "commo",
 "libelle": "Gaz TTF (€/MWh)",
 "date": "2026-12-22",
-"valeur": "70,17",
-"var_1j": "+2,57 %",
-"var_1sem": "-2,10 %",
-"var_ytd": "+149,19 %",
-"var_mois": "-18,24 %"
+"valeur": "69,79",
+"var_1j": "+2,00 %",
+"var_1sem": "-2,64 %",
+"var_ytd": "+147,83 %",
+"var_mois": "-18,69 %"
 },
 {
 "id": "gold",
 "groupe": "commo",
 "libelle": "Or ($/oz)",
 "date": "2026-12-22",
-"valeur": "3 594,9",
-"var_1j": "-1,13 %",
-"var_1sem": "-3,83 %",
-"var_ytd": "-17,19 %",
-"var_mois": "-1,93 %"
+"valeur": "3 607,9",
+"var_1j": "-0,77 %",
+"var_1sem": "-3,48 %",
+"var_ytd": "-16,89 %",
+"var_mois": "-1,58 %"
 },
 {
 "id": "silver",
 "groupe": "commo",
 "libelle": "Argent ($/oz)",
 "date": "2026-12-22",
-"valeur": "40,98",
-"var_1j": "-2,25 %",
-"var_1sem": "-4,56 %",
-"var_ytd": "-41,57 %",
-"var_mois": "-4,52 %"
+"valeur": "41,42",
+"var_1j": "-1,19 %",
+"var_1sem": "-3,52 %",
+"var_ytd": "-40,93 %",
+"var_mois": "-3,48 %"
 },
 {
 "id": "copper",
 "groupe": "commo",
 "libelle": "Cuivre ($/lb)",
 "date": "2026-12-22",
-"valeur": "5,435",
-"var_1j": "+0,35 %",
-"var_1sem": "+3,65 %",
-"var_ytd": "-3,46 %",
-"var_mois": "-0,49 %"
+"valeur": "5,470",
+"var_1j": "+0,99 %",
+"var_1sem": "+4,31 %",
+"var_ytd": "-2,85 %",
+"var_mois": "+0,14 %"
 },
 {
 "id": "btc",
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
 "date": "2026-12-22",
-"valeur": "45 095",
-"var_1j": "+0,25 %",
-"var_1sem": "+1,95 %",
-"var_ytd": "-48,47 %",
-"var_mois": "-24,26 %"
+"valeur": "45 925",
+"var_1j": "+2,09 %",
+"var_1sem": "+3,82 %",
+"var_ytd": "-47,52 %",
+"var_mois": "-22,86 %"
 },
 {
 "id": "us_cpi",
@@ -671,6 +671,9 @@
 "importance": 2,
 "consensus": "n.d.",
 "rendement_precedent": "5,459 %",
+"rendement_servi": "5,440 %",
+"bid_to_cover": "2,80",
+"variation": "-1,9 pb",
 "note": "Montant offert : 13 Md$"
 },
 {
@@ -709,7 +712,20 @@
 "note": "Montant offert : 24 Md$"
 }
 ],
-"publie_depuis_hier": [],
+"publie_depuis_hier": [
+{
+"date": "2026-12-22",
+"heure_paris": "19:00",
+"evenement": "Adjudication Trésor US – 19-Year 11-Month Bond",
+"importance": 2,
+"consensus": "n.d.",
+"rendement_precedent": "5,459 %",
+"rendement_servi": "5,440 %",
+"bid_to_cover": "2,80",
+"variation": "-1,9 pb",
+"note": "Montant offert : 13 Md$"
+}
+],
 "evenements_de_la_semaine": [
 {
 "date": "2026-12-16",
@@ -769,6 +785,9 @@
 "importance": 2,
 "consensus": "n.d.",
 "rendement_precedent": "5,459 %",
+"rendement_servi": "5,440 %",
+"bid_to_cover": "2,80",
+"variation": "-1,9 pb",
 "note": "Montant offert : 13 Md$"
 }
 ],
@@ -849,6 +868,18 @@
 "heure": "2026-12-21T01:00+01:00"
 },
 {
+"id": "10d1e125a170",
+"titre": "UK borrows less than expected in November as debt interest rates fall",
+"source": "The Guardian – business",
+"lien": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
+"note": 3,
+"themes": [
+"Banque centrale",
+"Budget & souverains"
+],
+"heure": "2026-12-22T12:53+01:00"
+},
+{
 "id": "c978cb5cbb85",
 "titre": "Bank of England statement: Persia International Bank Plc",
 "source": "Bank of England",
@@ -880,18 +911,6 @@
 "Banque centrale"
 ],
 "heure": "2026-12-21T22:00+01:00"
-},
-{
-"id": "7fea29558e09",
-"titre": "Argentina taps China facility to ease debt repayment concerns",
-"source": "Financial Times",
-"lien": "https://www.ft.com/content/88969316-94c9-46b3-8f46-048ba145a61b?syn-25a6b1a6=1",
-"note": 3,
-"themes": [
-"Risque & crédit",
-"Budget & souverains"
-],
-"heure": "2026-12-21T18:23+01:00"
 }
 ],
 "wraps_du_mois": [
@@ -906,5 +925,5 @@
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "a15e1a1464b01c1d"
+"empreinte": "ab6b93e7d6ba24d7"
 }

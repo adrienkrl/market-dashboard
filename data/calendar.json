@@ -1,6 +1,6 @@
 {
  "refreshed_at": "2026-12-22T08:43+01:00",
- "updated_at": "2026-12-22T15:03+01:00",
+ "updated_at": "2026-12-22T21:27+01:00",
  "events": [
   {
    "id": "us_retail-2026-12-16",
@@ -102,7 +102,10 @@
    "source": "TreasuryDirect",
    "url": "https://www.treasurydirect.gov/auctions/upcoming/",
    "previous": 5.459,
-   "previous_date": "2026-11-18"
+   "previous_date": "2026-11-18",
+   "actual": 5.44,
+   "bid_to_cover": 2.8,
+   "change_bp": -1.9
   },
   {
    "id": "pce-2026-12-23",

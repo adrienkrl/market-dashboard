@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T15:03+01:00",
+ "updated_at": "2026-12-22T21:27+01:00",
  "keep_hours": 48,
  "items": [
   {
@@ -98,6 +98,21 @@
    "assets": [],
    "score": 4,
    "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "10d1e125a170",
+   "title": "UK borrows less than expected in November as debt interest rates fall",
+   "link": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-22T12:53+01:00",
+   "themes": [
+    "Banque centrale",
+    "Budget & souverains"
+   ],
+   "assets": [],
+   "score": 3,
+   "first_seen": "2026-12-22T21:27+01:00"
   },
   {
    "id": "c978cb5cbb85",
@@ -201,6 +216,119 @@
    ],
    "score": 3,
    "first_seen": "2026-12-21T16:23+01:00"
+  },
+  {
+   "id": "85b81e002e06",
+   "title": "3 undervalued dividend stocks where mergers or spinoffs could pay off for investors",
+   "link": "https://www.marketwatch.com/story/3-undervalued-dividend-stocks-where-mergers-or-spinoffs-could-pay-off-for-investors-f77c7360?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-22T19:21+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-22T21:27+01:00"
+  },
+  {
+   "id": "4aaf291725c1",
+   "title": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
+   "link": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-22T19:00+01:00",
+   "themes": [
+    "Budget & souverains"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-22T21:27+01:00"
+  },
+  {
+   "id": "2cc34a44e73c",
+   "title": "Dette : la France devrait emprunter un montant record de 340 milliards d’euros en 2027, selon l’Agence France Trésor",
+   "link": "https://www.lemonde.fr/politique/article/2026/12/22/dette-la-france-devrait-emprunter-un-montant-record-de-340-milliards-d-euros-en-2027-selon-l-agence-france-tresor_6824542_823448.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-22T17:59+01:00",
+   "themes": [
+    "Budget & souverains"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-22T21:27+01:00"
+  },
+  {
+   "id": "c2d950b79f73",
+   "title": "Chez Stellantis, l’usine Citroën de Rennes sera encore arrêtée pendant un mois en février 2027",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/22/a-stellantis-l-usine-citroen-de-rennes-sera-encore-arretee-pendant-un-mois-en-fevrier-2027_6824538_3234.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-22T17:34+01:00",
+   "themes": [
+    "Emploi & croissance"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-22T21:27+01:00"
+  },
+  {
+   "id": "83d749002faa",
+   "title": "Pourquoi Safran mise plus d’un demi-milliard d’euros pour s’offrir un acteur américain de la défense",
+   "link": "https://www.latribune.fr/article/defense-aerospatiale/aeronautique-defense/18286067964531/pourquoi-safran-mise-plus-d-un-demi-milliard-d-euros-pour-s-offrir-un-acteur-americain-de-la-defense",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-22T17:08+01:00",
+   "themes": [
+    "Banque centrale"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-22T21:27+01:00"
+  },
+  {
+   "id": "9cda721a3e62",
+   "title": "La prolongation des soldes d’hiver par le gouvernement divise les professionnels du commerce",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/22/la-prolongation-des-soldes-d-hiver-par-le-gouvernement-divise-les-professionnels-du-commerce_6824530_3234.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-22T16:42+01:00",
+   "themes": [
+    "Risque & crédit"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-22T21:27+01:00"
+  },
+  {
+   "id": "0cbdad1a32a6",
+   "title": "Hermes International : Une fin d&#039;année 2026 «torride»… Jefferies table sur un quatrième trimestre ultra-terne pour le luxe et voit la croissance d&#039;Hermès tomber à seulement 1,6%",
+   "link": "https://www.tradingsat.com/hermes-intl-FR0000052292/actualites/hermes-intl-une-fin-d-annee-2026-torride-jefferies-table-sur-un-quatrieme-trimestre-ultra-terne-pour-le-luxe-et-voit-la-croissance-d-hermes-tomber-a-seulement-16-1176152.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-22T16:17+01:00",
+   "themes": [
+    "Emploi & croissance"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-22T21:27+01:00"
+  },
+  {
+   "id": "28544cb56eb5",
+   "title": "BOA CONCEPT : Jusqu’à 1.200 cartons traités par heure… Samsonite automatise sa logistique européenne avec BOA Concept, dont le titre bondit en Bourse",
+   "link": "https://www.tradingsat.com/boa-concept-FR0011365907/actualites/boa-concept-jusqua-1200-cartons-traites-par-heure-samsonite-automatise-sa-logistique-europeenne-avec-boa-concept-dont-le-titre-bondit-en-bourse-1176147.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-22T15:34+01:00",
+   "themes": [
+    "Marchés",
+    "Budget & souverains"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-22T21:27+01:00"
   },
   {
    "id": "389c9d3140bb",
@@ -914,46 +1042,162 @@
    "first_seen": "2026-12-21T08:43+01:00"
   },
   {
-   "id": "98d8598de134",
-   "title": "Ce que coûtent et rapportent les trottoirs et les rues de Paris, qui les finance et comment : un casse-tête exposé au grand jour",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/20/ce-que-coutent-et-rapportent-les-trottoirs-et-les-rues-de-paris-qui-les-financent-et-comment-un-casse-tete-expose-au-grand-jour_6823777_3234.html",
-   "source": "Le Monde – économie",
+   "id": "adce759a6afc",
+   "title": "Moderna is this year’s top stock. Here’s what next for its personalized cancer vaccine.",
+   "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
+   "source": "MarketWatch",
    "reliability": 2,
-   "published": "2026-12-20T18:30+01:00",
-   "themes": [
-    "Budget & souverains"
-   ],
+   "published": "2026-12-22T21:19+01:00",
+   "themes": [],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-20T22:38+01:00"
+   "score": 1,
+   "first_seen": "2026-12-22T21:27+01:00"
   },
   {
-   "id": "7318b0298078",
-   "title": "Crise du logement : « La médiocrité architecturale est le fruit d’un système où chacun se défausse sur l’autre »",
-   "link": "https://www.lemonde.fr/idees/article/2026/12/20/crise-du-logement-la-mediocrite-architecturale-est-le-fruit-d-un-systeme-ou-chacun-se-defausse-sur-l-autre_6823760_3232.html",
-   "source": "Le Monde – économie",
+   "id": "fcc21ad306ef",
+   "title": "Social Security could run out of money sooner than expected. Here’s how much your monthly check could get cut.",
+   "link": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories",
+   "source": "MarketWatch",
    "reliability": 2,
-   "published": "2026-12-20T16:30+01:00",
-   "themes": [
-    "Risque & crédit"
-   ],
+   "published": "2026-12-22T20:13+01:00",
+   "themes": [],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-20T18:25+01:00"
+   "score": 1,
+   "first_seen": "2026-12-22T21:27+01:00"
   },
   {
-   "id": "5ccc8166324f",
-   "title": "« L'impact ne se limite pas à la boutique pillée ou cassée » : les commerçants ont vu leur chiffre d'affaires chuter de 40 % par rapport à Noël 2025",
-   "link": "https://www.latribune.fr/article/economie/15864514402879/limpact-ne-se-limite-pas-a-la-boutique-pillee-ou-cassee-les-commercants-ont-vu-leur-chiffre-daffaires-chuter-de-40-par-rapport-a-noel-2025",
+   "id": "ffe4f22d772e",
+   "title": "What ‘Trump accounts’ can teach children about investing",
+   "link": "https://www.marketwatch.com/story/what-trump-accounts-can-teach-children-about-investing-095cbbce?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-22T19:05+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-22T21:27+01:00"
+  },
+  {
+   "id": "5a3109aafd31",
+   "title": "Les Etats-Unis durcissent le contrôle des exportations des puces électroniques pour freiner la Chine dans la course à l’IA",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-durcissent-le-controle-des-exportations-des-puces-electroniques-pour-freiner-la-chine-dans-la-course-a-l-intelligence-artificielle_6824549_3234.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-22T18:38+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-22T21:27+01:00"
+  },
+  {
+   "id": "38332e671a99",
+   "title": "Scams are still big business: How to prevent fraud and put a wall around your assets",
+   "link": "https://www.marketwatch.com/story/scams-are-still-big-business-how-to-prevent-fraud-and-put-a-wall-around-your-assets-c70cafbb?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-22T18:02+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-22T21:27+01:00"
+  },
+  {
+   "id": "8e97b47b3264",
+   "title": "Super livrets : Comment décrocher des taux qui battent le livret A ?",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/dimanche-eco/2930728999294514/super-livrets-comment-decrocher-des-taux-qui-battent-le-livret-a",
    "source": "La Tribune",
    "reliability": 1,
-   "published": "2026-12-20T15:33+01:00",
-   "themes": [
-    "Banque centrale"
-   ],
+   "published": "2026-12-22T18:00+01:00",
+   "themes": [],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-20T18:25+01:00"
+   "score": 1,
+   "first_seen": "2026-12-22T21:27+01:00"
+  },
+  {
+   "id": "1e86af936766",
+   "title": "CAC 40 : Alors que les semi-conducteurs ont flanché, le CAC 40 poursuit sa remontée vers les 8.300 points",
+   "link": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-alors-que-les-semi-conducteurs-ont-flanche-le-cac-40-poursuit-sa-remontee-vers-les-8300-points-1176161.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-22T17:45+01:00",
+   "themes": [],
+   "assets": [
+    "cac 40"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-22T21:27+01:00"
+  },
+  {
+   "id": "622ff83ba647",
+   "title": "Christmas squishy gift warning after 1.3m toys barred in UK over health risks",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/22/christmas-squishy-gift-warning-toys-health-risks-uk",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-22T17:42+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-22T21:27+01:00"
+  },
+  {
+   "id": "21f87e591704",
+   "title": "Face à la vague de l’IA, l'allemand SAP veut mettre la main sur Pigment, pépite de la French Tech",
+   "link": "https://www.latribune.fr/article/tech/38420544897915/face-a-la-vague-de-l-ia-lallemand-sap-veut-mettre-la-main-sur-pigment-pepite-de-la-french-tech",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-22T17:41+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-22T21:27+01:00"
+  },
+  {
+   "id": "06dd0745c65b",
+   "title": "Cybersecurity is turning into the next big AI trade after an ‘unprecedented’ wave of attacks",
+   "link": "https://www.marketwatch.com/story/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks-529e807c?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-22T17:40+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-22T21:27+01:00"
+  },
+  {
+   "id": "d609bf0c7dcd",
+   "title": "« Les Nouvelles Mésaventures de Cliff Booth », « Le Procès », « I play Rocky » : Notre sélection de films à voir cette semaine",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/culture-lifestyle/cinema-ecrans/40283871899665/les-nouvelles-mesaventures-de-cliff-booth-le-proces-i-play-rocky-notre-selection-de-films-a-voir-cette-semaine",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-22T17:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-22T21:27+01:00"
+  },
+  {
+   "id": "c43c91eb0c5a",
+   "title": "Dans les data centers d’OVHcloud, la grève pour les salaires et de meilleures conditions de travail se prolonge",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/22/dans-les-data-centers-d-ovhcloud-la-greve-pour-les-salaires-s-etend-a-la-contestation-des-conditions-de-travail-degradees_6824522_3234.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-22T16:25+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-22T21:27+01:00"
+  },
+  {
+   "id": "0bdb0f6270f8",
+   "title": "Festive 1p supermarket veg sale causes farmer fury",
+   "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-22T16:02+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-22T21:27+01:00"
   },
   {
    "id": "11d9c391d803",
@@ -1026,6 +1270,18 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-22T15:03+01:00"
+  },
+  {
+   "id": "acec65512da5",
+   "title": "Shareholders have a chance to prevent the next Nvidia-style scandal",
+   "link": "https://www.ft.com/content/b928b896-15cd-481e-b0c7-b13ecb2e5e30?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-12-22T14:18+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-22T21:27+01:00"
   },
   {
    "id": "ad9e2d65b028",
@@ -2341,178 +2597,6 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-21T16:23+01:00"
-  },
-  {
-   "id": "4a76022e19c3",
-   "title": "'Dunesday' helps smash US box office record with $465m weekend",
-   "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-20T21:05+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-21T08:43+01:00"
-  },
-  {
-   "id": "2196ada78147",
-   "title": "Fears England’s ‘world-first’ plan to force retailers to sell healthier food could be scrapped",
-   "link": "https://www.theguardian.com/society/2026/dec/20/fears-plan-force-retailers-sell-healthier-food-england-faces-axe",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-20T20:24+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-21T08:43+01:00"
-  },
-  {
-   "id": "46f8e58e3a0c",
-   "title": "Andy Burnham’s 10-year plan offers vision and hope | Letters",
-   "link": "https://www.theguardian.com/politics/2026/dec/20/andy-burnhams-10-year-plan-offers-vision-and-hope",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-20T18:49+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-22T08:43+01:00"
-  },
-  {
-   "id": "e562da7b6383",
-   "title": "La circulation du RER B restera « fortement perturbée » dans les prochains jours après un incendie à Massy-Palaiseau",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/20/la-circulation-du-rer-b-restera-fortement-perturbee-dans-les-prochains-jours-apres-un-incendie-a-massy-palaiseau_6823776_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-20T18:25+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-20T22:38+01:00"
-  },
-  {
-   "id": "6c0823da7cee",
-   "title": "Liban, Cisjordanie, Eisenkot… Que faut-il retenir des annonces de Jean-Noël Barrot en Israël ?",
-   "link": "https://www.latribune.fr/article/economie/international/15966745841822/liban-cisjordanie-eisenkot-que-faut-il-retenir-des-annonces-de-jean-noel-barrot-en-israel",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-20T18:18+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-20T18:25+01:00"
-  },
-  {
-   "id": "b5613691af47",
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-20T18:05+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-20T18:25+01:00"
-  },
-  {
-   "id": "8b634f6b4649",
-   "title": "A 175 ans, la maison Bouvet Ladubay continue de buller",
-   "link": "https://www.lemonde.fr/m-styles/article/2026/12/20/a-175-ans-la-maison-bouvet-ladubay-continue-de-buller_6823769_4497319.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-20T18:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-20T18:25+01:00"
-  },
-  {
-   "id": "76bb06081a47",
-   "title": "« Notre présence est plus importante que jamais  » : au Liban, Macron au chevet de la Finul",
-   "link": "https://www.latribune.fr/article/la-tribune-dimanche/dans-le-monde/46454165130854/notre-presence-est-plus-importante-que-jamais-au-liban-macron-au-chevet-de-la-finul",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-20T18:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-20T18:25+01:00"
-  },
-  {
-   "id": "f7441a4e3642",
-   "title": "Le Sénat américain adopte des restrictions d'exportations de puces, après le scandale Nvidia",
-   "link": "https://www.latribune.fr/article/tech/2670835532766/le-senat-americain-adopte-des-restrictions-dexportations-de-puces-apres-le-scandale-nvidia",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-20T17:23+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-20T18:25+01:00"
-  },
-  {
-   "id": "ab3e3feac409",
-   "title": "« On a un sentiment de colère face à l’omerta de l’institution » : Le cauchemar sans fin du périscolaire parisien",
-   "link": "https://www.latribune.fr/article/la-tribune-dimanche/societe/37254191373874/on-a-un-sentiment-de-colere-face-a-l-omerta-de-l-institution-le-cauchemar-sans-fin-du-periscolaire-parisien",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-20T17:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-20T18:25+01:00"
-  },
-  {
-   "id": "fc185133a6ce",
-   "title": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
-   "link": "https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-20T16:33+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-20T18:25+01:00"
-  },
-  {
-   "id": "7b0be9239f34",
-   "title": "L'Iran va de nouveau fermer ses administrations pour économiser l'énergie",
-   "link": "https://www.latribune.fr/article/entreprises-finance/energie-environnement/49699254434003/liran-va-de-nouveau-fermer-ses-administrations-pour-economiser-lenergie",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-20T16:15+01:00",
-   "themes": [],
-   "assets": [
-    "gaz"
-   ],
-   "score": 1,
-   "first_seen": "2026-12-20T18:25+01:00"
-  },
-  {
-   "id": "c6550a3729ec",
-   "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
-   "link": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-20T16:01+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-20T18:25+01:00"
-  },
-  {
-   "id": "1fcec399f2bf",
-   "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
-   "link": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-20T15:59+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-20T18:25+01:00"
   }
  ],
  "errors": {},
