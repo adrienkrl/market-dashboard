@@ -1,6 +1,6 @@
 {
- "refreshed_at": "2026-12-22T08:43+01:00",
- "updated_at": "2026-12-22T21:27+01:00",
+ "refreshed_at": "2026-12-23T08:43+01:00",
+ "updated_at": "2026-12-23T08:43+01:00",
  "events": [
   {
    "id": "us_retail-2026-12-16",
@@ -210,6 +210,32 @@
    "url": "https://www.treasurydirect.gov/auctions/upcoming/",
    "previous": 4.708,
    "previous_date": "2026-11-25"
+  },
+  {
+   "id": "ea_hicp_flash-2027-01-06",
+   "kind": "macro",
+   "label": "HICP zone euro – estimation flash",
+   "stars": 3,
+   "date": "2027-01-06",
+   "time_paris": "2027-01-06T11:00+01:00",
+   "series": "ea_hicp",
+   "series2": "ea_core",
+   "source": "Eurostat – calendrier de diffusion",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+   "values": {
+    "ea_hicp": {
+     "label": "HICP zone euro (a/a)",
+     "unit": "%",
+     "previous": 3.7,
+     "previous_period": "2026-11-01"
+    },
+    "ea_core": {
+     "label": "HICP core zone euro (a/a)",
+     "unit": "%",
+     "previous": 2.4,
+     "previous_period": "2026-11-01"
+    }
+   }
   }
  ],
  "warnings": [],
