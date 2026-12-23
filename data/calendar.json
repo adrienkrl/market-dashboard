@@ -1,6 +1,6 @@
 {
  "refreshed_at": "2026-12-23T08:43+01:00",
- "updated_at": "2026-12-23T08:43+01:00",
+ "updated_at": "2026-12-23T14:50+01:00",
  "events": [
   {
    "id": "us_retail-2026-12-16",
@@ -123,7 +123,10 @@
      "label": "PCE core US (a/a)",
      "unit": "%",
      "previous": 3.26,
-     "previous_period": "2026-10-01"
+     "previous_period": "2026-10-01",
+     "actual": 3.41,
+     "period": "2026-11-01",
+     "surprise_vs_prev": 0.15
     }
    }
   },
