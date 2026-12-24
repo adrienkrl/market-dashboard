@@ -1,6 +1,6 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-12-24T08:43+01:00",
+"genere_le": "2026-12-24T14:55+01:00",
 "date": "2026-12-24",
 "jour": "jeudi",
 "drapeaux": {
@@ -13,7 +13,7 @@
 "id": "fed_upper",
 "groupe": "policy",
 "libelle": "Fed funds – borne haute",
-"date": "2026-12-23",
+"date": "2026-12-24",
 "valeur": "4,00 – 4,25 %",
 "var_1j": "+0 pb",
 "var_1sem": "+0 pb",
@@ -35,7 +35,7 @@
 "id": "boe_bank",
 "groupe": "policy",
 "libelle": "BoE – Bank Rate",
-"date": "2026-12-22",
+"date": "2026-12-23",
 "valeur": "4,00 %",
 "var_1j": "+0 pb",
 "var_1sem": "+0 pb",
@@ -68,12 +68,12 @@
 "id": "sofr",
 "groupe": "short",
 "libelle": "SOFR",
-"date": "2026-12-22",
-"valeur": "4,17 %",
-"var_1j": "+0 pb",
-"var_1sem": "-3 pb",
-"var_ytd": "+30 pb",
-"var_mois": "+14 pb"
+"date": "2026-12-23",
+"valeur": "4,19 %",
+"var_1j": "+2 pb",
+"var_1sem": "+1 pb",
+"var_ytd": "+32 pb",
+"var_mois": "+16 pb"
 },
 {
 "id": "euribor3m",
@@ -258,33 +258,33 @@
 "groupe": "fx",
 "libelle": "EUR/USD",
 "date": "2026-12-24",
-"valeur": "1,0690",
-"var_1j": "-0,13 %",
-"var_1sem": "+0,17 %",
-"var_ytd": "-9,00 %",
-"var_mois": "-2,23 %"
+"valeur": "1,0702",
+"var_1j": "-0,01 %",
+"var_1sem": "+0,28 %",
+"var_ytd": "-8,90 %",
+"var_mois": "-2,11 %"
 },
 {
 "id": "usdjpy",
 "groupe": "fx",
 "libelle": "USD/JPY",
 "date": "2026-12-24",
-"valeur": "161,91",
-"var_1j": "+0,19 %",
-"var_1sem": "-0,14 %",
-"var_ytd": "+3,52 %",
-"var_mois": "+1,47 %"
+"valeur": "161,96",
+"var_1j": "+0,22 %",
+"var_1sem": "-0,11 %",
+"var_ytd": "+3,55 %",
+"var_mois": "+1,50 %"
 },
 {
 "id": "gbpusd",
 "groupe": "fx",
 "libelle": "GBP/USD",
 "date": "2026-12-24",
-"valeur": "1,2769",
-"var_1j": "-0,22 %",
-"var_1sem": "+0,07 %",
-"var_ytd": "-5,18 %",
-"var_mois": "-2,50 %"
+"valeur": "1,2783",
+"var_1j": "-0,11 %",
+"var_1sem": "+0,18 %",
+"var_ytd": "-5,08 %",
+"var_mois": "-2,39 %"
 },
 {
 "id": "eurgbp",
@@ -292,43 +292,43 @@
 "libelle": "EUR/GBP",
 "date": "2026-12-24",
 "valeur": "0,8369",
-"var_1j": "+0,07 %",
-"var_1sem": "+0,07 %",
+"var_1j": "+0,08 %",
+"var_1sem": "+0,08 %",
 "var_ytd": "-4,05 %",
-"var_mois": "+0,25 %"
+"var_mois": "+0,26 %"
 },
 {
 "id": "usdchf",
 "groupe": "fx",
 "libelle": "USD/CHF",
 "date": "2026-12-24",
-"valeur": "0,8648",
-"var_1j": "-0,01 %",
-"var_1sem": "-0,90 %",
-"var_ytd": "+9,23 %",
-"var_mois": "+3,37 %"
+"valeur": "0,8640",
+"var_1j": "-0,10 %",
+"var_1sem": "-0,99 %",
+"var_ytd": "+9,13 %",
+"var_mois": "+3,28 %"
 },
 {
 "id": "usdcny",
 "groupe": "fx",
 "libelle": "USD/CNY",
 "date": "2026-12-24",
-"valeur": "6,6806",
-"var_1j": "-0,37 %",
-"var_1sem": "-0,45 %",
-"var_ytd": "-4,51 %",
-"var_mois": "+0,25 %"
+"valeur": "6,6684",
+"var_1j": "-0,55 %",
+"var_1sem": "-0,63 %",
+"var_ytd": "-4,68 %",
+"var_mois": "+0,07 %"
 },
 {
 "id": "dxy",
 "groupe": "fx",
 "libelle": "Dollar Index (DXY)",
 "date": "2026-12-24",
-"valeur": "106,24",
-"var_1j": "-0,12 %",
-"var_1sem": "+0,18 %",
-"var_ytd": "+8,10 %",
-"var_mois": "+1,77 %"
+"valeur": "106,17",
+"var_1j": "-0,19 %",
+"var_1sem": "+0,11 %",
+"var_ytd": "+8,03 %",
+"var_mois": "+1,71 %"
 },
 {
 "id": "spx",
@@ -356,10 +356,10 @@
 "id": "sx5e",
 "groupe": "equity",
 "libelle": "Euro Stoxx 50",
-"date": "2026-12-23",
+"date": "2026-12-24",
 "valeur": "6 241,50",
-"var_1j": "+1,11 %",
-"var_1sem": "+4,92 %",
+"var_1j": "+0,00 %",
+"var_1sem": "+3,14 %",
 "var_ytd": "+7,68 %",
 "var_mois": "+2,45 %"
 },
@@ -367,12 +367,12 @@
 "id": "cac",
 "groupe": "equity",
 "libelle": "CAC 40",
-"date": "2026-12-23",
-"valeur": "8 355,68",
-"var_1j": "+1,07 %",
-"var_1sem": "+4,28 %",
-"var_ytd": "+2,53 %",
-"var_mois": "+2,52 %"
+"date": "2026-12-24",
+"valeur": "8 382,20",
+"var_1j": "+0,32 %",
+"var_1sem": "+3,81 %",
+"var_ytd": "+2,86 %",
+"var_mois": "+2,85 %"
 },
 {
 "id": "dax",
@@ -389,12 +389,12 @@
 "id": "ftse",
 "groupe": "equity",
 "libelle": "FTSE 100",
-"date": "2026-12-23",
-"valeur": "10 907,40",
-"var_1j": "+0,97 %",
-"var_1sem": "+3,91 %",
-"var_ytd": "+9,83 %",
-"var_mois": "+1,98 %"
+"date": "2026-12-24",
+"valeur": "10 946,30",
+"var_1j": "+0,36 %",
+"var_1sem": "+3,30 %",
+"var_ytd": "+10,22 %",
+"var_mois": "+2,35 %"
 },
 {
 "id": "nikkei",
@@ -433,12 +433,12 @@
 "id": "vix",
 "groupe": "vol",
 "libelle": "VIX",
-"date": "2026-12-23",
-"valeur": "15,68",
-"var_1j": "-9,63 %",
-"var_1sem": "-34,03 %",
-"var_ytd": "+4,88 %",
-"var_mois": "-28,60 %"
+"date": "2026-12-24",
+"valeur": "15,43",
+"var_1j": "-1,59 %",
+"var_1sem": "-24,29 %",
+"var_ytd": "+3,21 %",
+"var_mois": "-29,74 %"
 },
 {
 "id": "move",
@@ -483,77 +483,77 @@
 "groupe": "commo",
 "libelle": "Brent ($/b)",
 "date": "2026-12-24",
-"valeur": "87,81",
-"var_1j": "-3,13 %",
-"var_1sem": "-2,06 %",
-"var_ytd": "+44,31 %",
-"var_mois": "-8,21 %"
+"valeur": "87,75",
+"var_1j": "-3,20 %",
+"var_1sem": "-2,13 %",
+"var_ytd": "+44,21 %",
+"var_mois": "-8,27 %"
 },
 {
 "id": "wti",
 "groupe": "commo",
 "libelle": "WTI ($/b)",
 "date": "2026-12-24",
-"valeur": "80,84",
-"var_1j": "-0,55 %",
-"var_1sem": "-0,82 %",
-"var_ytd": "+40,79 %",
-"var_mois": "-1,89 %"
+"valeur": "80,57",
+"var_1j": "-0,89 %",
+"var_1sem": "-1,15 %",
+"var_ytd": "+40,32 %",
+"var_mois": "-2,22 %"
 },
 {
 "id": "ttf",
 "groupe": "commo",
 "libelle": "Gaz TTF (€/MWh)",
-"date": "2026-12-23",
-"valeur": "66,51",
-"var_1j": "-5,12 %",
-"var_1sem": "-0,74 %",
-"var_ytd": "+136,16 %",
-"var_mois": "-22,52 %"
+"date": "2026-12-24",
+"valeur": "63,82",
+"var_1j": "-4,04 %",
+"var_1sem": "-8,56 %",
+"var_ytd": "+126,63 %",
+"var_mois": "-25,64 %"
 },
 {
 "id": "gold",
 "groupe": "commo",
 "libelle": "Or ($/oz)",
 "date": "2026-12-24",
-"valeur": "3 668,8",
-"var_1j": "+1,39 %",
-"var_1sem": "-1,76 %",
-"var_ytd": "-15,49 %",
-"var_mois": "+0,08 %"
+"valeur": "3 661,5",
+"var_1j": "+1,19 %",
+"var_1sem": "-1,96 %",
+"var_ytd": "-15,66 %",
+"var_mois": "-0,12 %"
 },
 {
 "id": "silver",
 "groupe": "commo",
 "libelle": "Argent ($/oz)",
 "date": "2026-12-24",
-"valeur": "42,68",
-"var_1j": "+2,94 %",
-"var_1sem": "-1,48 %",
-"var_ytd": "-39,15 %",
-"var_mois": "-0,55 %"
+"valeur": "42,91",
+"var_1j": "+3,48 %",
+"var_1sem": "-0,96 %",
+"var_ytd": "-38,82 %",
+"var_mois": "-0,03 %"
 },
 {
 "id": "copper",
 "groupe": "commo",
 "libelle": "Cuivre ($/lb)",
 "date": "2026-12-24",
-"valeur": "5,519",
-"var_1j": "+2,01 %",
-"var_1sem": "+2,00 %",
-"var_ytd": "-1,96 %",
-"var_mois": "+1,05 %"
+"valeur": "5,532",
+"var_1j": "+2,24 %",
+"var_1sem": "+2,23 %",
+"var_ytd": "-1,74 %",
+"var_mois": "+1,28 %"
 },
 {
 "id": "btc",
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
 "date": "2026-12-24",
-"valeur": "47 779",
-"var_1j": "+1,66 %",
-"var_1sem": "+6,71 %",
-"var_ytd": "-45,40 %",
-"var_mois": "-19,75 %"
+"valeur": "48 602",
+"var_1j": "+3,41 %",
+"var_1sem": "+8,55 %",
+"var_ytd": "-44,46 %",
+"var_mois": "-18,37 %"
 },
 {
 "id": "us_cpi",
@@ -818,18 +818,6 @@
 "heure": "2026-12-22T17:20+01:00"
 },
 {
-"id": "cc7ea3631d6b",
-"titre": "Japanese Government Bonds Held by the Bank of Japan",
-"source": "Banque du Japon",
-"lien": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
-"note": 4,
-"themes": [
-"Banque centrale",
-"Budget & souverains"
-],
-"heure": "2026-12-22T09:00+01:00"
-},
-{
 "id": "b0ba272e5b1a",
 "titre": "Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
 "source": "Banque du Japon",
@@ -852,38 +840,44 @@
 "heure": "2026-12-23T00:50+01:00"
 },
 {
-"id": "10d1e125a170",
-"titre": "UK borrows less than expected in November as debt interest rates fall",
-"source": "The Guardian – business",
-"lien": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
-"note": 3,
-"themes": [
-"Banque centrale",
-"Budget & souverains"
-],
-"heure": "2026-12-22T12:53+01:00"
-},
-{
-"id": "c978cb5cbb85",
-"titre": "Bank of England statement: Persia International Bank Plc",
-"source": "Bank of England",
-"lien": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
-"note": 3,
-"themes": [
-"Banque centrale"
-],
-"heure": "2026-12-22T10:10+01:00"
-},
-{
-"id": "5b63c72a4d06",
-"titre": "US-China trade truce drives Santa stock market rally higher; Imperial Brands ‘minded to recommend’ £30bn takeover offer – business live",
-"source": "The Guardian – business",
-"lien": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
+"id": "fef586195b30",
+"titre": "Le bad buzz des marchés de Noël : « Dans le prix de la tartiflette, il y a un bout de la féerie »",
+"source": "Le Monde – économie",
+"lien": "https://www.lemonde.fr/economie/article/2026/12/24/le-bad-buzz-des-marches-de-noel-dans-le-prix-de-la-tartiflette-il-y-a-un-bout-de-la-feerie_6825092_3234.html",
 "note": 2,
 "themes": [
 "Marchés"
 ],
-"heure": "2026-12-24T08:30+01:00"
+"heure": "2026-12-24T14:46+01:00"
+},
+{
+"id": "8017b1d6586c",
+"titre": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+"source": "MarketWatch",
+"lien": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+"note": 2,
+"themes": [
+"Marchés"
+],
+"heure": "2026-12-24T14:15+01:00"
+},
+{
+"id": "d7fd03b18ee5",
+"titre": "Trump administration to scrap rules around preventing methane emissions",
+"source": "The Guardian – business",
+"lien": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
+"note": 2,
+"themes": [],
+"heure": "2026-12-24T14:00+01:00"
+},
+{
+"id": "acb23f855a43",
+"titre": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+"source": "BBC Business",
+"lien": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+"note": 2,
+"themes": [],
+"heure": "2026-12-24T12:59+01:00"
 }
 ],
 "wraps_du_mois": [
@@ -898,5 +892,5 @@
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "c2650c4a4ceaa9aa"
+"empreinte": "9ff0044d0f8bf35a"
 }
