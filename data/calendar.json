@@ -1,19 +1,7 @@
 {
- "refreshed_at": "2026-12-23T08:43+01:00",
- "updated_at": "2026-12-23T20:58+01:00",
+ "refreshed_at": "2026-12-24T08:43+01:00",
+ "updated_at": "2026-12-24T08:43+01:00",
  "events": [
-  {
-   "id": "us_retail-2026-12-16",
-   "kind": "macro",
-   "label": "Ventes au détail US",
-   "stars": 2,
-   "date": "2026-12-16",
-   "time_paris": "2026-12-16T14:30+01:00",
-   "series": null,
-   "series2": null,
-   "source": "FRED – calendrier des publications",
-   "url": "https://fred.stlouisfed.org/release?rid=9"
-  },
   {
    "id": "ea_hicp_final-2026-12-17",
    "kind": "macro",
@@ -178,8 +166,8 @@
    "label": "Adjudication Trésor US – 2-Year Note",
    "stars": 1,
    "date": "2026-12-28",
-   "time_paris": "2026-12-28T19:00+01:00",
-   "note": null,
+   "time_paris": "2026-12-28T17:30+01:00",
+   "note": "Montant offert : 69 Md$",
    "source": "TreasuryDirect",
    "url": "https://www.treasurydirect.gov/auctions/upcoming/",
    "previous": 4.7,
@@ -195,7 +183,7 @@
    "stars": 1,
    "date": "2026-12-28",
    "time_paris": "2026-12-28T19:00+01:00",
-   "note": null,
+   "note": "Montant offert : 70 Md$",
    "source": "TreasuryDirect",
    "url": "https://www.treasurydirect.gov/auctions/upcoming/",
    "previous": 4.719,
@@ -211,7 +199,7 @@
    "stars": 1,
    "date": "2026-12-29",
    "time_paris": "2026-12-29T19:00+01:00",
-   "note": null,
+   "note": "Montant offert : 44 Md$",
    "source": "TreasuryDirect",
    "url": "https://www.treasurydirect.gov/auctions/upcoming/",
    "previous": 4.708,
@@ -240,6 +228,26 @@
      "unit": "%",
      "previous": 2.4,
      "previous_period": "2026-11-01"
+    }
+   }
+  },
+  {
+   "id": "ea_unemp-2027-01-07",
+   "kind": "macro",
+   "label": "Chômage zone euro",
+   "stars": 1,
+   "date": "2027-01-07",
+   "time_paris": "2027-01-07T11:00+01:00",
+   "series": "ea_unemp",
+   "series2": null,
+   "source": "Eurostat – calendrier de diffusion",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+   "values": {
+    "ea_unemp": {
+     "label": "Chômage zone euro",
+     "unit": "%",
+     "previous": 6.6,
+     "previous_period": "2026-10-01"
     }
    }
   }
