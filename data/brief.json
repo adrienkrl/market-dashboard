@@ -1,6 +1,6 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-12-24T14:55+01:00",
+"genere_le": "2026-12-24T21:01+01:00",
 "date": "2026-12-24",
 "jour": "jeudi",
 "drapeaux": {
@@ -258,110 +258,110 @@
 "groupe": "fx",
 "libelle": "EUR/USD",
 "date": "2026-12-24",
-"valeur": "1,0702",
-"var_1j": "-0,01 %",
-"var_1sem": "+0,28 %",
-"var_ytd": "-8,90 %",
-"var_mois": "-2,11 %"
+"valeur": "1,0710",
+"var_1j": "+0,07 %",
+"var_1sem": "+0,36 %",
+"var_ytd": "-8,83 %",
+"var_mois": "-2,04 %"
 },
 {
 "id": "usdjpy",
 "groupe": "fx",
 "libelle": "USD/JPY",
 "date": "2026-12-24",
-"valeur": "161,96",
-"var_1j": "+0,22 %",
-"var_1sem": "-0,11 %",
-"var_ytd": "+3,55 %",
-"var_mois": "+1,50 %"
+"valeur": "161,93",
+"var_1j": "+0,20 %",
+"var_1sem": "-0,13 %",
+"var_ytd": "+3,53 %",
+"var_mois": "+1,48 %"
 },
 {
 "id": "gbpusd",
 "groupe": "fx",
 "libelle": "GBP/USD",
 "date": "2026-12-24",
-"valeur": "1,2783",
-"var_1j": "-0,11 %",
-"var_1sem": "+0,18 %",
-"var_ytd": "-5,08 %",
-"var_mois": "-2,39 %"
+"valeur": "1,2796",
+"var_1j": "-0,02 %",
+"var_1sem": "+0,28 %",
+"var_ytd": "-4,99 %",
+"var_mois": "-2,30 %"
 },
 {
 "id": "eurgbp",
 "groupe": "fx",
 "libelle": "EUR/GBP",
 "date": "2026-12-24",
-"valeur": "0,8369",
-"var_1j": "+0,08 %",
-"var_1sem": "+0,08 %",
-"var_ytd": "-4,05 %",
-"var_mois": "+0,26 %"
+"valeur": "0,8367",
+"var_1j": "+0,04 %",
+"var_1sem": "+0,05 %",
+"var_ytd": "-4,08 %",
+"var_mois": "+0,23 %"
 },
 {
 "id": "usdchf",
 "groupe": "fx",
 "libelle": "USD/CHF",
 "date": "2026-12-24",
-"valeur": "0,8640",
-"var_1j": "-0,10 %",
-"var_1sem": "-0,99 %",
-"var_ytd": "+9,13 %",
-"var_mois": "+3,28 %"
+"valeur": "0,8624",
+"var_1j": "-0,28 %",
+"var_1sem": "-1,17 %",
+"var_ytd": "+8,93 %",
+"var_mois": "+3,09 %"
 },
 {
 "id": "usdcny",
 "groupe": "fx",
 "libelle": "USD/CNY",
 "date": "2026-12-24",
-"valeur": "6,6684",
-"var_1j": "-0,55 %",
-"var_1sem": "-0,63 %",
-"var_ytd": "-4,68 %",
-"var_mois": "+0,07 %"
+"valeur": "6,6693",
+"var_1j": "-0,54 %",
+"var_1sem": "-0,62 %",
+"var_ytd": "-4,67 %",
+"var_mois": "+0,08 %"
 },
 {
 "id": "dxy",
 "groupe": "fx",
 "libelle": "Dollar Index (DXY)",
 "date": "2026-12-24",
-"valeur": "106,17",
-"var_1j": "-0,19 %",
-"var_1sem": "+0,11 %",
-"var_ytd": "+8,03 %",
-"var_mois": "+1,71 %"
+"valeur": "106,06",
+"var_1j": "-0,29 %",
+"var_1sem": "+0,01 %",
+"var_ytd": "+7,92 %",
+"var_mois": "+1,60 %"
 },
 {
 "id": "spx",
 "groupe": "equity",
 "libelle": "S&P 500",
-"date": "2026-12-23",
-"valeur": "7 378,44",
-"var_1j": "+0,82 %",
-"var_1sem": "+5,80 %",
-"var_ytd": "+7,79 %",
-"var_mois": "+0,46 %"
+"date": "2026-12-24",
+"valeur": "7 430,93",
+"var_1j": "+0,71 %",
+"var_1sem": "+3,26 %",
+"var_ytd": "+8,55 %",
+"var_mois": "+1,17 %"
 },
 {
 "id": "ndx",
 "groupe": "equity",
 "libelle": "Nasdaq 100",
-"date": "2026-12-23",
-"valeur": "27 865,00",
-"var_1j": "+1,22 %",
-"var_1sem": "+6,14 %",
-"var_ytd": "+10,36 %",
-"var_mois": "+2,95 %"
+"date": "2026-12-24",
+"valeur": "28 003,50",
+"var_1j": "+0,50 %",
+"var_1sem": "+2,18 %",
+"var_ytd": "+10,91 %",
+"var_mois": "+3,47 %"
 },
 {
 "id": "sx5e",
 "groupe": "equity",
 "libelle": "Euro Stoxx 50",
 "date": "2026-12-24",
-"valeur": "6 241,50",
-"var_1j": "+0,00 %",
-"var_1sem": "+3,14 %",
-"var_ytd": "+7,68 %",
-"var_mois": "+2,45 %"
+"valeur": "6 257,19",
+"var_1j": "+0,25 %",
+"var_1sem": "+3,40 %",
+"var_ytd": "+7,95 %",
+"var_mois": "+2,71 %"
 },
 {
 "id": "cac",
@@ -390,11 +390,11 @@
 "groupe": "equity",
 "libelle": "FTSE 100",
 "date": "2026-12-24",
-"valeur": "10 946,30",
-"var_1j": "+0,36 %",
-"var_1sem": "+3,30 %",
-"var_ytd": "+10,22 %",
-"var_mois": "+2,35 %"
+"valeur": "10 938,00",
+"var_1j": "+0,28 %",
+"var_1sem": "+3,22 %",
+"var_ytd": "+10,14 %",
+"var_mois": "+2,27 %"
 },
 {
 "id": "nikkei",
@@ -422,83 +422,83 @@
 "id": "em",
 "groupe": "equity",
 "libelle": "MSCI EM (proxy ETF EEM, $)",
-"date": "2026-12-23",
-"valeur": "56,94",
-"var_1j": "+0,44 %",
-"var_1sem": "+1,95 %",
-"var_ytd": "+4,08 %",
-"var_mois": "-4,72 %"
+"date": "2026-12-24",
+"valeur": "57,11",
+"var_1j": "+0,30 %",
+"var_1sem": "-0,73 %",
+"var_ytd": "+4,39 %",
+"var_mois": "-4,43 %"
 },
 {
 "id": "vix",
 "groupe": "vol",
 "libelle": "VIX",
 "date": "2026-12-24",
-"valeur": "15,43",
-"var_1j": "-1,59 %",
-"var_1sem": "-24,29 %",
-"var_ytd": "+3,21 %",
-"var_mois": "-29,74 %"
+"valeur": "14,82",
+"var_1j": "-5,48 %",
+"var_1sem": "-27,28 %",
+"var_ytd": "-0,87 %",
+"var_mois": "-32,51 %"
 },
 {
 "id": "move",
 "groupe": "vol",
 "libelle": "MOVE (vol. taux US)",
-"date": "2026-12-23",
-"valeur": "85,05",
-"var_1j": "-2,12 %",
-"var_1sem": "-1,74 %",
-"var_ytd": "+32,97 %",
-"var_mois": "-9,88 %"
+"date": "2026-12-24",
+"valeur": "82,73",
+"var_1j": "-2,72 %",
+"var_1sem": "-5,81 %",
+"var_ytd": "+29,35 %",
+"var_mois": "-12,33 %"
 },
 {
 "id": "us_ig",
 "groupe": "credit",
 "libelle": "OAS Investment Grade US",
-"date": "2026-12-22",
-"var_1j": "+1 pb",
-"var_1sem": "-6 pb",
-"var_ytd": "+18 pb"
+"date": "2026-12-23",
+"var_1j": "-1 pb",
+"var_1sem": "-7 pb",
+"var_ytd": "+17 pb"
 },
 {
 "id": "us_hy",
 "groupe": "credit",
 "libelle": "OAS High Yield US",
-"date": "2026-12-22",
-"var_1j": "+1 pb",
-"var_1sem": "-33 pb",
-"var_ytd": "+77 pb"
+"date": "2026-12-23",
+"var_1j": "-3 pb",
+"var_1sem": "-34 pb",
+"var_ytd": "+74 pb"
 },
 {
 "id": "eu_hy",
 "groupe": "credit",
 "libelle": "OAS High Yield euro",
-"date": "2026-12-22",
-"var_1j": "-1 pb",
-"var_1sem": "-13 pb",
-"var_ytd": "+84 pb"
+"date": "2026-12-23",
+"var_1j": "-2 pb",
+"var_1sem": "-23 pb",
+"var_ytd": "+82 pb"
 },
 {
 "id": "brent",
 "groupe": "commo",
 "libelle": "Brent ($/b)",
 "date": "2026-12-24",
-"valeur": "87,75",
-"var_1j": "-3,20 %",
-"var_1sem": "-2,13 %",
-"var_ytd": "+44,21 %",
-"var_mois": "-8,27 %"
+"valeur": "88,22",
+"var_1j": "-2,68 %",
+"var_1sem": "-1,61 %",
+"var_ytd": "+44,98 %",
+"var_mois": "-7,78 %"
 },
 {
 "id": "wti",
 "groupe": "commo",
 "libelle": "WTI ($/b)",
 "date": "2026-12-24",
-"valeur": "80,57",
-"var_1j": "-0,89 %",
-"var_1sem": "-1,15 %",
-"var_ytd": "+40,32 %",
-"var_mois": "-2,22 %"
+"valeur": "80,93",
+"var_1j": "-0,44 %",
+"var_1sem": "-0,71 %",
+"var_ytd": "+40,94 %",
+"var_mois": "-1,78 %"
 },
 {
 "id": "ttf",
@@ -516,44 +516,44 @@
 "groupe": "commo",
 "libelle": "Or ($/oz)",
 "date": "2026-12-24",
-"valeur": "3 661,5",
-"var_1j": "+1,19 %",
-"var_1sem": "-1,96 %",
-"var_ytd": "-15,66 %",
-"var_mois": "-0,12 %"
+"valeur": "3 646,7",
+"var_1j": "+0,78 %",
+"var_1sem": "-2,35 %",
+"var_ytd": "-16,00 %",
+"var_mois": "-0,52 %"
 },
 {
 "id": "silver",
 "groupe": "commo",
 "libelle": "Argent ($/oz)",
 "date": "2026-12-24",
-"valeur": "42,91",
-"var_1j": "+3,48 %",
-"var_1sem": "-0,96 %",
-"var_ytd": "-38,82 %",
-"var_mois": "-0,03 %"
+"valeur": "42,75",
+"var_1j": "+3,12 %",
+"var_1sem": "-1,31 %",
+"var_ytd": "-39,04 %",
+"var_mois": "-0,38 %"
 },
 {
 "id": "copper",
 "groupe": "commo",
 "libelle": "Cuivre ($/lb)",
 "date": "2026-12-24",
-"valeur": "5,532",
-"var_1j": "+2,24 %",
-"var_1sem": "+2,23 %",
-"var_ytd": "-1,74 %",
-"var_mois": "+1,28 %"
+"valeur": "5,513",
+"var_1j": "+1,89 %",
+"var_1sem": "+1,88 %",
+"var_ytd": "-2,07 %",
+"var_mois": "+0,94 %"
 },
 {
 "id": "btc",
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
 "date": "2026-12-24",
-"valeur": "48 602",
-"var_1j": "+3,41 %",
-"var_1sem": "+8,55 %",
-"var_ytd": "-44,46 %",
-"var_mois": "-18,37 %"
+"valeur": "48 353",
+"var_1j": "+2,88 %",
+"var_1sem": "+8,00 %",
+"var_ytd": "-44,75 %",
+"var_mois": "-18,78 %"
 },
 {
 "id": "us_cpi",
@@ -806,16 +806,15 @@
 "heure": "2026-12-23T14:36+01:00"
 },
 {
-"id": "229bb195e95c",
-"titre": "Euro set for biggest yearly drop in more than a decade",
-"source": "Financial Times",
-"lien": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1",
-"note": 4,
+"id": "aefae5505dea",
+"titre": "En Suisse, Lugano, la capitale européenne du bitcoin secouée par la crise des cryptomonnaies",
+"source": "Le Monde – économie",
+"lien": "https://www.lemonde.fr/economie/article/2026/12/24/en-suisse-lugano-la-capitale-europeenne-du-bitcoin-secouee-par-la-crise-des-cryptomonnaies_6825095_3234.html",
+"note": 3,
 "themes": [
-"Risque & crédit",
-"Budget & souverains"
+"Risque & crédit"
 ],
-"heure": "2026-12-22T17:20+01:00"
+"heure": "2026-12-24T15:00+01:00"
 },
 {
 "id": "b0ba272e5b1a",
@@ -840,44 +839,46 @@
 "heure": "2026-12-23T00:50+01:00"
 },
 {
-"id": "fef586195b30",
-"titre": "Le bad buzz des marchés de Noël : « Dans le prix de la tartiflette, il y a un bout de la féerie »",
-"source": "Le Monde – économie",
-"lien": "https://www.lemonde.fr/economie/article/2026/12/24/le-bad-buzz-des-marches-de-noel-dans-le-prix-de-la-tartiflette-il-y-a-un-bout-de-la-feerie_6825092_3234.html",
-"note": 2,
-"themes": [
-"Marchés"
-],
-"heure": "2026-12-24T14:46+01:00"
-},
-{
-"id": "8017b1d6586c",
-"titre": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+"id": "a4706cb61cce",
+"titre": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
 "source": "MarketWatch",
-"lien": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+"lien": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
 "note": 2,
 "themes": [
 "Marchés"
 ],
-"heure": "2026-12-24T14:15+01:00"
+"heure": "2026-12-24T20:08+01:00"
 },
 {
-"id": "d7fd03b18ee5",
-"titre": "Trump administration to scrap rules around preventing methane emissions",
-"source": "The Guardian – business",
-"lien": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
+"id": "b6cf2d489b27",
+"titre": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
+"source": "MarketWatch",
+"lien": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories",
 "note": 2,
-"themes": [],
-"heure": "2026-12-24T14:00+01:00"
+"themes": [
+"Inflation"
+],
+"heure": "2026-12-24T18:59+01:00"
 },
 {
-"id": "acb23f855a43",
-"titre": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-"source": "BBC Business",
-"lien": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+"id": "2cdb2b3ca3ad",
+"titre": "New Berkshire buys push its Delta stake above 10%",
+"source": "CNBC – marchés",
+"lien": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
+"note": 2,
+"themes": [
+"Marchés"
+],
+"heure": "2026-12-24T18:34+01:00"
+},
+{
+"id": "40b44e93fd58",
+"titre": "Former BP boss lined up as chair of trading house Mercuria",
+"source": "Financial Times",
+"lien": "https://www.ft.com/content/8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1?syn-25a6b1a6=1",
 "note": 2,
 "themes": [],
-"heure": "2026-12-24T12:59+01:00"
+"heure": "2026-12-24T17:27+01:00"
 }
 ],
 "wraps_du_mois": [
@@ -892,5 +893,5 @@
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "9ff0044d0f8bf35a"
+"empreinte": "ee0aeb356f796ec5"
 }
