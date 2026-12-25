@@ -1,6 +1,6 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-12-25T14:50+01:00",
+"genere_le": "2026-12-25T20:52+01:00",
 "date": "2026-12-25",
 "jour": "vendredi",
 "drapeaux": {
@@ -313,11 +313,11 @@
 "groupe": "fx",
 "libelle": "USD/CNY",
 "date": "2026-12-25",
-"valeur": "6,6703",
-"var_1j": "-0,52 %",
-"var_1sem": "-0,52 %",
-"var_ytd": "-4,66 %",
-"var_mois": "+0,09 %"
+"valeur": "6,6713",
+"var_1j": "-0,51 %",
+"var_1sem": "-0,51 %",
+"var_ytd": "-4,64 %",
+"var_mois": "+0,11 %"
 },
 {
 "id": "dxy",
@@ -549,11 +549,11 @@
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
 "date": "2026-12-25",
-"valeur": "49 648",
-"var_1j": "+0,94 %",
-"var_1sem": "+8,63 %",
-"var_ytd": "-43,26 %",
-"var_mois": "-16,61 %"
+"valeur": "49 455",
+"var_1j": "+0,54 %",
+"var_1sem": "+8,21 %",
+"var_ytd": "-43,49 %",
+"var_mois": "-16,93 %"
 },
 {
 "id": "us_cpi",
@@ -721,6 +721,31 @@
 ],
 "top10_actualites": [
 {
+"id": "4712050cd530",
+"titre": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
+"source": "Financial Times",
+"lien": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
+"note": 5,
+"themes": [
+"Banque centrale",
+"Risque & crédit",
+"Marchés"
+],
+"heure": "2026-12-25T15:00+01:00"
+},
+{
+"id": "52aecbdec7e6",
+"titre": "Avec une économie dopée aux exportations, la Chine ne parvient pas à stimuler la consommation des ménages",
+"source": "Le Monde – économie",
+"lien": "https://www.lemonde.fr/economie/article/2026/12/25/avec-une-economie-dopee-aux-exportations-la-chine-ne-parvient-pas-stimuler-la-consommation-des-menages_6825271_3234.html",
+"note": 4,
+"themes": [
+"Emploi & croissance",
+"Risque & crédit"
+],
+"heure": "2026-12-25T15:00+01:00"
+},
+{
 "id": "e5f599b959a1",
 "titre": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
 "source": "The Guardian – business",
@@ -747,18 +772,6 @@
 "heure": "2026-12-24T07:00+01:00"
 },
 {
-"id": "3271ebba9712",
-"titre": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-"source": "CNBC – économie",
-"lien": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-"note": 4,
-"themes": [
-"Banque centrale",
-"Inflation"
-],
-"heure": "2026-12-23T16:16+01:00"
-},
-{
 "id": "aefae5505dea",
 "titre": "En Suisse, Lugano, la capitale européenne du bitcoin secouée par la crise des cryptomonnaies",
 "source": "Le Monde – économie",
@@ -779,6 +792,17 @@
 "Banque centrale"
 ],
 "heure": "2026-12-24T04:47+01:00"
+},
+{
+"id": "41df18337015",
+"titre": "Présidentielle 2027 : Bercy missionne quatre économistes pour faire des propositions concrètes afin de réduire le déficit",
+"source": "Le Monde – économie",
+"lien": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html",
+"note": 2,
+"themes": [
+"Budget & souverains"
+],
+"heure": "2026-12-25T19:11+01:00"
 },
 {
 "id": "3b8cb1dbdd84",
@@ -810,26 +834,6 @@
 "note": 2,
 "themes": [],
 "heure": "2026-12-25T08:00+01:00"
-},
-{
-"id": "5a6588cb49dd",
-"titre": "Wine investors toast gains after three years in the red",
-"source": "Financial Times",
-"lien": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1",
-"note": 2,
-"themes": [
-"Marchés"
-],
-"heure": "2026-12-25T06:00+01:00"
-},
-{
-"id": "fb4680330a4d",
-"titre": "Energy-importing countries paid $680bn extra for fuel in 2026",
-"source": "Financial Times",
-"lien": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
-"note": 2,
-"themes": [],
-"heure": "2026-12-25T06:00+01:00"
 }
 ],
 "wraps_du_mois": [
@@ -844,5 +848,5 @@
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "326e492cd5454495"
+"empreinte": "edbfab63803909c6"
 }
