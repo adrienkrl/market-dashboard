@@ -1,68 +1,7 @@
 {
- "refreshed_at": "2026-12-24T08:43+01:00",
- "updated_at": "2026-12-24T21:01+01:00",
+ "refreshed_at": "2026-12-25T08:42+01:00",
+ "updated_at": "2026-12-25T08:42+01:00",
  "events": [
-  {
-   "id": "ea_hicp_final-2026-12-17",
-   "kind": "macro",
-   "label": "HICP zone euro – chiffre définitif",
-   "stars": 1,
-   "date": "2026-12-17",
-   "time_paris": "2026-12-17T11:00+01:00",
-   "series": "ea_hicp",
-   "series2": "ea_core",
-   "source": "Eurostat – calendrier de diffusion",
-   "url": "https://ec.europa.eu/eurostat/news/release-calendar",
-   "values": {
-    "ea_hicp": {
-     "label": "HICP zone euro (a/a)",
-     "unit": "%",
-     "previous": 3.7,
-     "previous_period": "2026-11-01"
-    },
-    "ea_core": {
-     "label": "HICP core zone euro (a/a)",
-     "unit": "%",
-     "previous": 2.4,
-     "previous_period": "2026-11-01"
-    }
-   }
-  },
-  {
-   "id": "boe-2026-12-17",
-   "kind": "cb",
-   "bank": "boe",
-   "label": "BoE – décision du MPC",
-   "stars": 2,
-   "date": "2026-12-17",
-   "time_paris": "2026-12-17T13:00+01:00",
-   "series": "boe_bank",
-   "source": "Calendrier officiel",
-   "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
-   "note": null,
-   "previous": 4.0,
-   "previous_low": null,
-   "actual": 4.0,
-   "actual_low": null,
-   "change_bp": 0
-  },
-  {
-   "id": "ecb-2026-12-17",
-   "kind": "cb",
-   "bank": "ecb",
-   "label": "BCE – décision de politique monétaire",
-   "stars": 3,
-   "date": "2026-12-17",
-   "time_paris": "2026-12-17T14:15+01:00",
-   "series": "ecb_dfr",
-   "source": "Calendrier officiel",
-   "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
-   "note": null,
-   "previous": 2.5,
-   "previous_low": null,
-   "actual": 2.75,
-   "change_bp": 25
-  },
   {
    "id": "boj-2026-12-18",
    "kind": "cb",
@@ -250,6 +189,18 @@
      "previous_period": "2026-10-01"
     }
    }
+  },
+  {
+   "id": "ea_retail-2027-01-08",
+   "kind": "macro",
+   "label": "Ventes au détail zone euro",
+   "stars": 1,
+   "date": "2027-01-08",
+   "time_paris": "2027-01-08T11:00+01:00",
+   "series": null,
+   "series2": null,
+   "source": "Eurostat – calendrier de diffusion",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
   }
  ],
  "warnings": [],

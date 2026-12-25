@@ -1,12 +1,12 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-12-24T21:01+01:00",
-"date": "2026-12-24",
-"jour": "jeudi",
+"genere_le": "2026-12-25T08:42+01:00",
+"date": "2026-12-25",
+"jour": "vendredi",
 "drapeaux": {
 "rapport_mensuel_a_ecrire": false,
 "lendemain_reunion": [],
-"vendredi": false
+"vendredi": true
 },
 "chiffres": [
 {
@@ -46,7 +46,7 @@
 "id": "boj_call",
 "groupe": "policy",
 "libelle": "BoJ – taux call JJ (cible de politique)",
-"date": "2026-12-22",
+"date": "2026-12-23",
 "valeur": "1,48 %",
 "var_1j": "+0 pb",
 "var_1sem": "+25 pb",
@@ -173,10 +173,10 @@
 "id": "jp10y",
 "groupe": "govt",
 "libelle": "JGB 10 ans",
-"date": "2026-12-23",
+"date": "2026-12-24",
 "valeur": "2,77 %",
-"var_1j": "+2 pb",
-"var_1sem": "+16 pb",
+"var_1j": "+0 pb",
+"var_1sem": "+7 pb",
 "var_ytd": "+71 pb",
 "var_mois": "+6 pb"
 },
@@ -202,12 +202,12 @@
 "id": "us2s10s",
 "groupe": "spreads",
 "libelle": "Pente US 2s10s",
-"date": "2026-12-23",
-"valeur": "17 pb",
-"var_1j": "+0 pb",
-"var_1sem": "-2 pb",
-"var_ytd": "-54 pb",
-"var_mois": "-2 pb"
+"date": "2026-12-24",
+"valeur": "19 pb",
+"var_1j": "+2 pb",
+"var_1sem": "+1 pb",
+"var_ytd": "-52 pb",
+"var_mois": "+0 pb"
 },
 {
 "id": "de2s10s",
@@ -224,10 +224,10 @@
 "id": "us_be10",
 "groupe": "expect",
 "libelle": "Point mort d'inflation US 10 ans",
-"date": "2026-12-23",
+"date": "2026-12-24",
 "valeur": "2,17 %",
-"var_1j": "+1 pb",
-"var_1sem": "+8 pb",
+"var_1j": "+0 pb",
+"var_1sem": "+4 pb",
 "var_ytd": "-8 pb",
 "var_mois": "+2 pb"
 },
@@ -257,67 +257,67 @@
 "id": "eurusd",
 "groupe": "fx",
 "libelle": "EUR/USD",
-"date": "2026-12-24",
-"valeur": "1,0710",
-"var_1j": "+0,07 %",
-"var_1sem": "+0,36 %",
-"var_ytd": "-8,83 %",
-"var_mois": "-2,04 %"
+"date": "2026-12-25",
+"valeur": "1,0711",
+"var_1j": "+0,34 %",
+"var_1sem": "-0,18 %",
+"var_ytd": "-8,82 %",
+"var_mois": "-2,03 %"
 },
 {
 "id": "usdjpy",
 "groupe": "fx",
 "libelle": "USD/JPY",
-"date": "2026-12-24",
-"valeur": "161,93",
-"var_1j": "+0,20 %",
-"var_1sem": "-0,13 %",
-"var_ytd": "+3,53 %",
-"var_mois": "+1,48 %"
+"date": "2026-12-25",
+"valeur": "161,75",
+"var_1j": "-0,04 %",
+"var_1sem": "+0,15 %",
+"var_ytd": "+3,41 %",
+"var_mois": "+1,37 %"
 },
 {
 "id": "gbpusd",
 "groupe": "fx",
 "libelle": "GBP/USD",
-"date": "2026-12-24",
-"valeur": "1,2796",
-"var_1j": "-0,02 %",
-"var_1sem": "+0,28 %",
-"var_ytd": "-4,99 %",
-"var_mois": "-2,30 %"
+"date": "2026-12-25",
+"valeur": "1,2779",
+"var_1j": "+0,23 %",
+"var_1sem": "-0,10 %",
+"var_ytd": "-5,11 %",
+"var_mois": "-2,42 %"
 },
 {
 "id": "eurgbp",
 "groupe": "fx",
 "libelle": "EUR/GBP",
-"date": "2026-12-24",
-"valeur": "0,8367",
-"var_1j": "+0,04 %",
-"var_1sem": "+0,05 %",
-"var_ytd": "-4,08 %",
-"var_mois": "+0,23 %"
+"date": "2026-12-25",
+"valeur": "0,8369",
+"var_1j": "-0,02 %",
+"var_1sem": "-0,23 %",
+"var_ytd": "-4,05 %",
+"var_mois": "+0,25 %"
 },
 {
 "id": "usdchf",
 "groupe": "fx",
 "libelle": "USD/CHF",
-"date": "2026-12-24",
-"valeur": "0,8624",
-"var_1j": "-0,28 %",
-"var_1sem": "-1,17 %",
-"var_ytd": "+8,93 %",
-"var_mois": "+3,09 %"
+"date": "2026-12-25",
+"valeur": "0,8629",
+"var_1j": "-0,29 %",
+"var_1sem": "-0,45 %",
+"var_ytd": "+8,99 %",
+"var_mois": "+3,15 %"
 },
 {
 "id": "usdcny",
 "groupe": "fx",
 "libelle": "USD/CNY",
-"date": "2026-12-24",
-"valeur": "6,6693",
-"var_1j": "-0,54 %",
-"var_1sem": "-0,62 %",
-"var_ytd": "-4,67 %",
-"var_mois": "+0,08 %"
+"date": "2026-12-25",
+"valeur": "6,6826",
+"var_1j": "-0,34 %",
+"var_1sem": "-0,34 %",
+"var_ytd": "-4,48 %",
+"var_mois": "+0,28 %"
 },
 {
 "id": "dxy",
@@ -400,12 +400,12 @@
 "id": "nikkei",
 "groupe": "equity",
 "libelle": "Nikkei 225",
-"date": "2026-12-24",
-"valeur": "60 615,40",
-"var_1j": "+0,70 %",
-"var_1sem": "+1,42 %",
-"var_ytd": "+20,41 %",
-"var_mois": "+0,91 %"
+"date": "2026-12-25",
+"valeur": "60 245,00",
+"var_1j": "-0,61 %",
+"var_1sem": "-0,39 %",
+"var_ytd": "+19,68 %",
+"var_mois": "+0,29 %"
 },
 {
 "id": "hsi",
@@ -446,8 +446,8 @@
 "libelle": "MOVE (vol. taux US)",
 "date": "2026-12-24",
 "valeur": "82,73",
-"var_1j": "-2,72 %",
-"var_1sem": "-5,81 %",
+"var_1j": "-2,73 %",
+"var_1sem": "-5,82 %",
 "var_ytd": "+29,35 %",
 "var_mois": "-12,33 %"
 },
@@ -483,11 +483,11 @@
 "groupe": "commo",
 "libelle": "Brent ($/b)",
 "date": "2026-12-24",
-"valeur": "88,22",
-"var_1j": "-2,68 %",
-"var_1sem": "-1,61 %",
-"var_ytd": "+44,98 %",
-"var_mois": "-7,78 %"
+"valeur": "90,80",
+"var_1j": "+0,17 %",
+"var_1sem": "+1,27 %",
+"var_ytd": "+49,22 %",
+"var_mois": "-5,08 %"
 },
 {
 "id": "wti",
@@ -505,11 +505,11 @@
 "groupe": "commo",
 "libelle": "Gaz TTF (€/MWh)",
 "date": "2026-12-24",
-"valeur": "63,82",
-"var_1j": "-4,04 %",
-"var_1sem": "-8,56 %",
-"var_ytd": "+126,63 %",
-"var_mois": "-25,64 %"
+"valeur": "63,84",
+"var_1j": "-4,01 %",
+"var_1sem": "-8,53 %",
+"var_ytd": "+126,70 %",
+"var_mois": "-25,62 %"
 },
 {
 "id": "gold",
@@ -527,33 +527,33 @@
 "groupe": "commo",
 "libelle": "Argent ($/oz)",
 "date": "2026-12-24",
-"valeur": "42,75",
-"var_1j": "+3,12 %",
-"var_1sem": "-1,31 %",
-"var_ytd": "-39,04 %",
-"var_mois": "-0,38 %"
+"valeur": "42,42",
+"var_1j": "+2,32 %",
+"var_1sem": "-2,07 %",
+"var_ytd": "-39,51 %",
+"var_mois": "-1,15 %"
 },
 {
 "id": "copper",
 "groupe": "commo",
 "libelle": "Cuivre ($/lb)",
 "date": "2026-12-24",
-"valeur": "5,513",
-"var_1j": "+1,89 %",
-"var_1sem": "+1,88 %",
-"var_ytd": "-2,07 %",
-"var_mois": "+0,94 %"
+"valeur": "5,455",
+"var_1j": "+0,81 %",
+"var_1sem": "+0,80 %",
+"var_ytd": "-3,11 %",
+"var_mois": "-0,13 %"
 },
 {
 "id": "btc",
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
-"date": "2026-12-24",
-"valeur": "48 353",
-"var_1j": "+2,88 %",
-"var_1sem": "+8,00 %",
-"var_ytd": "-44,75 %",
-"var_mois": "-18,78 %"
+"date": "2026-12-25",
+"valeur": "49 532",
+"var_1j": "+0,70 %",
+"var_1sem": "+8,38 %",
+"var_ytd": "-43,40 %",
+"var_mois": "-16,80 %"
 },
 {
 "id": "us_cpi",
@@ -664,56 +664,8 @@
 }
 ],
 "agenda_3_jours": [],
-"publie_depuis_hier": [
-{
-"date": "2026-12-23",
-"heure_paris": "14:30",
-"evenement": "PCE core US (revenus et dépenses)",
-"importance": 3,
-"consensus": "n.d.",
-"valeurs": [
-{
-"serie": "PCE core US (a/a)",
-"precedent": "3,3 %",
-"reel": "3,4 %",
-"reel_moins_precedent": "+0,1 pt"
-}
-]
-},
-{
-"date": "2026-12-23",
-"heure_paris": "14:30",
-"evenement": "PIB US",
-"importance": 2,
-"consensus": "n.d.",
-"valeurs": [
-{
-"serie": "PIB US (t/t annualisé)",
-"precedent": "4,3 %"
-}
-]
-},
-{
-"date": "2026-12-23",
-"heure_paris": "19:00",
-"evenement": "Adjudication Trésor US – 4-Year 10-Month TIPS",
-"importance": 1,
-"consensus": "n.d.",
-"rendement_precedent": "2,367 %",
-"rendement_servi": "2,712 %",
-"bid_to_cover": "2,62",
-"variation": "+34,5 pb",
-"note": "Montant offert : 24 Md$"
-}
-],
+"publie_depuis_hier": [],
 "evenements_de_la_semaine": [
-{
-"date": "2026-12-18",
-"evenement": "BoJ – décision de politique monétaire",
-"importance": 2,
-"consensus": "n.d.",
-"note": "Heure non fixe (en général fin de matinée à Tokyo, soit tôt le matin à Paris)."
-},
 {
 "date": "2026-12-22",
 "heure_paris": "19:00",
@@ -828,15 +780,44 @@
 "heure": "2026-12-24T04:47+01:00"
 },
 {
-"id": "0559d76422fe",
-"titre": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
+"id": "5888bc85c357",
+"titre": "Liquidity Indicators in the JGB Markets (November)",
 "source": "Banque du Japon",
-"lien": "http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
-"note": 3,
+"lien": "http://www.boj.or.jp/en/paym/bond/ryudo.pdf",
+"note": 2,
 "themes": [
-"Banque centrale"
+"Marchés"
 ],
-"heure": "2026-12-23T00:50+01:00"
+"heure": "2026-12-25T08:00+01:00"
+},
+{
+"id": "e22076bbe7f6",
+"titre": "Comment les tradeurs de pétrole ont transformé le blocus d’Ormuz en bonus record",
+"source": "Le Monde – économie",
+"lien": "https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html",
+"note": 2,
+"themes": [],
+"heure": "2026-12-25T08:00+01:00"
+},
+{
+"id": "5a6588cb49dd",
+"titre": "Wine investors toast gains after three years in the red",
+"source": "Financial Times",
+"lien": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1",
+"note": 2,
+"themes": [
+"Marchés"
+],
+"heure": "2026-12-25T06:00+01:00"
+},
+{
+"id": "fb4680330a4d",
+"titre": "Energy-importing countries paid $680bn extra for fuel in 2026",
+"source": "Financial Times",
+"lien": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
+"note": 2,
+"themes": [],
+"heure": "2026-12-25T06:00+01:00"
 },
 {
 "id": "a4706cb61cce",
@@ -848,37 +829,6 @@
 "Marchés"
 ],
 "heure": "2026-12-24T20:08+01:00"
-},
-{
-"id": "b6cf2d489b27",
-"titre": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
-"source": "MarketWatch",
-"lien": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories",
-"note": 2,
-"themes": [
-"Inflation"
-],
-"heure": "2026-12-24T18:59+01:00"
-},
-{
-"id": "2cdb2b3ca3ad",
-"titre": "New Berkshire buys push its Delta stake above 10%",
-"source": "CNBC – marchés",
-"lien": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
-"note": 2,
-"themes": [
-"Marchés"
-],
-"heure": "2026-12-24T18:34+01:00"
-},
-{
-"id": "40b44e93fd58",
-"titre": "Former BP boss lined up as chair of trading house Mercuria",
-"source": "Financial Times",
-"lien": "https://www.ft.com/content/8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1?syn-25a6b1a6=1",
-"note": 2,
-"themes": [],
-"heure": "2026-12-24T17:27+01:00"
 }
 ],
 "wraps_du_mois": [
@@ -889,9 +839,9 @@
 "alertes_sources": {},
 "controles_du_mois": {
 "mois": "2026-12",
-"textes_controles": 44,
+"textes_controles": 46,
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "ee0aeb356f796ec5"
+"empreinte": "0cf8d105ea50b9d2"
 }

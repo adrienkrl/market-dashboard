@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T21:01+01:00",
+ "updated_at": "2026-12-25T08:42+01:00",
  "keep_hours": 48,
  "items": [
   {
@@ -84,18 +84,60 @@
    "first_seen": "2026-12-24T08:43+01:00"
   },
   {
-   "id": "0559d76422fe",
-   "title": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
-   "link": "http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+   "id": "5888bc85c357",
+   "title": "Liquidity Indicators in the JGB Markets (November)",
+   "link": "http://www.boj.or.jp/en/paym/bond/ryudo.pdf",
    "source": "Banque du Japon",
    "reliability": 3,
-   "published": "2026-12-23T00:50+01:00",
+   "published": "2026-12-25T08:00+01:00",
    "themes": [
-    "Banque centrale"
+    "Marchés"
    ],
    "assets": [],
-   "score": 3,
-   "first_seen": "2026-12-23T08:43+01:00"
+   "score": 2,
+   "first_seen": "2026-12-25T08:42+01:00"
+  },
+  {
+   "id": "e22076bbe7f6",
+   "title": "Comment les tradeurs de pétrole ont transformé le blocus d’Ormuz en bonus record",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-25T08:00+01:00",
+   "themes": [],
+   "assets": [
+    "petrole"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-25T08:42+01:00"
+  },
+  {
+   "id": "5a6588cb49dd",
+   "title": "Wine investors toast gains after three years in the red",
+   "link": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-12-25T06:00+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-25T08:42+01:00"
+  },
+  {
+   "id": "fb4680330a4d",
+   "title": "Energy-importing countries paid $680bn extra for fuel in 2026",
+   "link": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-12-25T06:00+01:00",
+   "themes": [],
+   "assets": [
+    "oil"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-25T08:42+01:00"
   },
   {
    "id": "a4706cb61cce",
@@ -711,189 +753,78 @@
    "first_seen": "2026-12-23T14:50+01:00"
   },
   {
-   "id": "55f1b61cb265",
-   "title": "CAC 40  : Les prix PCE, dernier rendez-vous majeur avant Noël",
-   "link": "https://www.tradingsat.com/cac-40-FR0003500008/conseils/cac-40-les-prix-pce-dernier-rendez-vous-majeur-avant-noel-1176177.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-23T08:33+01:00",
-   "themes": [
-    "Inflation"
-   ],
-   "assets": [
-    "cac 40"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-23T08:43+01:00"
-  },
-  {
-   "id": "981884479b5b",
-   "title": "OPINION. « Une vision pour le système énergétique européen: des factures moins élevées, des crises moins nombreuses, de meilleures connexions »",
-   "link": "https://www.latribune.fr/article/idees/15707282727822/opinion-une-vision-pour-le-systeme-energetique-europeen-des-factures-moins-elevees-des-crises-moins-nombreuses-de-meilleures-connexions",
+   "id": "43e0cb177529",
+   "title": "« J’ai découvert les légumes à 20 ans » : comment Jimmy Gressier, champion du monde du 10 000 mètres, concilie performance et plaisir",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/sports/56473170795284/j-ai-decouvert-les-legumes-a-20-ans-comment-jimmy-gressier-champion-du-monde-du-10-000-metres-concilie-performance-et-plaisir",
    "source": "La Tribune",
    "reliability": 1,
-   "published": "2026-12-23T07:40+01:00",
-   "themes": [
-    "Risque & crédit"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-23T08:43+01:00"
-  },
-  {
-   "id": "645c1c50532b",
-   "title": "Japan’s megabanks are betting billions on India’s credit boom",
-   "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-   "source": "CNBC – économie",
-   "reliability": 2,
-   "published": "2026-12-23T06:07+01:00",
-   "themes": [
-    "Emploi & croissance"
-   ],
-   "assets": [
-    "dollar"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-23T08:43+01:00"
-  },
-  {
-   "id": "cd6292b19832",
-   "title": "The stock market winners and losers of 2026",
-   "link": "https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-23T06:00+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-23T08:43+01:00"
-  },
-  {
-   "id": "c5013a61edcd",
-   "title": "Capex is set to slow. That is a potential warning sign for earnings",
-   "link": "https://www.ft.com/content/631497f4-456b-4479-86b8-61c887aaebe4",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-23T06:00+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-23T08:43+01:00"
-  },
-  {
-   "id": "59129fb524ba",
-   "title": "PEA : ce qu’il faut savoir avant de confier la gestion de son portefeuille à un professionnel",
-   "link": "https://www.lemonde.fr/argent/article/2026/12/23/pea-ce-qu-il-faut-savoir-avant-de-confier-la-gestion-de-son-portefeuille-a-un-professionnel_6824841_1657007.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-23T06:00+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-23T08:43+01:00"
-  },
-  {
-   "id": "4264a29d0152",
-   "title": "Chinese investors pile back into US stocks",
-   "link": "https://www.ft.com/content/dfa70a36-81a8-4cef-8e94-4e3626e817fb?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-23T05:07+01:00",
-   "themes": [
-    "Marchés",
-    "Budget & souverains"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-23T08:43+01:00"
-  },
-  {
-   "id": "0b6385d33575",
-   "title": "Chile charges Anglo American executives over copper mine river spill",
-   "link": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-23T01:44+01:00",
+   "published": "2026-12-25T08:00+01:00",
    "themes": [],
-   "assets": [
-    "copper"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-23T08:43+01:00"
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-25T08:42+01:00"
   },
   {
-   "id": "bccd49909817",
-   "title": "Why TV prices are beating inflation",
-   "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+   "id": "e08956815017",
+   "title": "Pourquoi le fameux mythe boursier du «rallye du père Noël» a du plomb dans l&#039;aile",
+   "link": "https://www.tradingsat.com/actualites/marches-financiers/pourquoi-le-fameux-mythe-boursier-du-rallye-du-pere-noel-a-du-plomb-dans-l-aile-1176072.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-25T06:00+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-25T08:42+01:00"
+  },
+  {
+   "id": "ef5dfdbfe851",
+   "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+   "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Business",
    "reliability": 2,
-   "published": "2026-12-23T01:01+01:00",
-   "themes": [
-    "Inflation"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-23T08:43+01:00"
-  },
-  {
-   "id": "a041684c01b6",
-   "title": "Results of BIS International Locational Banking Statistics and International Consolidated Banking Statistics in Japan",
-   "link": "http://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
-   "source": "Banque du Japon",
-   "reliability": 3,
-   "published": "2026-12-23T00:50+01:00",
+   "published": "2026-12-24T23:54+01:00",
    "themes": [],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-23T08:43+01:00"
+   "score": 1,
+   "first_seen": "2026-12-25T08:42+01:00"
   },
   {
-   "id": "d532919df873",
-   "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-   "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
-   "source": "CNBC – marchés",
-   "reliability": 2,
-   "published": "2026-12-23T00:24+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-23T08:43+01:00"
-  },
-  {
-   "id": "06e00c63381f",
-   "title": "Chip stocks fall on US export curbs",
-   "link": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-22T23:22+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-24T14:55+01:00"
-  },
-  {
-   "id": "aa10b7a82b7d",
-   "title": "SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention",
-   "link": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
+   "id": "437d1477ae41",
+   "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+   "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "reliability": 2,
-   "published": "2026-12-22T22:00+01:00",
-   "themes": [
-    "Marchés"
-   ],
+   "published": "2026-12-24T21:30+01:00",
+   "themes": [],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-23T08:43+01:00"
+   "score": 1,
+   "first_seen": "2026-12-25T08:42+01:00"
+  },
+  {
+   "id": "b732d9dd861a",
+   "title": "Le BHV Marais et son antenne de Parly 2 vont définitivement fermer leurs portes le 27 décembre au soir",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/24/le-bhv-marais-et-son-antenne-de-parly-2-vont-definitivement-fermer-leurs-portes-le-27-decembre-au-soir_6825127_3234.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-24T21:12+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-25T08:42+01:00"
+  },
+  {
+   "id": "2395f1777a1d",
+   "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-24T21:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-25T08:42+01:00"
   },
   {
    "id": "4718b0985066",
@@ -2280,284 +2211,6 @@
    ],
    "score": 1,
    "first_seen": "2026-12-24T14:55+01:00"
-  },
-  {
-   "id": "28968cd46e62",
-   "title": "Clint Eastwood, acteur et réalisateur légendaire, est mort à 96 ans",
-   "link": "https://www.latribune.fr/article/la-tribune-dimanche/culture-lifestyle/cinema-ecrans/4377559779819214/clint-eastwood-acteur-et-realisateur-legendaire-est-mort-a-96-ans",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-23T08:41+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-23T14:50+01:00"
-  },
-  {
-   "id": "260068096c35",
-   "title": "OPINION. « Pékin orchestre, l'Europe improvise : comment les industriels européens peuvent reprendre la main sur leurs filières stratégiques »",
-   "link": "https://www.latribune.fr/article/idees/3773589154017114/opinion-pekin-orchestre-leurope-improvise-comment-les-industriels-europeens-peuvent-reprendre-la-main-sur-leurs-filieres-strategiques",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-23T08:20+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-23T08:43+01:00"
-  },
-  {
-   "id": "deb5be28579b",
-   "title": "What happened when one of Scotland’s most deprived towns built a community-owned wind turbine?",
-   "link": "https://www.theguardian.com/environment/2026/dec/23/wind-turbine-kilbirnie-scotland",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-23T08:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-23T08:43+01:00"
-  },
-  {
-   "id": "0090938f4a19",
-   "title": "From tax returns to KFC: what Britons do with their cash on Christmas Day",
-   "link": "https://www.theguardian.com/money/2026/dec/23/tax-returns-kfc-cash-christmas-day",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-23T08:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-23T08:43+01:00"
-  },
-  {
-   "id": "85c6c2d5e273",
-   "title": "‘A blatant double standard’: South African wine farm workers test positive for pesticides banned in EU",
-   "link": "https://www.theguardian.com/global-development/2026/dec/23/south-african-wine-farm-workers-pesticides-banned-in-eu-chemicals-winery",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-23T08:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-23T08:43+01:00"
-  },
-  {
-   "id": "b0d42069b604",
-   "title": "Looking back at our 2026 predictions",
-   "link": "https://www.ft.com/content/7f96e45d-efb8-495e-a2c6-3e523a57a58a?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-23T07:30+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-23T14:50+01:00"
-  },
-  {
-   "id": "576c49b70ca2",
-   "title": "Cost of living squeeze hitting foodbank donations",
-   "link": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-23T07:09+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-23T08:43+01:00"
-  },
-  {
-   "id": "2e7765dcadd7",
-   "title": "Demand for medical cannabis is soaring – could it soon be available on NHS?",
-   "link": "https://www.theguardian.com/society/2026/dec/23/gps-prescribe-medical-cannabis-oils-gummies-nhs",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-23T07:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-23T08:43+01:00"
-  },
-  {
-   "id": "d02e590ef0c5",
-   "title": "Energy supply shock from Iran war will cast ‘dark and long shadow’, warns IEA",
-   "link": "https://www.ft.com/content/26a14a5e-391c-460f-9630-49f12b07bd8d?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-23T06:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-23T08:43+01:00"
-  },
-  {
-   "id": "80fc76bdda4a",
-   "title": "Fréquences satellitaires : sans règles internationales, Starlink pourrait « émettre un peu plus fort et écraser tout le monde » (Eric Fournier, UIT)",
-   "link": "https://www.latribune.fr/article/tech/telecoms/67278245340269/frequences-satellitaires-sans-regles-internationales-starlink-pourrait-emettre-un-peu-plus-fort-et-ecraser-tout-le-monde-eric-fournier-uit",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-23T06:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-23T08:43+01:00"
-  },
-  {
-   "id": "375e68ffe829",
-   "title": "Noël et Nouvel An : anticiper ses virements pour éviter les mauvaises surprises",
-   "link": "https://www.lemonde.fr/argent/article/2026/12/23/noel-et-nouvel-an-anticiper-ses-virements-pour-eviter-les-mauvaises-surprises_6824833_1657007.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-23T05:30+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-23T08:43+01:00"
-  },
-  {
-   "id": "de12a778f5c0",
-   "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-   "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-23T04:03+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-23T08:43+01:00"
-  },
-  {
-   "id": "e31852d10bf7",
-   "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
-   "link": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-23T01:48+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-23T08:43+01:00"
-  },
-  {
-   "id": "2031527f4f63",
-   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-23T01:30+01:00",
-   "themes": [
-    "Budget & souverains"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-23T08:43+01:00"
-  },
-  {
-   "id": "f0c5592b8e9c",
-   "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-   "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-23T01:16+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-23T08:43+01:00"
-  },
-  {
-   "id": "eec545d8b845",
-   "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-   "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-23T01:01+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-23T08:43+01:00"
-  },
-  {
-   "id": "8203c367855b",
-   "title": "Share Energy set to increase electricity prices by 21%",
-   "link": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-22T22:37+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-23T08:43+01:00"
-  },
-  {
-   "id": "87642be129a2",
-   "title": "SpaceX’s Starship fully caught upon Earth re-entry for first time: ‘It could not have been more perfect’",
-   "link": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-22T22:31+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-23T08:43+01:00"
-  },
-  {
-   "id": "fdc100842481",
-   "title": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.",
-   "link": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-22T22:18+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-23T08:43+01:00"
-  },
-  {
-   "id": "b5613691af47",
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-22T22:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-23T08:43+01:00"
-  },
-  {
-   "id": "76b88b115e8d",
-   "title": "SpaceX réussit à récupérer les deux étages de sa mégafusée Starship, une étape majeure vers des fusées entièrement réutilisables",
-   "link": "https://www.lemonde.fr/sciences/article/2026/12/22/spacex-reussit-a-recuperer-les-deux-etages-de-sa-megafusee-starship-une-etape-majeure-vers-des-fusees-entierement-reutilisables_6824568_1650684.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-22T21:55+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-23T08:43+01:00"
-  },
-  {
-   "id": "449a52cba003",
-   "title": "Grand Paris Express : la mise en service de la ligne 18 désormais espérée au premier trimestre de l’année 2027",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/22/grand-paris-express-la-mise-en-service-de-la-ligne-18-desormais-esperee-au-premier-trimestre-de-l-annee-2027_6824566_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-22T21:35+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-23T08:43+01:00"
-  },
-  {
-   "id": "adce759a6afc",
-   "title": "Moderna is this year’s top stock. Here’s what next for its personalized cancer vaccine.",
-   "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-22T21:19+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-22T21:27+01:00"
   }
  ],
  "errors": {},
