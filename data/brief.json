@@ -1,6 +1,6 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-12-25T08:42+01:00",
+"genere_le": "2026-12-25T14:50+01:00",
 "date": "2026-12-25",
 "jour": "vendredi",
 "drapeaux": {
@@ -13,7 +13,7 @@
 "id": "fed_upper",
 "groupe": "policy",
 "libelle": "Fed funds – borne haute",
-"date": "2026-12-24",
+"date": "2026-12-25",
 "valeur": "4,00 – 4,25 %",
 "var_1j": "+0 pb",
 "var_1sem": "+0 pb",
@@ -258,66 +258,66 @@
 "groupe": "fx",
 "libelle": "EUR/USD",
 "date": "2026-12-25",
-"valeur": "1,0711",
-"var_1j": "+0,34 %",
-"var_1sem": "-0,18 %",
-"var_ytd": "-8,82 %",
-"var_mois": "-2,03 %"
+"valeur": "1,0716",
+"var_1j": "+0,39 %",
+"var_1sem": "-0,14 %",
+"var_ytd": "-8,78 %",
+"var_mois": "-1,99 %"
 },
 {
 "id": "usdjpy",
 "groupe": "fx",
 "libelle": "USD/JPY",
 "date": "2026-12-25",
-"valeur": "161,75",
-"var_1j": "-0,04 %",
-"var_1sem": "+0,15 %",
-"var_ytd": "+3,41 %",
-"var_mois": "+1,37 %"
+"valeur": "161,80",
+"var_1j": "-0,01 %",
+"var_1sem": "+0,19 %",
+"var_ytd": "+3,44 %",
+"var_mois": "+1,40 %"
 },
 {
 "id": "gbpusd",
 "groupe": "fx",
 "libelle": "GBP/USD",
 "date": "2026-12-25",
-"valeur": "1,2779",
-"var_1j": "+0,23 %",
-"var_1sem": "-0,10 %",
-"var_ytd": "-5,11 %",
-"var_mois": "-2,42 %"
+"valeur": "1,2792",
+"var_1j": "+0,33 %",
+"var_1sem": "+0,00 %",
+"var_ytd": "-5,02 %",
+"var_mois": "-2,33 %"
 },
 {
 "id": "eurgbp",
 "groupe": "fx",
 "libelle": "EUR/GBP",
 "date": "2026-12-25",
-"valeur": "0,8369",
-"var_1j": "-0,02 %",
-"var_1sem": "-0,23 %",
-"var_ytd": "-4,05 %",
-"var_mois": "+0,25 %"
+"valeur": "0,8361",
+"var_1j": "-0,12 %",
+"var_1sem": "-0,33 %",
+"var_ytd": "-4,15 %",
+"var_mois": "+0,15 %"
 },
 {
 "id": "usdchf",
 "groupe": "fx",
 "libelle": "USD/CHF",
 "date": "2026-12-25",
-"valeur": "0,8629",
-"var_1j": "-0,29 %",
-"var_1sem": "-0,45 %",
-"var_ytd": "+8,99 %",
-"var_mois": "+3,15 %"
+"valeur": "0,8611",
+"var_1j": "-0,50 %",
+"var_1sem": "-0,66 %",
+"var_ytd": "+8,77 %",
+"var_mois": "+2,93 %"
 },
 {
 "id": "usdcny",
 "groupe": "fx",
 "libelle": "USD/CNY",
 "date": "2026-12-25",
-"valeur": "6,6826",
-"var_1j": "-0,34 %",
-"var_1sem": "-0,34 %",
-"var_ytd": "-4,48 %",
-"var_mois": "+0,28 %"
+"valeur": "6,6703",
+"var_1j": "-0,52 %",
+"var_1sem": "-0,52 %",
+"var_ytd": "-4,66 %",
+"var_mois": "+0,09 %"
 },
 {
 "id": "dxy",
@@ -549,11 +549,11 @@
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
 "date": "2026-12-25",
-"valeur": "49 532",
-"var_1j": "+0,70 %",
-"var_1sem": "+8,38 %",
-"var_ytd": "-43,40 %",
-"var_mois": "-16,80 %"
+"valeur": "49 648",
+"var_1j": "+0,94 %",
+"var_1sem": "+8,63 %",
+"var_ytd": "-43,26 %",
+"var_mois": "-16,61 %"
 },
 {
 "id": "us_cpi",
@@ -721,6 +721,19 @@
 ],
 "top10_actualites": [
 {
+"id": "e5f599b959a1",
+"titre": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
+"source": "The Guardian – business",
+"lien": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+"note": 4,
+"themes": [
+"Inflation",
+"Risque & crédit",
+"Marchés"
+],
+"heure": "2026-12-25T14:00+01:00"
+},
+{
 "id": "cdd0c91531f2",
 "titre": "UK faces biggest drop in real wages since Liz Truss premiership, economists warn",
 "source": "The Guardian – business",
@@ -735,7 +748,7 @@
 },
 {
 "id": "3271ebba9712",
-"titre": "Fed's preferred inflation gauge was 3.8% in November, higher than expected, adding to pressure on Fed",
+"titre": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
 "source": "CNBC – économie",
 "lien": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
 "note": 4,
@@ -743,19 +756,7 @@
 "Banque centrale",
 "Inflation"
 ],
-"heure": "2026-12-23T14:37+01:00"
-},
-{
-"id": "c133b880698a",
-"titre": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
-"source": "MarketWatch",
-"lien": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
-"note": 4,
-"themes": [
-"Banque centrale",
-"Inflation"
-],
-"heure": "2026-12-23T14:36+01:00"
+"heure": "2026-12-23T16:16+01:00"
 },
 {
 "id": "aefae5505dea",
@@ -778,6 +779,17 @@
 "Banque centrale"
 ],
 "heure": "2026-12-24T04:47+01:00"
+},
+{
+"id": "3b8cb1dbdd84",
+"titre": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (January-March 2027)",
+"source": "Banque du Japon",
+"lien": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
+"note": 2,
+"themes": [
+"Budget & souverains"
+],
+"heure": "2026-12-25T09:00+01:00"
 },
 {
 "id": "5888bc85c357",
@@ -818,17 +830,6 @@
 "note": 2,
 "themes": [],
 "heure": "2026-12-25T06:00+01:00"
-},
-{
-"id": "a4706cb61cce",
-"titre": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
-"source": "MarketWatch",
-"lien": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
-"note": 2,
-"themes": [
-"Marchés"
-],
-"heure": "2026-12-24T20:08+01:00"
 }
 ],
 "wraps_du_mois": [
@@ -843,5 +844,5 @@
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "0cf8d105ea50b9d2"
+"empreinte": "326e492cd5454495"
 }

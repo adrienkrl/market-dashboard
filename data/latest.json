@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T08:41+01:00",
+ "generated_at": "2026-12-25T14:47+01:00",
  "groups": [
   {
    "id": "policy",
@@ -60,16 +60,12 @@
    "show_bp": null,
    "restricted": null,
    "display": "fed_range",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "value": 4.25,
    "chg_1d": 0.0,
    "chg_1w": 0.0,
    "chg_ytd": 50.0,
    "spark": [
-    [
-     "2026-09-23",
-     4.0
-    ],
     [
      "2026-09-24",
      4.0
@@ -436,6 +432,10 @@
     ],
     [
      "2026-12-24",
+     4.25
+    ],
+    [
+     "2026-12-25",
      4.25
     ]
    ],
@@ -5430,10 +5430,10 @@
    "restricted": null,
    "display": null,
    "date": "2026-12-25",
-   "value": 1.07112,
-   "chg_1d": 0.34,
-   "chg_1w": -0.18,
-   "chg_ytd": -8.82,
+   "value": 1.07158,
+   "chg_1d": 0.39,
+   "chg_1w": -0.14,
+   "chg_ytd": -8.78,
    "spark": [
     [
      "2026-09-24",
@@ -5713,11 +5713,11 @@
     ],
     [
      "2026-12-25",
-     1.07112
+     1.07158
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "14:47"
   },
   {
    "id": "usdjpy",
@@ -5733,10 +5733,10 @@
    "restricted": null,
    "display": null,
    "date": "2026-12-25",
-   "value": 161.746,
-   "chg_1d": -0.04,
-   "chg_1w": 0.15,
-   "chg_ytd": 3.41,
+   "value": 161.8,
+   "chg_1d": -0.01,
+   "chg_1w": 0.19,
+   "chg_ytd": 3.44,
    "spark": [
     [
      "2026-09-24",
@@ -6016,11 +6016,11 @@
     ],
     [
      "2026-12-25",
-     161.746
+     161.8
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "14:47"
   },
   {
    "id": "gbpusd",
@@ -6036,10 +6036,10 @@
    "restricted": null,
    "display": null,
    "date": "2026-12-25",
-   "value": 1.27794,
-   "chg_1d": 0.23,
-   "chg_1w": -0.1,
-   "chg_ytd": -5.11,
+   "value": 1.27917,
+   "chg_1d": 0.33,
+   "chg_1w": 0.0,
+   "chg_ytd": -5.02,
    "spark": [
     [
      "2026-09-24",
@@ -6335,11 +6335,11 @@
     ],
     [
      "2026-12-25",
-     1.27794
+     1.27917
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "14:47"
   },
   {
    "id": "eurgbp",
@@ -6355,10 +6355,10 @@
    "restricted": null,
    "display": null,
    "date": "2026-12-25",
-   "value": 0.8369,
-   "chg_1d": -0.02,
-   "chg_1w": -0.23,
-   "chg_ytd": -4.05,
+   "value": 0.83606,
+   "chg_1d": -0.12,
+   "chg_1w": -0.33,
+   "chg_ytd": -4.15,
    "spark": [
     [
      "2026-09-24",
@@ -6642,11 +6642,11 @@
     ],
     [
      "2026-12-25",
-     0.8369
+     0.83606
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "14:47"
   },
   {
    "id": "usdchf",
@@ -6662,10 +6662,10 @@
    "restricted": null,
    "display": null,
    "date": "2026-12-25",
-   "value": 0.8629,
-   "chg_1d": -0.29,
-   "chg_1w": -0.45,
-   "chg_ytd": 8.99,
+   "value": 0.8611,
+   "chg_1d": -0.5,
+   "chg_1w": -0.66,
+   "chg_ytd": 8.77,
    "spark": [
     [
      "2026-09-24",
@@ -6957,11 +6957,11 @@
     ],
     [
      "2026-12-25",
-     0.8629
+     0.8611
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "14:47"
   },
   {
    "id": "usdcny",
@@ -6977,10 +6977,10 @@
    "restricted": null,
    "display": null,
    "date": "2026-12-25",
-   "value": 6.6826,
-   "chg_1d": -0.34,
-   "chg_1w": -0.34,
-   "chg_ytd": -4.48,
+   "value": 6.6703,
+   "chg_1d": -0.52,
+   "chg_1w": -0.52,
+   "chg_ytd": -4.66,
    "spark": [
     [
      "2026-09-24",
@@ -7288,11 +7288,11 @@
     ],
     [
      "2026-12-25",
-     6.6826
+     6.6703
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "14:47"
   },
   {
    "id": "dxy",
@@ -7591,7 +7591,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "14:47"
   },
   {
    "id": "spx",
@@ -7878,7 +7878,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "14:47"
   },
   {
    "id": "ndx",
@@ -8165,7 +8165,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "14:47"
   },
   {
    "id": "sx5e",
@@ -8456,7 +8456,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "14:47"
   },
   {
    "id": "cac",
@@ -8747,7 +8747,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "14:47"
   },
   {
    "id": "dax",
@@ -9038,7 +9038,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "14:47"
   },
   {
    "id": "ftse",
@@ -9329,7 +9329,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "14:47"
   },
   {
    "id": "nikkei",
@@ -9608,7 +9608,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "14:47"
   },
   {
    "id": "hsi",
@@ -9891,7 +9891,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "14:47"
   },
   {
    "id": "em",
@@ -10178,7 +10178,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "14:47"
   },
   {
    "id": "vix",
@@ -10469,7 +10469,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "14:47"
   },
   {
    "id": "vstoxx",
@@ -10764,7 +10764,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "14:47"
   },
   {
    "id": "us_ig",
@@ -11128,7 +11128,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "14:47"
   },
   {
    "id": "wti",
@@ -11419,7 +11419,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "14:47"
   },
   {
    "id": "ttf",
@@ -11710,7 +11710,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "14:47"
   },
   {
    "id": "gold",
@@ -12001,7 +12001,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "14:47"
   },
   {
    "id": "silver",
@@ -12292,7 +12292,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "14:47"
   },
   {
    "id": "copper",
@@ -12583,7 +12583,7 @@
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "14:47"
   },
   {
    "id": "btc",
@@ -12599,10 +12599,10 @@
    "restricted": null,
    "display": null,
    "date": "2026-12-25",
-   "value": 49532.2,
-   "chg_1d": 0.7,
-   "chg_1w": 8.38,
-   "chg_ytd": -43.4,
+   "value": 49648.3,
+   "chg_1d": 0.94,
+   "chg_1w": 8.63,
+   "chg_ytd": -43.26,
    "spark": [
     [
      "2026-09-24",
@@ -12974,11 +12974,11 @@
     ],
     [
      "2026-12-25",
-     49532.2
+     49648.3
     ]
    ],
    "status": "ok",
-   "fetched_at": "08:41"
+   "fetched_at": "14:47"
   },
   {
    "id": "us_cpi",
