@@ -1,6 +1,6 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-12-26T08:41+01:00",
+"genere_le": "2026-12-26T14:05+01:00",
 "date": "2026-12-26",
 "jour": "samedi",
 "drapeaux": {
@@ -13,7 +13,7 @@
 "id": "fed_upper",
 "groupe": "policy",
 "libelle": "Fed funds – borne haute",
-"date": "2026-12-25",
+"date": "2026-12-26",
 "valeur": "4,00 – 4,25 %",
 "var_1j": "+0 pb",
 "var_1sem": "+0 pb",
@@ -549,11 +549,11 @@
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
 "date": "2026-12-26",
-"valeur": "49 002",
-"var_1j": "-1,71 %",
-"var_1sem": "+4,16 %",
-"var_ytd": "-44,00 %",
-"var_mois": "-17,69 %"
+"valeur": "49 259",
+"var_1j": "-1,20 %",
+"var_1sem": "+4,70 %",
+"var_ytd": "-43,71 %",
+"var_mois": "-17,26 %"
 },
 {
 "id": "us_cpi",
@@ -789,66 +789,69 @@
 "heure": "2026-12-24T15:00+01:00"
 },
 {
-"id": "41df18337015",
-"titre": "Présidentielle 2027 : Bercy missionne quatre économistes pour faire des propositions concrètes afin de réduire le déficit",
-"source": "Le Monde – économie",
-"lien": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html",
+"id": "9b02f2a2492d",
+"titre": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+"source": "MarketWatch",
+"lien": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
 "note": 2,
 "themes": [
-"Budget & souverains"
-],
-"heure": "2026-12-25T19:11+01:00"
-},
-{
-"id": "3b8cb1dbdd84",
-"titre": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (January-March 2027)",
-"source": "Banque du Japon",
-"lien": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
-"note": 2,
-"themes": [
-"Budget & souverains"
-],
-"heure": "2026-12-25T09:00+01:00"
-},
-{
-"id": "5888bc85c357",
-"titre": "Liquidity Indicators in the JGB Markets (November)",
-"source": "Banque du Japon",
-"lien": "http://www.boj.or.jp/en/paym/bond/ryudo.pdf",
-"note": 2,
-"themes": [
+"Emploi & croissance",
 "Marchés"
 ],
-"heure": "2026-12-25T08:00+01:00"
+"heure": "2026-12-26T14:01+01:00"
 },
 {
-"id": "e22076bbe7f6",
-"titre": "Comment les tradeurs de pétrole ont transformé le blocus d’Ormuz en bonus record",
-"source": "Le Monde – économie",
-"lien": "https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html",
-"note": 2,
-"themes": [],
-"heure": "2026-12-25T08:00+01:00"
-},
-{
-"id": "5a6588cb49dd",
-"titre": "Wine investors toast gains after three years in the red",
-"source": "Financial Times",
-"lien": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1",
+"id": "09854c2506ee",
+"titre": "These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries",
+"source": "MarketWatch",
+"lien": "https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories",
 "note": 2,
 "themes": [
-"Marchés"
+"Risque & crédit"
 ],
-"heure": "2026-12-25T06:00+01:00"
+"heure": "2026-12-26T13:35+01:00"
 },
 {
-"id": "fb4680330a4d",
-"titre": "Energy-importing countries paid $680bn extra for fuel in 2026",
-"source": "Financial Times",
-"lien": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
+"id": "ea048dfcdf2b",
+"titre": "Renault immobilise plus de 1 100 Alpine A390, un défaut faisant courir un risque d’incendie du moteur",
+"source": "Le Monde – économie",
+"lien": "https://www.lemonde.fr/economie/article/2026/12/26/renault-immobilise-plus-de-1-100-alpine-a390-un-defaut-faisant-courir-un-risque-d-incendie-du-moteur_6825497_3234.html",
+"note": 2,
+"themes": [
+"Risque & crédit"
+],
+"heure": "2026-12-26T13:06+01:00"
+},
+{
+"id": "39c34cfe90e8",
+"titre": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
+"source": "The Guardian – business",
+"lien": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
+"note": 2,
+"themes": [
+"Banque centrale"
+],
+"heure": "2026-12-26T12:41+01:00"
+},
+{
+"id": "6389b7c951fa",
+"titre": "China hopes boosting childcare will address looming demographic crisis",
+"source": "The Guardian – business",
+"lien": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+"note": 2,
+"themes": [
+"Risque & crédit"
+],
+"heure": "2026-12-26T11:00+01:00"
+},
+{
+"id": "d2fa4750c247",
+"titre": "« Mon assistant IA m’envoie un récap à 18 heures, un à 22 heures et un à 7 h 30 »",
+"source": "Le Monde – économie",
+"lien": "https://www.lemonde.fr/m-le-mag/article/2026/12/26/mon-assistant-ia-m-envoie-un-recap-a-18-heures-un-a-22-heures-et-un-a-7-h-30_6825483_4500055.html",
 "note": 2,
 "themes": [],
-"heure": "2026-12-25T06:00+01:00"
+"heure": "2026-12-26T10:00+01:00"
 }
 ],
 "wraps_du_mois": [
@@ -864,5 +867,5 @@
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "b6cd3862dc878688"
+"empreinte": "8933b22138024ab4"
 }
