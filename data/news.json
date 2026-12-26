@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T22:35+01:00",
+ "updated_at": "2026-12-26T08:41+01:00",
  "keep_hours": 48,
  "items": [
   {
@@ -52,22 +52,6 @@
    "first_seen": "2026-12-25T14:50+01:00"
   },
   {
-   "id": "cdd0c91531f2",
-   "title": "UK faces biggest drop in real wages since Liz Truss premiership, economists warn",
-   "link": "https://www.theguardian.com/money/2026/dec/24/biggest-drop-real-wages-since-liz-truss-economists-warn",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-24T07:00+01:00",
-   "themes": [
-    "Inflation",
-    "Emploi & croissance",
-    "Risque & crédit"
-   ],
-   "assets": [],
-   "score": 4,
-   "first_seen": "2026-12-24T08:43+01:00"
-  },
-  {
    "id": "aefae5505dea",
    "title": "En Suisse, Lugano, la capitale européenne du bitcoin secouée par la crise des cryptomonnaies",
    "link": "https://www.lemonde.fr/economie/article/2026/12/24/en-suisse-lugano-la-capitale-europeenne-du-bitcoin-secouee-par-la-crise-des-cryptomonnaies_6825095_3234.html",
@@ -82,20 +66,6 @@
    ],
    "score": 3,
    "first_seen": "2026-12-24T21:01+01:00"
-  },
-  {
-   "id": "b0ba272e5b1a",
-   "title": "Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
-   "link": "http://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
-   "source": "Banque du Japon",
-   "reliability": 3,
-   "published": "2026-12-24T04:47+01:00",
-   "themes": [
-    "Banque centrale"
-   ],
-   "assets": [],
-   "score": 3,
-   "first_seen": "2026-12-24T08:43+01:00"
   },
   {
    "id": "41df18337015",
@@ -354,172 +324,102 @@
    "first_seen": "2026-12-24T21:01+01:00"
   },
   {
-   "id": "5b63c72a4d06",
-   "title": "US-China trade truce drives Santa stock market rally higher; Imperial Brands ‘minded to recommend’ £30bn takeover offer – business live",
-   "link": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
-   "source": "The Guardian – business",
+   "id": "66c3345ed5e7",
+   "title": "Are influencers changing the way we see car boot sales?",
+   "link": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
    "reliability": 2,
-   "published": "2026-12-24T08:30+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-24T08:43+01:00"
-  },
-  {
-   "id": "a936c6afd891",
-   "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
-   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
-   "source": "BCE – communiqués",
-   "reliability": 3,
-   "published": "2026-12-24T08:00+01:00",
+   "published": "2026-12-26T08:11+01:00",
    "themes": [],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-24T08:43+01:00"
+   "score": 1,
+   "first_seen": "2026-12-26T08:41+01:00"
   },
   {
-   "id": "d4dce312df12",
-   "title": "Minutes of the Twenty-fifth Round of the \"Bond Market Group\" Meetings (December 7-8, 2026)",
-   "link": "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
-   "source": "Banque du Japon",
-   "reliability": 3,
-   "published": "2026-12-24T08:00+01:00",
-   "themes": [
-    "Budget & souverains"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-24T08:43+01:00"
-  },
-  {
-   "id": "5371601402ce",
-   "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
-   "link": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
+   "id": "543db0b3224c",
+   "title": "The best dream homes for sale in England, Scotland and Wales  – in pictures",
+   "link": "https://www.theguardian.com/money/gallery/2026/dec/26/best-dream-homes-for-sale-england-scotland-wales",
    "source": "The Guardian – business",
    "reliability": 2,
-   "published": "2026-12-24T08:00+01:00",
-   "themes": [],
-   "assets": [
-    "oil",
-    "gas"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-24T08:43+01:00"
-  },
-  {
-   "id": "b261c1c37e7a",
-   "title": "Carlsberg and Pernod chase growth in India with stock market listings",
-   "link": "https://www.ft.com/content/d65ad505-c790-424c-9769-9a9c6ffa8fc4?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-24T07:07+01:00",
-   "themes": [
-    "Emploi & croissance",
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-24T08:43+01:00"
-  },
-  {
-   "id": "4d8aba9154c3",
-   "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
-   "link": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-24T07:00+01:00",
-   "themes": [
-    "Emploi & croissance",
-    "Budget & souverains"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-24T08:43+01:00"
-  },
-  {
-   "id": "37b78b88e8f3",
-   "title": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
-   "link": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-24T06:00+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-24T08:43+01:00"
-  },
-  {
-   "id": "5fa4989614f8",
-   "title": "The SpaceX moonshot | FT Film",
-   "link": "https://www.ft.com/video/8292ff92-5ed6-4f0d-8a86-1b91a4e5c805?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-24T06:00+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-24T08:43+01:00"
-  },
-  {
-   "id": "c830082e1bf1",
-   "title": "This year’s stock market winners are…",
-   "link": "https://www.ft.com/content/ebb771af-1c4e-44e7-b165-633d298b05dd?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-24T06:00+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-24T08:43+01:00"
-  },
-  {
-   "id": "56eddcc7f89b",
-   "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
-   "link": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-24T03:52+01:00",
-   "themes": [
-    "Banque centrale"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-24T08:43+01:00"
-  },
-  {
-   "id": "b649fc56c25c",
-   "title": "Services Producer Price Index (Nov.)",
-   "link": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
-   "source": "Banque du Japon",
-   "reliability": 3,
-   "published": "2026-12-24T00:50+01:00",
+   "published": "2026-12-26T08:00+01:00",
    "themes": [],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-24T08:43+01:00"
+   "score": 1,
+   "first_seen": "2026-12-26T08:41+01:00"
   },
   {
-   "id": "5e3d774228e6",
-   "title": "US and China agree to extend trade truce for another six months",
-   "link": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-23T23:48+01:00",
-   "also": [
-    "BBC Business"
+   "id": "2a7d41414c7e",
+   "title": "Après le violent coup d&#039;arrêt de l&#039;année 2026 (avec une chute de 16%), l&#039;or peut-il remonter la pente en 2027? Les analystes voient en tout cas l&#039;once se raPPR (ex Pinault Printemps)ocher à nouveau des 5.000 dollars",
+   "link": "https://www.tradingsat.com/actualites/marches-financiers/apres-le-violent-coup-d-arret-de-l-annee-2026-avec-une-chute-de-16-l-or-peut-il-remonter-la-pente-en-2027-les-analystes-voient-en-tout-cas-l-once-se-rapprocher-a-nouveau-des-5000-dollars-1176091.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-26T07:00+01:00",
+   "themes": [
+    "Marchés"
    ],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-26T08:41+01:00"
+  },
+  {
+   "id": "24c36422b84b",
+   "title": "ETF : les fonds internationaux éligibles au PEA tiennent leurs promesses",
+   "link": "https://www.lemonde.fr/argent/article/2026/12/26/etf-les-fonds-internationaux-eligibles-au-pea-tiennent-leurs-promesses_6825473_1657007.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-26T06:01+01:00",
    "themes": [],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-24T21:01+01:00"
+   "score": 1,
+   "first_seen": "2026-12-26T08:41+01:00"
+  },
+  {
+   "id": "7d54a9a223fe",
+   "title": "Revolut and Monzo account for a quarter of UK bank fraud complaints",
+   "link": "https://www.ft.com/content/c2d34edd-4e66-4bd5-a8b4-ac89245af20b?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-12-26T06:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-26T08:41+01:00"
+  },
+  {
+   "id": "bc1cca5d8540",
+   "title": "China dominates DR Congo mining despite US drive for share of spoils",
+   "link": "https://www.ft.com/content/394c81c5-5f26-4f86-a682-5a9c3c519cee?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-12-26T06:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-26T08:41+01:00"
+  },
+  {
+   "id": "f016ba7cc205",
+   "title": "Quand le coût de l’essence impose de changer de travail ou d’en refuser : « On ne peut pas faire des kilomètres et des kilomètres pour ne rien gagner »",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/26/quand-le-cout-de-l-essence-impose-de-changer-de-travail-ou-d-en-refuser-on-ne-peut-pas-faire-des-kilometres-et-des-kilometres-pour-ne-rien-gagner_6825466_3234.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-26T06:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-26T08:41+01:00"
+  },
+  {
+   "id": "1edbb097f8e3",
+   "title": "The wild year in the world’s hottest stock market",
+   "link": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-12-26T03:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-26T08:41+01:00"
   },
   {
    "id": "b5613691af47",
@@ -984,6 +884,18 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-24T21:01+01:00"
+  },
+  {
+   "id": "46d73c7ec340",
+   "title": "US and China agree to extend trade truce by six months",
+   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-24T15:25+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-26T08:41+01:00"
   },
   {
    "id": "4d3e17ecbcd2",
@@ -1456,236 +1368,6 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-24T14:55+01:00"
-  },
-  {
-   "id": "43c0cf2c7505",
-   "title": "CAC 40  : Ho, Ho, Ho ! Séance écourtée avant le réveillon",
-   "link": "https://www.tradingsat.com/cac-40-FR0003500008/conseils/cac-40-ho-ho-ho-seance-ecourtee-avant-le-reveillon-1176249.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-24T08:34+01:00",
-   "themes": [],
-   "assets": [
-    "cac 40"
-   ],
-   "score": 1,
-   "first_seen": "2026-12-24T08:43+01:00"
-  },
-  {
-   "id": "b9f025166d5c",
-   "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
-   "link": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-24T08:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-24T08:43+01:00"
-  },
-  {
-   "id": "8695fe737934",
-   "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
-   "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-   "source": "CNBC – économie",
-   "reliability": 2,
-   "published": "2026-12-24T07:41+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-24T08:43+01:00"
-  },
-  {
-   "id": "dd4f647b69ce",
-   "title": "Almost four out of 10 pints are short measures",
-   "link": "https://www.bbc.co.uk/news/articles/cq8jj7497jw9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-24T07:25+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-24T08:43+01:00"
-  },
-  {
-   "id": "e7c51aa69d7c",
-   "title": "Record numbers juggling two jobs, university says",
-   "link": "https://www.bbc.co.uk/news/articles/c9gkk75zevkko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-24T07:22+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-24T08:43+01:00"
-  },
-  {
-   "id": "af7d8b1df241",
-   "title": "Nanolab Academy : ils apprennent le spatial en construisant des satellites",
-   "link": "https://air-cosmos.latribune.fr/article/espace/2179114987574/nanolab-academy-ils-apprennent-le-spatial-en-construisant-des-satellites",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-24T07:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-24T08:43+01:00"
-  },
-  {
-   "id": "f1fcdad88b31",
-   "title": "OPINION. « La santé est une affaire d'État : que la présidentielle la traite comme telle ! »",
-   "link": "https://www.latribune.fr/article/idees/4571392938162714/opinion-la-sante-est-une-affaire-detat-que-la-presidentielle-la-traite-comme-telle",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-24T07:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-24T08:43+01:00"
-  },
-  {
-   "id": "78de70c30b4f",
-   "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-   "link": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-24T06:02+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-24T08:43+01:00"
-  },
-  {
-   "id": "9fb49f97fd8c",
-   "title": "UK imports of prefabricated Chinese steel more than doubled in 2026",
-   "link": "https://www.ft.com/content/3e01818c-77a3-499f-b30b-a23d62842be0?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-24T06:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-24T08:43+01:00"
-  },
-  {
-   "id": "94939ba99a15",
-   "title": "Trump family crypto ventures hard hit in digital assets slump",
-   "link": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-24T06:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-24T08:43+01:00"
-  },
-  {
-   "id": "199fbb9ff8ca",
-   "title": "An FT podcast pick: Try Unhedged",
-   "link": "https://www.ft.com/content/77325e2e-033b-458b-ad79-7ecd30fbbc9c?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-24T06:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-24T08:43+01:00"
-  },
-  {
-   "id": "5254dd14327b",
-   "title": "Quand le transporteur de lingots d’or censé livrer en main propre dépose le colis dans la boîte aux lettres",
-   "link": "https://www.lemonde.fr/argent/article/2026/12/24/quand-le-transporteur-de-lingots-d-or-cense-livrer-en-main-propre-depose-le-colis-dans-la-boite-aux-lettres_6825042_1657007.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-24T06:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-24T08:43+01:00"
-  },
-  {
-   "id": "33c1a4f39a6e",
-   "title": "Les bonnes affaires de la famille Trump, entre mélange des genres et enrichissement personnel,  sous surveillance à la veille de Noël",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/24/melange-des-genres-conflit-d-interets-enrichissement-personnel-les-bonnes-affaires-de-la-famille-trump-sous-surveillance-a-la-veille-de-noel_6825043_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-24T06:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-24T08:43+01:00"
-  },
-  {
-   "id": "27d4c60e4618",
-   "title": "Série « Harry Potter » : avant même sa sortie, des polémiques en pagaille",
-   "link": "https://www.lemonde.fr/pixels/article/2026/12/24/serie-harry-potter-avant-meme-sa-sortie-des-polemiques-en-pagaille_6825033_4408996.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-24T05:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-24T08:43+01:00"
-  },
-  {
-   "id": "fc78e5816415",
-   "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-   "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-24T04:20+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-24T08:43+01:00"
-  },
-  {
-   "id": "eb0d583a3e60",
-   "title": "RER B : le trafic restera partiellement interrompu jusqu’à la fin de la semaine après l’incendie à Massy-Palaiseau",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/24/rer-b-le-trafic-restera-partiellement-interrompu-jusqu-a-la-fin-de-la-semaine-apres-l-incendie-a-massy-palaiseau_6824932_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-24T00:33+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-24T08:43+01:00"
-  },
-  {
-   "id": "07b01d7bec9d",
-   "title": "Les Etats-Unis et la Chine prolongent la trêve sur les droits de douane jusqu’en juillet",
-   "link": "https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-et-la-chine-prolongent-la-treve-sur-les-droits-de-douane-jusqu-en-juillet_6824925_3210.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-23T23:29+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-24T08:43+01:00"
-  },
-  {
-   "id": "a0be0a94dd94",
-   "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-   "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-23T23:03+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-24T08:43+01:00"
-  },
-  {
-   "id": "018842a54501",
-   "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-   "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-23T23:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-24T08:43+01:00"
   }
  ],
  "errors": {},

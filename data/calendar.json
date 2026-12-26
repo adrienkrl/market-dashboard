@@ -1,20 +1,7 @@
 {
- "refreshed_at": "2026-12-25T22:35+01:00",
- "updated_at": "2026-12-25T22:35+01:00",
+ "refreshed_at": "2026-12-26T08:41+01:00",
+ "updated_at": "2026-12-26T08:41+01:00",
  "events": [
-  {
-   "id": "boj-2026-12-18",
-   "kind": "cb",
-   "bank": "boj",
-   "label": "BoJ – décision de politique monétaire",
-   "stars": 2,
-   "date": "2026-12-18",
-   "time_paris": null,
-   "series": null,
-   "source": "Calendrier officiel",
-   "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
-   "note": "Heure non fixe (en général fin de matinée à Tokyo, soit tôt le matin à Paris)."
-  },
   {
    "id": "ust-912810UZ9-2026-12-22",
    "kind": "auction",

@@ -1,12 +1,12 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-12-25T22:35+01:00",
-"date": "2026-12-25",
-"jour": "vendredi",
+"genere_le": "2026-12-26T08:41+01:00",
+"date": "2026-12-26",
+"jour": "samedi",
 "drapeaux": {
 "rapport_mensuel_a_ecrire": false,
 "lendemain_reunion": [],
-"vendredi": true
+"vendredi": false
 },
 "chiffres": [
 {
@@ -312,12 +312,12 @@
 "id": "usdcny",
 "groupe": "fx",
 "libelle": "USD/CNY",
-"date": "2026-12-25",
-"valeur": "6,6713",
-"var_1j": "-0,51 %",
-"var_1sem": "-0,51 %",
-"var_ytd": "-4,64 %",
-"var_mois": "+0,11 %"
+"date": "2026-12-26",
+"valeur": "6,6803",
+"var_1j": "+0,13 %",
+"var_1sem": "-0,22 %",
+"var_ytd": "-4,51 %",
+"var_mois": "+0,24 %"
 },
 {
 "id": "dxy",
@@ -548,12 +548,12 @@
 "id": "btc",
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
-"date": "2026-12-25",
-"valeur": "49 752",
-"var_1j": "+1,15 %",
-"var_1sem": "+8,86 %",
-"var_ytd": "-43,15 %",
-"var_mois": "-16,43 %"
+"date": "2026-12-26",
+"valeur": "49 002",
+"var_1j": "-1,71 %",
+"var_1sem": "+4,16 %",
+"var_ytd": "-44,00 %",
+"var_mois": "-17,69 %"
 },
 {
 "id": "us_cpi",
@@ -663,7 +663,26 @@
 "raison": "Données propriétaires S&P Global / HCOB, non redistribuables gratuitement."
 }
 ],
-"agenda_3_jours": [],
+"agenda_3_jours": [
+{
+"date": "2026-12-28",
+"heure_paris": "17:30",
+"evenement": "Adjudication Trésor US – 2-Year Note",
+"importance": 1,
+"consensus": "n.d.",
+"rendement_precedent": "4,700 %",
+"note": "Montant offert : 69 Md$"
+},
+{
+"date": "2026-12-28",
+"heure_paris": "19:00",
+"evenement": "Adjudication Trésor US – 5-Year Note",
+"importance": 1,
+"consensus": "n.d.",
+"rendement_precedent": "4,719 %",
+"note": "Montant offert : 70 Md$"
+}
+],
 "publie_depuis_hier": [],
 "evenements_de_la_semaine": [
 {
@@ -759,19 +778,6 @@
 "heure": "2026-12-25T14:00+01:00"
 },
 {
-"id": "cdd0c91531f2",
-"titre": "UK faces biggest drop in real wages since Liz Truss premiership, economists warn",
-"source": "The Guardian – business",
-"lien": "https://www.theguardian.com/money/2026/dec/24/biggest-drop-real-wages-since-liz-truss-economists-warn",
-"note": 4,
-"themes": [
-"Inflation",
-"Emploi & croissance",
-"Risque & crédit"
-],
-"heure": "2026-12-24T07:00+01:00"
-},
-{
 "id": "aefae5505dea",
 "titre": "En Suisse, Lugano, la capitale européenne du bitcoin secouée par la crise des cryptomonnaies",
 "source": "Le Monde – économie",
@@ -781,17 +787,6 @@
 "Risque & crédit"
 ],
 "heure": "2026-12-24T15:00+01:00"
-},
-{
-"id": "b0ba272e5b1a",
-"titre": "Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
-"source": "Banque du Japon",
-"lien": "http://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
-"note": 3,
-"themes": [
-"Banque centrale"
-],
-"heure": "2026-12-24T04:47+01:00"
 },
 {
 "id": "41df18337015",
@@ -834,6 +829,26 @@
 "note": 2,
 "themes": [],
 "heure": "2026-12-25T08:00+01:00"
+},
+{
+"id": "5a6588cb49dd",
+"titre": "Wine investors toast gains after three years in the red",
+"source": "Financial Times",
+"lien": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1",
+"note": 2,
+"themes": [
+"Marchés"
+],
+"heure": "2026-12-25T06:00+01:00"
+},
+{
+"id": "fb4680330a4d",
+"titre": "Energy-importing countries paid $680bn extra for fuel in 2026",
+"source": "Financial Times",
+"lien": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
+"note": 2,
+"themes": [],
+"heure": "2026-12-25T06:00+01:00"
 }
 ],
 "wraps_du_mois": [
@@ -845,9 +860,9 @@
 "alertes_sources": {},
 "controles_du_mois": {
 "mois": "2026-12",
-"textes_controles": 47,
+"textes_controles": 48,
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "b2f1e8ef66b6aea6"
+"empreinte": "b6cd3862dc878688"
 }
