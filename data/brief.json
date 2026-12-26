@@ -1,6 +1,6 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-12-26T14:05+01:00",
+"genere_le": "2026-12-26T19:06+01:00",
 "date": "2026-12-26",
 "jour": "samedi",
 "drapeaux": {
@@ -313,11 +313,11 @@
 "groupe": "fx",
 "libelle": "USD/CNY",
 "date": "2026-12-26",
-"valeur": "6,6803",
-"var_1j": "+0,13 %",
-"var_1sem": "-0,22 %",
-"var_ytd": "-4,51 %",
-"var_mois": "+0,24 %"
+"valeur": "6,6713",
+"var_1j": "+0,00 %",
+"var_1sem": "-0,35 %",
+"var_ytd": "-4,64 %",
+"var_mois": "+0,11 %"
 },
 {
 "id": "dxy",
@@ -549,11 +549,11 @@
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
 "date": "2026-12-26",
-"valeur": "49 259",
-"var_1j": "-1,20 %",
-"var_1sem": "+4,70 %",
-"var_ytd": "-43,71 %",
-"var_mois": "-17,26 %"
+"valeur": "49 590",
+"var_1j": "-0,53 %",
+"var_1sem": "+5,41 %",
+"var_ytd": "-43,33 %",
+"var_mois": "-16,70 %"
 },
 {
 "id": "us_cpi",
@@ -778,15 +778,46 @@
 "heure": "2026-12-25T14:00+01:00"
 },
 {
-"id": "aefae5505dea",
-"titre": "En Suisse, Lugano, la capitale européenne du bitcoin secouée par la crise des cryptomonnaies",
-"source": "Le Monde – économie",
-"lien": "https://www.lemonde.fr/economie/article/2026/12/24/en-suisse-lugano-la-capitale-europeenne-du-bitcoin-secouee-par-la-crise-des-cryptomonnaies_6825095_3234.html",
-"note": 3,
+"id": "4c3a6dec5441",
+"titre": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
+"source": "MarketWatch",
+"lien": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
+"note": 2,
+"themes": [
+"Marchés"
+],
+"heure": "2026-12-26T18:10+01:00"
+},
+{
+"id": "739f38988ace",
+"titre": "Alerte sécurité sur l'Alpine A390 : Renault ordonne l'arrêt immédiat de plus de 1 100 véhicules en France",
+"source": "La Tribune",
+"lien": "https://www.latribune.fr/article/entreprises-finance/industrie/11049595713138/alerte-securite-sur-lalpine-a390-renault-ordonne-larret-immediat-de-plus-de-1-100-vehicules-en-france",
+"note": 2,
 "themes": [
 "Risque & crédit"
 ],
-"heure": "2026-12-24T15:00+01:00"
+"heure": "2026-12-26T17:32+01:00"
+},
+{
+"id": "a45268f062d2",
+"titre": "The silver dollar: why 50-plus influencers are fashion and beauty’s hottest ticket",
+"source": "The Guardian – business",
+"lien": "https://www.theguardian.com/media/2026/dec/26/silver-dollar-influencers-50-plus-influencers-fashion-beauty",
+"note": 2,
+"themes": [],
+"heure": "2026-12-26T16:00+01:00"
+},
+{
+"id": "2a643b6bc63a",
+"titre": "Buffett's children remain in control at Berkshire... for now",
+"source": "CNBC – marchés",
+"lien": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+"note": 2,
+"themes": [
+"Marchés"
+],
+"heure": "2026-12-26T14:52+01:00"
 },
 {
 "id": "9b02f2a2492d",
@@ -821,37 +852,6 @@
 "Risque & crédit"
 ],
 "heure": "2026-12-26T13:06+01:00"
-},
-{
-"id": "39c34cfe90e8",
-"titre": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
-"source": "The Guardian – business",
-"lien": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
-"note": 2,
-"themes": [
-"Banque centrale"
-],
-"heure": "2026-12-26T12:41+01:00"
-},
-{
-"id": "6389b7c951fa",
-"titre": "China hopes boosting childcare will address looming demographic crisis",
-"source": "The Guardian – business",
-"lien": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
-"note": 2,
-"themes": [
-"Risque & crédit"
-],
-"heure": "2026-12-26T11:00+01:00"
-},
-{
-"id": "d2fa4750c247",
-"titre": "« Mon assistant IA m’envoie un récap à 18 heures, un à 22 heures et un à 7 h 30 »",
-"source": "Le Monde – économie",
-"lien": "https://www.lemonde.fr/m-le-mag/article/2026/12/26/mon-assistant-ia-m-envoie-un-recap-a-18-heures-un-a-22-heures-et-un-a-7-h-30_6825483_4500055.html",
-"note": 2,
-"themes": [],
-"heure": "2026-12-26T10:00+01:00"
 }
 ],
 "wraps_du_mois": [
@@ -867,5 +867,5 @@
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "8933b22138024ab4"
+"empreinte": "3a896d4c012bf8be"
 }
