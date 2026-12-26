@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T19:06+01:00",
+ "updated_at": "2026-12-26T22:50+01:00",
  "keep_hours": 48,
  "items": [
   {
@@ -50,6 +50,20 @@
    "assets": [],
    "score": 4,
    "first_seen": "2026-12-25T14:50+01:00"
+  },
+  {
+   "id": "ce84683c53a7",
+   "title": "BAROMÈTRE 2026. Hugo Clément et Jean-Marc Jancovici plébiscités, la crise climatique au cœur des préoccupations des Français",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/politique/78742393511101/barometre-2026-hugo-clement-et-jean-marc-jancovici-plebiscites-la-crise-climatique-au-coeur-des-preoccupations-des-francais",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-26T19:45+01:00",
+   "themes": [
+    "Risque & crédit"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-26T22:50+01:00"
   },
   {
    "id": "4c3a6dec5441",
@@ -291,18 +305,150 @@
    "first_seen": "2026-12-25T08:42+01:00"
   },
   {
-   "id": "a4706cb61cce",
-   "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
-   "link": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
+   "id": "c95a3dd70a1d",
+   "title": "Finlande : la Russie soupçonnée d’une nouvelle violation de l’espace aérien",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/dans-le-monde/198958102225514/finlande-la-russie-soupconnee-d-une-nouvelle-violation-de-l-espace-aerien",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-26T22:30+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-26T22:50+01:00"
+  },
+  {
+   "id": "d03fdc5c998c",
+   "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+   "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "reliability": 2,
-   "published": "2026-12-24T20:08+01:00",
+   "published": "2026-12-26T20:58+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-26T22:50+01:00"
+  },
+  {
+   "id": "2031527f4f63",
+   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-26T20:15+01:00",
    "themes": [
-    "Marchés"
+    "Budget & souverains"
    ],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-24T21:01+01:00"
+   "score": 1,
+   "first_seen": "2026-12-26T22:50+01:00"
+  },
+  {
+   "id": "a1e2ec48266e",
+   "title": "BAROMÈTRE EXCLUSIF. Léon Marchand seul au monde chez les sportifs les plus marquants de 2026, les femmes toujours dans l’ombre",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/sports/45926209017076/barometre-exclusif-leon-marchand-seul-au-monde-chez-les-sportifs-les-plus-marquants-de-2026-les-femmes-toujours-dans-l-ombre",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-26T20:15+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-26T22:50+01:00"
+  },
+  {
+   "id": "8b6e0b1bfc58",
+   "title": "« Je suis comme n’importe quel gamin de 20 ans » : Paul Seixas, l’espoir du cyclisme français, déjà parmi les sportifs les plus marquants de l’année",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/sports/79863639879072/je-suis-comme-n-importe-quel-gamin-de-20-ans-paul-seixas-l-espoir-du-cyclisme-francais-deja-parmi-les-sportifs-les-plus-marquants-de-l-annee",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-26T20:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-26T22:50+01:00"
+  },
+  {
+   "id": "1f4afdb9c267",
+   "title": "La reprise du trafic du RER B, interrompu au sud de Paris après un incendie, repoussée à une date indéterminée",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/26/la-reprise-du-trafic-du-rer-b-interrompu-au-sud-de-paris-apres-un-incendie-repoussee-a-une-date-indeterminee_6825521_3234.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-26T19:40+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-26T22:50+01:00"
+  },
+  {
+   "id": "7d6654d682de",
+   "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
+   "link": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-26T19:38+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-26T22:50+01:00"
+  },
+  {
+   "id": "f0c5592b8e9c",
+   "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+   "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-26T19:30+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-26T22:50+01:00"
+  },
+  {
+   "id": "8449d5bd3a33",
+   "title": "BAROMÈTRE EXCLUSIF. Céline Dion caracole en tête des artistes les plus marquants de l'année 2026",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/culture-lifestyle/86491045776793/barometre-exclusif-celine-dion-caracole-en-tete-des-artistes-les-plus-marquants-de-lannee-2026",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-26T19:30+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-26T22:50+01:00"
+  },
+  {
+   "id": "10655720cdb5",
+   "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+   "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-26T19:15+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-26T22:50+01:00"
+  },
+  {
+   "id": "3f52678ee10d",
+   "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+   "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-26T19:12+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-26T22:50+01:00"
+  },
+  {
+   "id": "2395f1777a1d",
+   "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-26T19:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-26T22:50+01:00"
   },
   {
    "id": "4e4481722b48",
@@ -1083,116 +1229,6 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-25T08:42+01:00"
-  },
-  {
-   "id": "0e5f33dd6de8",
-   "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
-   "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-24T22:00+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-25T22:35+01:00"
-  },
-  {
-   "id": "437d1477ae41",
-   "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-   "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-24T21:30+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-25T08:42+01:00"
-  },
-  {
-   "id": "b732d9dd861a",
-   "title": "Le BHV Marais et son antenne de Parly 2 vont définitivement fermer leurs portes le 27 décembre au soir",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/24/le-bhv-marais-et-son-antenne-de-parly-2-vont-definitivement-fermer-leurs-portes-le-27-decembre-au-soir_6825127_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-24T21:12+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-25T08:42+01:00"
-  },
-  {
-   "id": "2395f1777a1d",
-   "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-24T21:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-25T08:42+01:00"
-  },
-  {
-   "id": "4718b0985066",
-   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-24T20:30+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-24T21:01+01:00"
-  },
-  {
-   "id": "2289d42ef5c9",
-   "title": "Donald Trump ne mettra pas son veto à la loi restreignant les exportations de puces informatiques",
-   "link": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-s-abstient-de-mettre-son-veto-a-la-loi-restreignant-les-exportations-de-puces-informatiques_6825125_3210.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-24T20:23+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-24T21:01+01:00"
-  },
-  {
-   "id": "0906188ab5b1",
-   "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
-   "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-24T20:16+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-24T21:01+01:00"
-  },
-  {
-   "id": "f3323d96a5e7",
-   "title": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond",
-   "link": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-24T19:33+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-24T21:01+01:00"
-  },
-  {
-   "id": "9c639e95d2e9",
-   "title": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
-   "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-24T19:24+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-24T21:01+01:00"
   }
  ],
  "errors": {},

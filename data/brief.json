@@ -1,6 +1,6 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-12-26T19:06+01:00",
+"genere_le": "2026-12-26T22:51+01:00",
 "date": "2026-12-26",
 "jour": "samedi",
 "drapeaux": {
@@ -279,12 +279,12 @@
 "id": "gbpusd",
 "groupe": "fx",
 "libelle": "GBP/USD",
-"date": "2026-12-25",
-"valeur": "1,2792",
-"var_1j": "+0,33 %",
-"var_1sem": "+0,00 %",
-"var_ytd": "-5,02 %",
-"var_mois": "-2,33 %"
+"date": "2026-12-26",
+"valeur": "1,2796",
+"var_1j": "+0,04 %",
+"var_1sem": "+0,19 %",
+"var_ytd": "-4,98 %",
+"var_mois": "-2,29 %"
 },
 {
 "id": "eurgbp",
@@ -549,11 +549,11 @@
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
 "date": "2026-12-26",
-"valeur": "49 590",
-"var_1j": "-0,53 %",
-"var_1sem": "+5,41 %",
-"var_ytd": "-43,33 %",
-"var_mois": "-16,70 %"
+"valeur": "49 191",
+"var_1j": "-1,33 %",
+"var_1sem": "+4,56 %",
+"var_ytd": "-43,79 %",
+"var_mois": "-17,38 %"
 },
 {
 "id": "us_cpi",
@@ -778,6 +778,17 @@
 "heure": "2026-12-25T14:00+01:00"
 },
 {
+"id": "ce84683c53a7",
+"titre": "BAROMÈTRE 2026. Hugo Clément et Jean-Marc Jancovici plébiscités, la crise climatique au cœur des préoccupations des Français",
+"source": "La Tribune",
+"lien": "https://www.latribune.fr/article/la-tribune-dimanche/politique/78742393511101/barometre-2026-hugo-clement-et-jean-marc-jancovici-plebiscites-la-crise-climatique-au-coeur-des-preoccupations-des-francais",
+"note": 2,
+"themes": [
+"Risque & crédit"
+],
+"heure": "2026-12-26T19:45+01:00"
+},
+{
 "id": "4c3a6dec5441",
 "titre": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
 "source": "MarketWatch",
@@ -841,17 +852,6 @@
 "Risque & crédit"
 ],
 "heure": "2026-12-26T13:35+01:00"
-},
-{
-"id": "ea048dfcdf2b",
-"titre": "Renault immobilise plus de 1 100 Alpine A390, un défaut faisant courir un risque d’incendie du moteur",
-"source": "Le Monde – économie",
-"lien": "https://www.lemonde.fr/economie/article/2026/12/26/renault-immobilise-plus-de-1-100-alpine-a390-un-defaut-faisant-courir-un-risque-d-incendie-du-moteur_6825497_3234.html",
-"note": 2,
-"themes": [
-"Risque & crédit"
-],
-"heure": "2026-12-26T13:06+01:00"
 }
 ],
 "wraps_du_mois": [
@@ -867,5 +867,5 @@
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "3a896d4c012bf8be"
+"empreinte": "172f88cb99e000d5"
 }
