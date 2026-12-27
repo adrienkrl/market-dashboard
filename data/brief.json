@@ -1,6 +1,6 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-12-27T19:31+01:00",
+"genere_le": "2026-12-27T23:53+01:00",
 "date": "2026-12-27",
 "jour": "dimanche",
 "drapeaux": {
@@ -257,67 +257,67 @@
 "id": "eurusd",
 "groupe": "fx",
 "libelle": "EUR/USD",
-"date": "2026-12-25",
-"valeur": "1,0716",
-"var_1j": "+0,39 %",
-"var_1sem": "-0,14 %",
-"var_ytd": "-8,78 %",
-"var_mois": "-1,99 %"
+"date": "2026-12-27",
+"valeur": "1,0700",
+"var_1j": "-0,15 %",
+"var_1sem": "+0,29 %",
+"var_ytd": "-8,92 %",
+"var_mois": "-2,14 %"
 },
 {
 "id": "usdjpy",
 "groupe": "fx",
 "libelle": "USD/JPY",
-"date": "2026-12-25",
-"valeur": "161,80",
-"var_1j": "-0,01 %",
-"var_1sem": "+0,19 %",
-"var_ytd": "+3,44 %",
-"var_mois": "+1,40 %"
+"date": "2026-12-27",
+"valeur": "161,86",
+"var_1j": "+0,04 %",
+"var_1sem": "+0,23 %",
+"var_ytd": "+3,49 %",
+"var_mois": "+1,44 %"
 },
 {
 "id": "gbpusd",
 "groupe": "fx",
 "libelle": "GBP/USD",
 "date": "2026-12-27",
-"valeur": "1,2796",
-"var_1j": "+0,00 %",
-"var_1sem": "+0,19 %",
-"var_ytd": "-4,98 %",
-"var_mois": "-2,29 %"
+"valeur": "1,2798",
+"var_1j": "+0,01 %",
+"var_1sem": "+0,20 %",
+"var_ytd": "-4,97 %",
+"var_mois": "-2,28 %"
 },
 {
 "id": "eurgbp",
 "groupe": "fx",
 "libelle": "EUR/GBP",
-"date": "2026-12-25",
-"valeur": "0,8361",
-"var_1j": "-0,12 %",
-"var_1sem": "-0,33 %",
-"var_ytd": "-4,15 %",
-"var_mois": "+0,15 %"
+"date": "2026-12-27",
+"valeur": "0,8358",
+"var_1j": "-0,03 %",
+"var_1sem": "+0,08 %",
+"var_ytd": "-4,18 %",
+"var_mois": "+0,12 %"
 },
 {
 "id": "usdchf",
 "groupe": "fx",
 "libelle": "USD/CHF",
-"date": "2026-12-25",
-"valeur": "0,8611",
-"var_1j": "-0,50 %",
+"date": "2026-12-27",
+"valeur": "0,8627",
+"var_1j": "+0,18 %",
 "var_1sem": "-0,66 %",
-"var_ytd": "+8,77 %",
-"var_mois": "+2,93 %"
+"var_ytd": "+8,96 %",
+"var_mois": "+3,12 %"
 },
 {
 "id": "usdcny",
 "groupe": "fx",
 "libelle": "USD/CNY",
 "date": "2026-12-27",
-"valeur": "6,6803",
-"var_1j": "+0,13 %",
-"var_1sem": "-0,22 %",
-"var_ytd": "-4,51 %",
-"var_mois": "+0,24 %"
+"valeur": "6,6713",
+"var_1j": "+0,00 %",
+"var_1sem": "-0,35 %",
+"var_ytd": "-4,64 %",
+"var_mois": "+0,11 %"
 },
 {
 "id": "dxy",
@@ -483,11 +483,11 @@
 "groupe": "commo",
 "libelle": "Brent ($/b)",
 "date": "2026-12-24",
-"valeur": "88,22",
-"var_1j": "-2,68 %",
-"var_1sem": "-1,61 %",
-"var_ytd": "+44,98 %",
-"var_mois": "-7,78 %"
+"valeur": "87,94",
+"var_1j": "-2,99 %",
+"var_1sem": "-1,92 %",
+"var_ytd": "+44,52 %",
+"var_mois": "-8,07 %"
 },
 {
 "id": "wti",
@@ -549,11 +549,11 @@
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
 "date": "2026-12-27",
-"valeur": "50 118",
-"var_1j": "+1,66 %",
-"var_1sem": "+8,00 %",
-"var_ytd": "-42,73 %",
-"var_mois": "-15,82 %"
+"valeur": "49 497",
+"var_1j": "+0,40 %",
+"var_1sem": "+6,66 %",
+"var_ytd": "-43,44 %",
+"var_mois": "-16,86 %"
 },
 {
 "id": "us_cpi",
@@ -875,5 +875,5 @@
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "a85f15492a93e001"
+"empreinte": "c356d9952bd31d04"
 }

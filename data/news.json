@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T19:31+01:00",
+ "updated_at": "2026-12-27T23:53+01:00",
  "keep_hours": 48,
  "items": [
   {
@@ -365,6 +365,18 @@
    "first_seen": "2026-12-26T14:05+01:00"
   },
   {
+   "id": "5fb0a309ed8f",
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-27T23:45+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-27T23:53+01:00"
+  },
+  {
    "id": "014a09d0a9ce",
    "title": "Emmanuel Macron et la promesse perdue de lutter contre le déterminisme social",
    "link": "https://www.lemonde.fr/politique/article/2026/12/27/emmanuel-macron-et-la-promesse-perdue-de-lutter-contre-le-determinisme-social_6825900_823448.html",
@@ -475,6 +487,18 @@
    "first_seen": "2026-12-27T19:31+01:00"
   },
   {
+   "id": "b5613691af47",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-27T16:30+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-27T23:53+01:00"
+  },
+  {
    "id": "eef8fcc4be88",
    "title": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
    "link": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
@@ -549,6 +573,18 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-27T19:31+01:00"
+  },
+  {
+   "id": "eec545d8b845",
+   "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+   "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-27T14:15+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-27T23:53+01:00"
   },
   {
    "id": "8abadba118ac",
@@ -1485,42 +1521,6 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-26T08:41+01:00"
-  },
-  {
-   "id": "b5613691af47",
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-25T21:30+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-25T22:35+01:00"
-  },
-  {
-   "id": "eec545d8b845",
-   "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-   "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-25T21:12+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-25T22:35+01:00"
-  },
-  {
-   "id": "ae7151846d47",
-   "title": "New York governor extends moratorium on datacenters until end of 2027",
-   "link": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-25T21:12+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-26T14:05+01:00"
   }
  ],
  "errors": {},
