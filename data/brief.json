@@ -1,6 +1,6 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-12-27T08:41+01:00",
+"genere_le": "2026-12-27T14:18+01:00",
 "date": "2026-12-27",
 "jour": "dimanche",
 "drapeaux": {
@@ -13,7 +13,7 @@
 "id": "fed_upper",
 "groupe": "policy",
 "libelle": "Fed funds – borne haute",
-"date": "2026-12-26",
+"date": "2026-12-27",
 "valeur": "4,00 – 4,25 %",
 "var_1j": "+0 pb",
 "var_1sem": "+0 pb",
@@ -549,11 +549,11 @@
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
 "date": "2026-12-27",
-"valeur": "49 585",
-"var_1j": "+0,58 %",
-"var_1sem": "+6,85 %",
-"var_ytd": "-43,34 %",
-"var_mois": "-16,71 %"
+"valeur": "49 862",
+"var_1j": "+1,14 %",
+"var_1sem": "+7,45 %",
+"var_ytd": "-43,02 %",
+"var_mois": "-16,25 %"
 },
 {
 "id": "us_cpi",
@@ -762,6 +762,17 @@
 "heure": "2026-12-25T15:00+01:00"
 },
 {
+"id": "fa68fb9ec7a0",
+"titre": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
+"source": "MarketWatch",
+"lien": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
+"note": 4,
+"themes": [
+"Risque & crédit"
+],
+"heure": "2026-12-27T14:15+01:00"
+},
+{
 "id": "52aecbdec7e6",
 "titre": "Avec une économie dopée aux exportations, la Chine ne parvient pas à stimuler la consommation des ménages",
 "source": "Le Monde – économie",
@@ -774,17 +785,61 @@
 "heure": "2026-12-25T15:00+01:00"
 },
 {
-"id": "e5f599b959a1",
-"titre": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
+"id": "c6c5400cf5e9",
+"titre": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
 "source": "The Guardian – business",
-"lien": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
-"note": 4,
+"lien": "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
+"note": 3,
 "themes": [
-"Inflation",
-"Risque & crédit",
-"Marchés"
+"Emploi & croissance",
+"Marchés",
+"Budget & souverains"
 ],
-"heure": "2026-12-25T14:00+01:00"
+"heure": "2026-12-27T13:00+01:00"
+},
+{
+"id": "b3d869fb5c2f",
+"titre": "Derrière la croissance de Korean Air, la puissance méconnue du transport aérien sud-coréen",
+"source": "Le Monde – économie",
+"lien": "https://www.lemonde.fr/economie/article/2026/12/27/derriere-la-croissance-de-korean-air-la-puissance-meconnue-du-transport-aerien-sud-coreen_6825880_3234.html",
+"note": 2,
+"themes": [
+"Emploi & croissance"
+],
+"heure": "2026-12-27T14:00+01:00"
+},
+{
+"id": "8a637c500557",
+"titre": "‘These jobs can’t be done by AI’: UK construction in crisis as sector hit by ageing workforce",
+"source": "The Guardian – business",
+"lien": "https://www.theguardian.com/business/2026/dec/27/uk-construction-shortage-ageing-workforce",
+"note": 2,
+"themes": [
+"Risque & crédit"
+],
+"heure": "2026-12-27T13:00+01:00"
+},
+{
+"id": "8c87bd6da0ff",
+"titre": "Mbappé, Theodora et Léna Situations chez les Insoumis, Lagarde chez LR : à chaque électorat ses figures de l’année 2026",
+"source": "La Tribune",
+"lien": "https://www.latribune.fr/article/la-tribune-dimanche/societe/30242865902123/mbappe-theodora-et-lena-situations-chez-les-insoumis-lagarde-chez-lr-a-chaque-electorat-ses-figures-de-l-annee-2026",
+"note": 2,
+"themes": [
+"Banque centrale"
+],
+"heure": "2026-12-27T09:45+01:00"
+},
+{
+"id": "d97cc7d1787e",
+"titre": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
+"source": "The Guardian – business",
+"lien": "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
+"note": 2,
+"themes": [
+"Emploi & croissance"
+],
+"heure": "2026-12-27T09:00+01:00"
 },
 {
 "id": "4bbe84d575a0",
@@ -808,59 +863,6 @@
 "Marchés"
 ],
 "heure": "2026-12-27T06:00+01:00"
-},
-{
-"id": "e31e3a1c61ca",
-"titre": "Hormuz attacks cause ‘catastrophic’ oil spills",
-"source": "Financial Times",
-"lien": "https://www.ft.com/content/ffeec70b-fe7a-4521-8ae0-766c4924646f",
-"note": 2,
-"themes": [
-"Marchés"
-],
-"heure": "2026-12-27T06:00+01:00"
-},
-{
-"id": "ce84683c53a7",
-"titre": "BAROMÈTRE 2026. Hugo Clément et Jean-Marc Jancovici plébiscités, la crise climatique au cœur des préoccupations des Français",
-"source": "La Tribune",
-"lien": "https://www.latribune.fr/article/la-tribune-dimanche/politique/78742393511101/barometre-2026-hugo-clement-et-jean-marc-jancovici-plebiscites-la-crise-climatique-au-coeur-des-preoccupations-des-francais",
-"note": 2,
-"themes": [
-"Risque & crédit"
-],
-"heure": "2026-12-26T19:45+01:00"
-},
-{
-"id": "4c3a6dec5441",
-"titre": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
-"source": "MarketWatch",
-"lien": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
-"note": 2,
-"themes": [
-"Marchés"
-],
-"heure": "2026-12-26T18:10+01:00"
-},
-{
-"id": "739f38988ace",
-"titre": "Alerte sécurité sur l'Alpine A390 : Renault ordonne l'arrêt immédiat de plus de 1 100 véhicules en France",
-"source": "La Tribune",
-"lien": "https://www.latribune.fr/article/entreprises-finance/industrie/11049595713138/alerte-securite-sur-lalpine-a390-renault-ordonne-larret-immediat-de-plus-de-1-100-vehicules-en-france",
-"note": 2,
-"themes": [
-"Risque & crédit"
-],
-"heure": "2026-12-26T17:32+01:00"
-},
-{
-"id": "a45268f062d2",
-"titre": "The silver dollar: why 50-plus influencers are fashion and beauty’s hottest ticket",
-"source": "The Guardian – business",
-"lien": "https://www.theguardian.com/media/2026/dec/26/silver-dollar-influencers-50-plus-influencers-fashion-beauty",
-"note": 2,
-"themes": [],
-"heure": "2026-12-26T16:00+01:00"
 }
 ],
 "wraps_du_mois": [
@@ -876,5 +878,5 @@
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "8f312993eeab915f"
+"empreinte": "a6e5539eb90cfe14"
 }
