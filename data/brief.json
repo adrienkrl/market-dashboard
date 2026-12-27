@@ -1,6 +1,6 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-12-27T14:18+01:00",
+"genere_le": "2026-12-27T19:31+01:00",
 "date": "2026-12-27",
 "jour": "dimanche",
 "drapeaux": {
@@ -313,11 +313,11 @@
 "groupe": "fx",
 "libelle": "USD/CNY",
 "date": "2026-12-27",
-"valeur": "6,6808",
-"var_1j": "+0,14 %",
-"var_1sem": "-0,21 %",
+"valeur": "6,6803",
+"var_1j": "+0,13 %",
+"var_1sem": "-0,22 %",
 "var_ytd": "-4,51 %",
-"var_mois": "+0,25 %"
+"var_mois": "+0,24 %"
 },
 {
 "id": "dxy",
@@ -483,11 +483,11 @@
 "groupe": "commo",
 "libelle": "Brent ($/b)",
 "date": "2026-12-24",
-"valeur": "87,94",
-"var_1j": "-2,99 %",
-"var_1sem": "-1,92 %",
-"var_ytd": "+44,52 %",
-"var_mois": "-8,07 %"
+"valeur": "88,22",
+"var_1j": "-2,68 %",
+"var_1sem": "-1,61 %",
+"var_ytd": "+44,98 %",
+"var_mois": "-7,78 %"
 },
 {
 "id": "wti",
@@ -549,11 +549,11 @@
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
 "date": "2026-12-27",
-"valeur": "49 862",
-"var_1j": "+1,14 %",
-"var_1sem": "+7,45 %",
-"var_ytd": "-43,02 %",
-"var_mois": "-16,25 %"
+"valeur": "50 118",
+"var_1j": "+1,66 %",
+"var_1sem": "+8,00 %",
+"var_ytd": "-42,73 %",
+"var_mois": "-15,82 %"
 },
 {
 "id": "us_cpi",
@@ -749,19 +749,6 @@
 ],
 "top10_actualites": [
 {
-"id": "4712050cd530",
-"titre": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
-"source": "Financial Times",
-"lien": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
-"note": 5,
-"themes": [
-"Banque centrale",
-"Risque & crédit",
-"Marchés"
-],
-"heure": "2026-12-25T15:00+01:00"
-},
-{
 "id": "fa68fb9ec7a0",
 "titre": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
 "source": "MarketWatch",
@@ -773,16 +760,16 @@
 "heure": "2026-12-27T14:15+01:00"
 },
 {
-"id": "52aecbdec7e6",
-"titre": "Avec une économie dopée aux exportations, la Chine ne parvient pas à stimuler la consommation des ménages",
-"source": "Le Monde – économie",
-"lien": "https://www.lemonde.fr/economie/article/2026/12/25/avec-une-economie-dopee-aux-exportations-la-chine-ne-parvient-pas-stimuler-la-consommation-des-menages_6825271_3234.html",
-"note": 4,
+"id": "bc773dc41f84",
+"titre": "AI debt insurance cost surges to record level",
+"source": "Financial Times",
+"lien": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+"note": 3,
 "themes": [
-"Emploi & croissance",
-"Risque & crédit"
+"Risque & crédit",
+"Budget & souverains"
 ],
-"heure": "2026-12-25T15:00+01:00"
+"heure": "2026-12-27T18:00+01:00"
 },
 {
 "id": "c6c5400cf5e9",
@@ -796,6 +783,39 @@
 "Budget & souverains"
 ],
 "heure": "2026-12-27T13:00+01:00"
+},
+{
+"id": "8017b1d6586c",
+"titre": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+"source": "MarketWatch",
+"lien": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+"note": 2,
+"themes": [
+"Marchés"
+],
+"heure": "2026-12-27T19:29+01:00"
+},
+{
+"id": "26e1249889ff",
+"titre": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+"source": "MarketWatch",
+"lien": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+"note": 2,
+"themes": [
+"Marchés"
+],
+"heure": "2026-12-27T16:25+01:00"
+},
+{
+"id": "be1ae3ed7f75",
+"titre": "Boxing Day shopper numbers down almost 10% in UK compared with 2025",
+"source": "The Guardian – business",
+"lien": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather",
+"note": 2,
+"themes": [
+"Budget & souverains"
+],
+"heure": "2026-12-27T14:21+01:00"
 },
 {
 "id": "b3d869fb5c2f",
@@ -840,29 +860,6 @@
 "Emploi & croissance"
 ],
 "heure": "2026-12-27T09:00+01:00"
-},
-{
-"id": "4bbe84d575a0",
-"titre": "The woman who went from bankruptcy to helping others with money woes",
-"source": "BBC Business",
-"lien": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
-"note": 2,
-"themes": [
-"Risque & crédit"
-],
-"heure": "2026-12-27T08:22+01:00"
-},
-{
-"id": "45f133fc388a",
-"titre": "Wall Street’s value stocks beat growth by widest margin in decades",
-"source": "Financial Times",
-"lien": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
-"note": 2,
-"themes": [
-"Emploi & croissance",
-"Marchés"
-],
-"heure": "2026-12-27T06:00+01:00"
 }
 ],
 "wraps_du_mois": [
@@ -878,5 +875,5 @@
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "a6e5539eb90cfe14"
+"empreinte": "a85f15492a93e001"
 }

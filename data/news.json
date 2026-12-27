@@ -1,25 +1,7 @@
 {
- "updated_at": "2026-12-27T14:18+01:00",
+ "updated_at": "2026-12-27T19:31+01:00",
  "keep_hours": 48,
  "items": [
-  {
-   "id": "4712050cd530",
-   "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
-   "link": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-25T15:00+01:00",
-   "themes": [
-    "Banque centrale",
-    "Risque & crédit",
-    "Marchés"
-   ],
-   "assets": [
-    "gold"
-   ],
-   "score": 5,
-   "first_seen": "2026-12-25T20:52+01:00"
-  },
   {
    "id": "fa68fb9ec7a0",
    "title": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
@@ -38,19 +20,19 @@
    "first_seen": "2026-12-27T14:18+01:00"
   },
   {
-   "id": "52aecbdec7e6",
-   "title": "Avec une économie dopée aux exportations, la Chine ne parvient pas à stimuler la consommation des ménages",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/25/avec-une-economie-dopee-aux-exportations-la-chine-ne-parvient-pas-stimuler-la-consommation-des-menages_6825271_3234.html",
-   "source": "Le Monde – économie",
+   "id": "bc773dc41f84",
+   "title": "AI debt insurance cost surges to record level",
+   "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+   "source": "Financial Times",
    "reliability": 2,
-   "published": "2026-12-25T15:00+01:00",
+   "published": "2026-12-27T18:00+01:00",
    "themes": [
-    "Emploi & croissance",
-    "Risque & crédit"
+    "Risque & crédit",
+    "Budget & souverains"
    ],
    "assets": [],
-   "score": 4,
-   "first_seen": "2026-12-25T20:52+01:00"
+   "score": 3,
+   "first_seen": "2026-12-27T19:31+01:00"
   },
   {
    "id": "c6c5400cf5e9",
@@ -67,6 +49,50 @@
    "assets": [],
    "score": 3,
    "first_seen": "2026-12-27T14:18+01:00"
+  },
+  {
+   "id": "8017b1d6586c",
+   "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+   "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-27T19:29+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [
+    "vix"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-27T19:31+01:00"
+  },
+  {
+   "id": "26e1249889ff",
+   "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+   "link": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-27T16:25+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-27T19:31+01:00"
+  },
+  {
+   "id": "be1ae3ed7f75",
+   "title": "Boxing Day shopper numbers down almost 10% in UK compared with 2025",
+   "link": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-27T14:21+01:00",
+   "themes": [
+    "Budget & souverains"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-27T19:31+01:00"
   },
   {
    "id": "b3d869fb5c2f",
@@ -339,18 +365,190 @@
    "first_seen": "2026-12-26T14:05+01:00"
   },
   {
-   "id": "41df18337015",
-   "title": "Présidentielle 2027 : Bercy missionne quatre économistes pour faire des propositions concrètes afin de réduire le déficit",
-   "link": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html",
+   "id": "014a09d0a9ce",
+   "title": "Emmanuel Macron et la promesse perdue de lutter contre le déterminisme social",
+   "link": "https://www.lemonde.fr/politique/article/2026/12/27/emmanuel-macron-et-la-promesse-perdue-de-lutter-contre-le-determinisme-social_6825900_823448.html",
    "source": "Le Monde – économie",
    "reliability": 2,
-   "published": "2026-12-25T19:11+01:00",
+   "published": "2026-12-27T19:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-27T19:31+01:00"
+  },
+  {
+   "id": "05bcf3c20406",
+   "title": "Sur Mars, le rover Curiosity bat tous les records",
+   "link": "https://air-cosmos.latribune.fr/article/espace/55873400889753/sur-mars-le-rover-curiosity-bat-tous-les-records",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-27T18:47+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-27T19:31+01:00"
+  },
+  {
+   "id": "71cfe96350ee",
+   "title": "Affaire Nvidia : ce qu'il faut savoir sur Megaspeed, la société qui va être inculpée à Singapour",
+   "link": "https://www.latribune.fr/article/tech/55728553242889/affaire-nvidia-ce-quil-faut-savoir-sur-megaspeed-la-societe-qui-va-etre-inculpee-a-singapour",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-27T18:47+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-27T19:31+01:00"
+  },
+  {
+   "id": "9a8b624de199",
+   "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+   "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-27T17:45+01:00",
    "themes": [
     "Budget & souverains"
    ],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-25T20:52+01:00"
+   "score": 1,
+   "first_seen": "2026-12-27T19:31+01:00"
+  },
+  {
+   "id": "6d8f48c8eb99",
+   "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
+   "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-27T17:25+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-27T19:31+01:00"
+  },
+  {
+   "id": "1e43075247db",
+   "title": "How snacks are attempting a healthy makeover with a protein injection",
+   "link": "https://www.theguardian.com/food/2026/dec/27/how-snacks-are-attempting-a-healthy-makeover-with-a-protein-injection",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-27T17:20+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-27T19:31+01:00"
+  },
+  {
+   "id": "42f8f8bd74be",
+   "title": "Historic Paris BHV department store closes after 170 years",
+   "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-27T17:09+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-27T19:31+01:00"
+  },
+  {
+   "id": "780f65a01f51",
+   "title": "Britain’s safeguards against AI attacks are too weak | Letters",
+   "link": "https://www.theguardian.com/technology/2026/dec/27/britains-safeguards-against-ai-attacks-are-too-weak",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-27T17:03+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-27T19:31+01:00"
+  },
+  {
+   "id": "2919fede49cf",
+   "title": "Coulée de boue au Pérou, chaleur extrême en Bolivie, inondations au Paraguay… Une partie de l’Amérique latine victime des ravages d'El Niño",
+   "link": "https://www.latribune.fr/article/climat/transitions-ecologiques/18377131503159/coulee-de-boue-au-perou-chaleur-extreme-en-bolivie-inondations-au-paraguay-une-partie-de-l-amerique-latine-victime-des-ravages-del-nino",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-27T16:38+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-27T19:31+01:00"
+  },
+  {
+   "id": "eef8fcc4be88",
+   "title": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
+   "link": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-27T16:18+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-27T19:31+01:00"
+  },
+  {
+   "id": "54a87b59b6b1",
+   "title": "Shein, rachat par les Galeries Lafayette, redressement judiciaire... Quelles sont les grandes dates qui ont marqué l'histoire du BHV ?",
+   "link": "https://www.latribune.fr/article/economie/21132617559697/shein-rachat-par-les-galeries-lafayette-redressement-judiciaire-quelles-sont-les-grandes-dates-qui-ont-marque-lhistoire-du-bhv",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-27T15:41+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-27T19:31+01:00"
+  },
+  {
+   "id": "437d1477ae41",
+   "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+   "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-27T15:15+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-27T19:31+01:00"
+  },
+  {
+   "id": "658d7a55f4e2",
+   "title": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
+   "link": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-27T15:00+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-27T19:31+01:00"
+  },
+  {
+   "id": "16889f5f0d91",
+   "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+   "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-27T15:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-27T19:31+01:00"
+  },
+  {
+   "id": "c432fd0ca666",
+   "title": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
+   "link": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-27T15:00+01:00",
+   "themes": [
+    "Risque & crédit"
+   ],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-27T19:31+01:00"
   },
   {
    "id": "8abadba118ac",
@@ -509,6 +707,18 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-27T14:18+01:00"
+  },
+  {
+   "id": "6aa0d5d7c762",
+   "title": "Record rush to court before no-fault evictions ended",
+   "link": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-27T09:03+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-27T19:31+01:00"
   },
   {
    "id": "78ed97a0bcf2",
@@ -1311,116 +1521,6 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-26T14:05+01:00"
-  },
-  {
-   "id": "23944b6c09e4",
-   "title": "Ladislas Vergne, maire de Chartres : « Seule une action publique forte peut faire contrepoids à la loi du marché »",
-   "link": "https://www.lemonde.fr/idees/article/2026/12/25/ladislas-vergne-maire-de-chartres-seule-une-action-publique-forte-peut-faire-contrepoids-a-la-loi-du-marche_6825297_3232.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-25T19:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-25T20:52+01:00"
-  },
-  {
-   "id": "928704e82a21",
-   "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
-   "link": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-25T18:30+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-26T14:05+01:00"
-  },
-  {
-   "id": "2f71f92ca7c1",
-   "title": "La guerre en Iran a coûté 680 milliards de dollars supplémentaires aux importateurs d'énergie",
-   "link": "https://www.latribune.fr/article/entreprises-finance/energie-environnement/80088081586785/la-guerre-en-iran-a-coute-680-milliards-de-dollars-supplementaires-aux-importateurs-denergie",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-25T17:25+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-25T20:52+01:00"
-  },
-  {
-   "id": "4e39ef586df5",
-   "title": "La télévision contrainte de se transformer pour éviter de disparaître",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/25/la-television-contrainte-de-se-transformer-pour-eviter-de-disparaitre_6825276_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-25T16:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-25T20:52+01:00"
-  },
-  {
-   "id": "1987b7a713ad",
-   "title": "Argent reçu à Noël : faut-il déclarer les cadeaux de ses proches aux impôts ?",
-   "link": "https://www.latribune.fr/article/economie/agroconso/1087316036993/argent-recu-a-noel-faut-il-declarer-les-cadeaux-de-ses-proches-aux-impots",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-25T16:00+01:00",
-   "themes": [
-    "Budget & souverains"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-25T20:52+01:00"
-  },
-  {
-   "id": "72c69288d415",
-   "title": "Etats-Unis : la Chine promet une riposte après les nouvelles restrictions sur les exportations de puces américaines",
-   "link": "https://www.lemonde.fr/international/article/2026/12/25/etats-unis-la-chine-promet-une-riposte-apres-les-nouvelles-restrictions-sur-les-exportations-de-puces-americaines_6825275_3210.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-25T15:43+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-25T20:52+01:00"
-  },
-  {
-   "id": "90aff02431b9",
-   "title": "China warns of global economic chaos over US chip law",
-   "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-25T15:01+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-25T22:35+01:00"
-  },
-  {
-   "id": "147112c6fa4f",
-   "title": "Data centers : Orange signe avec Morrison pour accélérer ses investissements",
-   "link": "https://www.latribune.fr/article/tech/43967736626677/data-centers-orange-signe-avec-morrison-pour-accelerer-ses-investissements",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-25T14:45+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-25T14:50+01:00"
-  },
-  {
-   "id": "9805718d0a2a",
-   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-   "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-25T14:30+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-25T14:50+01:00"
   }
  ],
  "errors": {},
