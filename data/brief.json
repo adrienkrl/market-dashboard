@@ -1,8 +1,8 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-12-26T22:51+01:00",
-"date": "2026-12-26",
-"jour": "samedi",
+"genere_le": "2026-12-27T08:41+01:00",
+"date": "2026-12-27",
+"jour": "dimanche",
 "drapeaux": {
 "rapport_mensuel_a_ecrire": false,
 "lendemain_reunion": [],
@@ -279,9 +279,9 @@
 "id": "gbpusd",
 "groupe": "fx",
 "libelle": "GBP/USD",
-"date": "2026-12-26",
+"date": "2026-12-27",
 "valeur": "1,2796",
-"var_1j": "+0,04 %",
+"var_1j": "+0,00 %",
 "var_1sem": "+0,19 %",
 "var_ytd": "-4,98 %",
 "var_mois": "-2,29 %"
@@ -312,12 +312,12 @@
 "id": "usdcny",
 "groupe": "fx",
 "libelle": "USD/CNY",
-"date": "2026-12-26",
-"valeur": "6,6713",
-"var_1j": "+0,00 %",
-"var_1sem": "-0,35 %",
-"var_ytd": "-4,64 %",
-"var_mois": "+0,11 %"
+"date": "2026-12-27",
+"valeur": "6,6808",
+"var_1j": "+0,14 %",
+"var_1sem": "-0,21 %",
+"var_ytd": "-4,51 %",
+"var_mois": "+0,25 %"
 },
 {
 "id": "dxy",
@@ -483,22 +483,22 @@
 "groupe": "commo",
 "libelle": "Brent ($/b)",
 "date": "2026-12-24",
-"valeur": "90,80",
-"var_1j": "+0,17 %",
-"var_1sem": "+1,27 %",
-"var_ytd": "+49,22 %",
-"var_mois": "-5,08 %"
+"valeur": "87,94",
+"var_1j": "-2,99 %",
+"var_1sem": "-1,92 %",
+"var_ytd": "+44,52 %",
+"var_mois": "-8,07 %"
 },
 {
 "id": "wti",
 "groupe": "commo",
 "libelle": "WTI ($/b)",
 "date": "2026-12-24",
-"valeur": "80,93",
-"var_1j": "-0,44 %",
-"var_1sem": "-0,71 %",
-"var_ytd": "+40,94 %",
-"var_mois": "-1,78 %"
+"valeur": "80,63",
+"var_1j": "-0,81 %",
+"var_1sem": "-1,08 %",
+"var_ytd": "+40,42 %",
+"var_mois": "-2,15 %"
 },
 {
 "id": "ttf",
@@ -516,44 +516,44 @@
 "groupe": "commo",
 "libelle": "Or ($/oz)",
 "date": "2026-12-24",
-"valeur": "3 646,7",
-"var_1j": "+0,78 %",
-"var_1sem": "-2,35 %",
-"var_ytd": "-16,00 %",
-"var_mois": "-0,52 %"
+"valeur": "3 651,5",
+"var_1j": "+0,91 %",
+"var_1sem": "-2,23 %",
+"var_ytd": "-15,89 %",
+"var_mois": "-0,39 %"
 },
 {
 "id": "silver",
 "groupe": "commo",
 "libelle": "Argent ($/oz)",
 "date": "2026-12-24",
-"valeur": "42,42",
-"var_1j": "+2,32 %",
-"var_1sem": "-2,07 %",
-"var_ytd": "-39,51 %",
-"var_mois": "-1,15 %"
+"valeur": "42,81",
+"var_1j": "+3,25 %",
+"var_1sem": "-1,18 %",
+"var_ytd": "-38,96 %",
+"var_mois": "-0,25 %"
 },
 {
 "id": "copper",
 "groupe": "commo",
 "libelle": "Cuivre ($/lb)",
 "date": "2026-12-24",
-"valeur": "5,455",
-"var_1j": "+0,81 %",
-"var_1sem": "+0,80 %",
-"var_ytd": "-3,11 %",
-"var_mois": "-0,13 %"
+"valeur": "5,513",
+"var_1j": "+1,88 %",
+"var_1sem": "+1,87 %",
+"var_ytd": "-2,09 %",
+"var_mois": "+0,92 %"
 },
 {
 "id": "btc",
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
-"date": "2026-12-26",
-"valeur": "49 191",
-"var_1j": "-1,33 %",
-"var_1sem": "+4,56 %",
-"var_ytd": "-43,79 %",
-"var_mois": "-17,38 %"
+"date": "2026-12-27",
+"valeur": "49 585",
+"var_1j": "+0,58 %",
+"var_1sem": "+6,85 %",
+"var_ytd": "-43,34 %",
+"var_mois": "-16,71 %"
 },
 {
 "id": "us_cpi",
@@ -681,6 +681,15 @@
 "consensus": "n.d.",
 "rendement_precedent": "4,719 %",
 "note": "Montant offert : 70 Md$"
+},
+{
+"date": "2026-12-29",
+"heure_paris": "19:00",
+"evenement": "Adjudication Trésor US – 7-Year Note",
+"importance": 1,
+"consensus": "n.d.",
+"rendement_precedent": "4,708 %",
+"note": "Montant offert : 44 Md$"
 }
 ],
 "publie_depuis_hier": [],
@@ -778,6 +787,40 @@
 "heure": "2026-12-25T14:00+01:00"
 },
 {
+"id": "4bbe84d575a0",
+"titre": "The woman who went from bankruptcy to helping others with money woes",
+"source": "BBC Business",
+"lien": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
+"note": 2,
+"themes": [
+"Risque & crédit"
+],
+"heure": "2026-12-27T08:22+01:00"
+},
+{
+"id": "45f133fc388a",
+"titre": "Wall Street’s value stocks beat growth by widest margin in decades",
+"source": "Financial Times",
+"lien": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
+"note": 2,
+"themes": [
+"Emploi & croissance",
+"Marchés"
+],
+"heure": "2026-12-27T06:00+01:00"
+},
+{
+"id": "e31e3a1c61ca",
+"titre": "Hormuz attacks cause ‘catastrophic’ oil spills",
+"source": "Financial Times",
+"lien": "https://www.ft.com/content/ffeec70b-fe7a-4521-8ae0-766c4924646f",
+"note": 2,
+"themes": [
+"Marchés"
+],
+"heure": "2026-12-27T06:00+01:00"
+},
+{
 "id": "ce84683c53a7",
 "titre": "BAROMÈTRE 2026. Hugo Clément et Jean-Marc Jancovici plébiscités, la crise climatique au cœur des préoccupations des Français",
 "source": "La Tribune",
@@ -818,40 +861,6 @@
 "note": 2,
 "themes": [],
 "heure": "2026-12-26T16:00+01:00"
-},
-{
-"id": "2a643b6bc63a",
-"titre": "Buffett's children remain in control at Berkshire... for now",
-"source": "CNBC – marchés",
-"lien": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
-"note": 2,
-"themes": [
-"Marchés"
-],
-"heure": "2026-12-26T14:52+01:00"
-},
-{
-"id": "9b02f2a2492d",
-"titre": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
-"source": "MarketWatch",
-"lien": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
-"note": 2,
-"themes": [
-"Emploi & croissance",
-"Marchés"
-],
-"heure": "2026-12-26T14:01+01:00"
-},
-{
-"id": "09854c2506ee",
-"titre": "These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries",
-"source": "MarketWatch",
-"lien": "https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories",
-"note": 2,
-"themes": [
-"Risque & crédit"
-],
-"heure": "2026-12-26T13:35+01:00"
 }
 ],
 "wraps_du_mois": [
@@ -863,9 +872,9 @@
 "alertes_sources": {},
 "controles_du_mois": {
 "mois": "2026-12",
-"textes_controles": 48,
+"textes_controles": 49,
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "172f88cb99e000d5"
+"empreinte": "8f312993eeab915f"
 }

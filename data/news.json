@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T22:50+01:00",
+ "updated_at": "2026-12-27T08:41+01:00",
  "keep_hours": 48,
  "items": [
   {
@@ -50,6 +50,51 @@
    "assets": [],
    "score": 4,
    "first_seen": "2026-12-25T14:50+01:00"
+  },
+  {
+   "id": "4bbe84d575a0",
+   "title": "The woman who went from bankruptcy to helping others with money woes",
+   "link": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-27T08:22+01:00",
+   "themes": [
+    "Risque & crédit"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-27T08:41+01:00"
+  },
+  {
+   "id": "45f133fc388a",
+   "title": "Wall Street’s value stocks beat growth by widest margin in decades",
+   "link": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-12-27T06:00+01:00",
+   "themes": [
+    "Emploi & croissance",
+    "Marchés"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-27T08:41+01:00"
+  },
+  {
+   "id": "e31e3a1c61ca",
+   "title": "Hormuz attacks cause ‘catastrophic’ oil spills",
+   "link": "https://www.ft.com/content/ffeec70b-fe7a-4521-8ae0-766c4924646f",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-12-27T06:00+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [
+    "oil"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-27T08:41+01:00"
   },
   {
    "id": "ce84683c53a7",
@@ -249,60 +294,138 @@
    "first_seen": "2026-12-25T14:50+01:00"
   },
   {
-   "id": "5888bc85c357",
-   "title": "Liquidity Indicators in the JGB Markets (November)",
-   "link": "http://www.boj.or.jp/en/paym/bond/ryudo.pdf",
-   "source": "Banque du Japon",
-   "reliability": 3,
-   "published": "2026-12-25T08:00+01:00",
+   "id": "237faca9d92e",
+   "title": "Présidentielle 2027 : quels sont les grands événements qui vont rythmer la campagne ?",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/politique/1640794543541814/presidentielle-2027-quels-sont-les-grands-evenements-qui-vont-rythmer-la-campagne",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-27T08:30+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-27T08:41+01:00"
+  },
+  {
+   "id": "850d91efac03",
+   "title": "The parkour coach helping children find their courage",
+   "link": "https://www.bbc.co.uk/news/articles/cqgllkrpj407o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-27T08:20+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-27T08:41+01:00"
+  },
+  {
+   "id": "0be1a47d04f4",
+   "title": "UK air traffic control boss: ‘99.9% of the time it doesn’t go wrong’",
+   "link": "https://www.theguardian.com/world/2026/dec/27/uk-air-traffic-control-nats-bosscalls-to-quit-martin-rolfe-caa",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-27T08:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-27T08:41+01:00"
+  },
+  {
+   "id": "a1eeda6c5ad4",
+   "title": "Pig farrowing crates to be phased out in EU after outcry over animals in cages",
+   "link": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-27T08:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-27T08:41+01:00"
+  },
+  {
+   "id": "0eacbb353b90",
+   "title": "Présidentielle en Serbie : le nouveau pouvoir sous pression entre Moscou et l’UE après l’explosion de Baric",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/planete/36285780290502/presidentielle-en-serbie-le-nouveau-pouvoir-sous-pression-entre-moscou-et-l-ue-apres-l-explosion-de-baric",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-27T07:30+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-27T08:41+01:00"
+  },
+  {
+   "id": "520221498491",
+   "title": "Après l&#039;Eurovision, ce pays triomphe en Bourse avec un indice vedette en hausse de 95% en 2026",
+   "link": "https://www.tradingsat.com/actualites/marches-financiers/apres-l-eurovision-ce-pays-triomphe-en-bourse-avec-un-indice-vedette-en-hausse-de-95-en-2026-1176085.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-27T07:00+01:00",
    "themes": [
     "Marchés"
    ],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-25T08:42+01:00"
+   "score": 1,
+   "first_seen": "2026-12-27T08:41+01:00"
   },
   {
-   "id": "e22076bbe7f6",
-   "title": "Comment les tradeurs de pétrole ont transformé le blocus d’Ormuz en bonus record",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html",
+   "id": "c2abe69328d3",
+   "title": "La rapide montée en puissance de l’industrie du ski chinoise inquiète les acteurs européens du secteur",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/27/la-rapide-montee-en-puissance-de-l-industrie-du-ski-chinoise-inquiete-les-acteurs-europeens-du-secteur_6825691_3234.html",
    "source": "Le Monde – économie",
    "reliability": 2,
-   "published": "2026-12-25T08:00+01:00",
+   "published": "2026-12-27T06:27+01:00",
    "themes": [],
-   "assets": [
-    "petrole"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-25T08:42+01:00"
-  },
-  {
-   "id": "5a6588cb49dd",
-   "title": "Wine investors toast gains after three years in the red",
-   "link": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-25T06:00+01:00",
-   "themes": [
-    "Marchés"
-   ],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-25T08:42+01:00"
+   "score": 1,
+   "first_seen": "2026-12-27T08:41+01:00"
   },
   {
-   "id": "fb4680330a4d",
-   "title": "Energy-importing countries paid $680bn extra for fuel in 2026",
-   "link": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
+   "id": "27e87f59af5d",
+   "title": "Private equity deal with corporate climate data group causes investor disquiet",
+   "link": "https://www.ft.com/content/c2084863-c2c0-41ab-b0be-40e166a62491?syn-25a6b1a6=1",
    "source": "Financial Times",
    "reliability": 2,
-   "published": "2026-12-25T06:00+01:00",
+   "published": "2026-12-27T06:00+01:00",
    "themes": [],
-   "assets": [
-    "oil"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-25T08:42+01:00"
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-27T08:41+01:00"
+  },
+  {
+   "id": "e722deaadacd",
+   "title": "Top trader raises alarm on ‘Balkanisation’ of food supply",
+   "link": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-12-27T06:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-27T08:41+01:00"
+  },
+  {
+   "id": "3839cddf49c4",
+   "title": "Pour que les Français s’aiment encore. L'édito de Bruno Jeudy",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/7240162018738/pour-que-les-francais-s-aiment-encore-ledito-de-bruno-jeudy",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-27T00:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-27T08:41+01:00"
+  },
+  {
+   "id": "7dceaa7940c9",
+   "title": "« L'État d’Israël se dirige vers une guerre civile sanglante » : La stratégie du chaos de Netanyahou",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/dans-le-monde/70089699743695/letat-d-israel-se-dirige-vers-une-guerre-civile-sanglante-la-strategie-du-chaos-de-netanyahou",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-26T23:43+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-27T08:41+01:00"
   },
   {
    "id": "c95a3dd70a1d",
@@ -1167,68 +1290,6 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-25T14:50+01:00"
-  },
-  {
-   "id": "43e0cb177529",
-   "title": "« J’ai découvert les légumes à 20 ans » : comment Jimmy Gressier, champion du monde du 10 000 mètres, concilie performance et plaisir",
-   "link": "https://www.latribune.fr/article/la-tribune-dimanche/sports/56473170795284/j-ai-decouvert-les-legumes-a-20-ans-comment-jimmy-gressier-champion-du-monde-du-10-000-metres-concilie-performance-et-plaisir",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-25T08:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-25T08:42+01:00"
-  },
-  {
-   "id": "f3f703be8340",
-   "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
-   "link": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-25T07:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-25T14:50+01:00"
-  },
-  {
-   "id": "e08956815017",
-   "title": "Pourquoi le fameux mythe boursier du «rallye du père Noël» a du plomb dans l&#039;aile",
-   "link": "https://www.tradingsat.com/actualites/marches-financiers/pourquoi-le-fameux-mythe-boursier-du-rallye-du-pere-noel-a-du-plomb-dans-l-aile-1176072.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-25T06:00+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-25T08:42+01:00"
-  },
-  {
-   "id": "a6231a97974c",
-   "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-   "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-25T01:33+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-25T14:50+01:00"
-  },
-  {
-   "id": "ef5dfdbfe851",
-   "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
-   "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-24T23:54+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-25T08:42+01:00"
   }
  ],
  "errors": {},
