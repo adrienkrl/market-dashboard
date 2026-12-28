@@ -1,6 +1,6 @@
 {
  "refreshed_at": "2026-12-28T08:42+01:00",
- "updated_at": "2026-12-28T08:42+01:00",
+ "updated_at": "2026-12-28T17:41+01:00",
  "events": [
   {
    "id": "ust-912810UZ9-2026-12-22",
@@ -97,7 +97,10 @@
    "source": "TreasuryDirect",
    "url": "https://www.treasurydirect.gov/auctions/upcoming/",
    "previous": 4.7,
-   "previous_date": "2026-11-23"
+   "previous_date": "2026-11-23",
+   "actual": 4.864,
+   "bid_to_cover": 2.47,
+   "change_bp": 16.4
   },
   {
    "id": "ust-91282CSD4-2026-12-28",
