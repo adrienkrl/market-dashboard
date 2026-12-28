@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T23:53+01:00",
+ "updated_at": "2026-12-28T08:42+01:00",
  "keep_hours": 48,
  "items": [
   {
@@ -18,6 +18,20 @@
    ],
    "score": 4,
    "first_seen": "2026-12-27T14:18+01:00"
+  },
+  {
+   "id": "f06b19d609f9",
+   "title": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
+   "link": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+   "source": "Banque du Japon",
+   "reliability": 3,
+   "published": "2026-12-28T00:50+01:00",
+   "themes": [
+    "Banque centrale"
+   ],
+   "assets": [],
+   "score": 3,
+   "first_seen": "2026-12-28T08:42+01:00"
   },
   {
    "id": "bc773dc41f84",
@@ -49,6 +63,78 @@
    "assets": [],
    "score": 3,
    "first_seen": "2026-12-27T14:18+01:00"
+  },
+  {
+   "id": "437e0f1d3580",
+   "title": "L’UE s’apprête à bannir le GNL russe, un embargo aux enjeux conséquents pour l’Europe et la Russie",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/28/l-ue-s-apprete-a-bannir-le-gnl-russe-un-embargo-aux-enjeux-consequents-pour-l-europe-et-la-russie_6826031_3234.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-28T06:12+01:00",
+   "themes": [],
+   "assets": [
+    "gaz"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-28T08:42+01:00"
+  },
+  {
+   "id": "533c845143e7",
+   "title": "Liquidity is not everything in markets",
+   "link": "https://www.ft.com/content/316e35fa-4968-472d-bfae-c5560dc9dea4",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-12-28T06:00+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-28T08:42+01:00"
+  },
+  {
+   "id": "6a2eb1358b83",
+   "title": "TotalEnergies continue de miser sur le GNL russe malgré l’interdiction européenne à venir",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/28/totalenergies-continue-de-miser-sur-le-gnl-russe-malgre-l-interdiction-europeenne-a-venir_6826024_3234.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-28T05:45+01:00",
+   "themes": [],
+   "assets": [
+    "gaz"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-28T08:42+01:00"
+  },
+  {
+   "id": "545cc37738d5",
+   "title": "La France à l’heure du déclassement : enquête sur un modèle qui vacille",
+   "link": "https://www.lemonde.fr/politique/article/2026/12/28/la-france-a-l-heure-du-declassement-enquete-sur-un-modele-qui-vacille_6826021_823448.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-28T05:29+01:00",
+   "themes": [
+    "Budget & souverains"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-28T08:42+01:00"
+  },
+  {
+   "id": "645c1c50532b",
+   "title": "Japan’s megabanks are betting billions on India’s credit boom",
+   "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+   "source": "CNBC – économie",
+   "reliability": 2,
+   "published": "2026-12-28T03:01+01:00",
+   "themes": [
+    "Emploi & croissance"
+   ],
+   "assets": [
+    "dollar"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-28T08:42+01:00"
   },
   {
    "id": "8017b1d6586c",
@@ -363,6 +449,212 @@
    "assets": [],
    "score": 2,
    "first_seen": "2026-12-26T14:05+01:00"
+  },
+  {
+   "id": "2a55b8ceaace",
+   "title": "CAC 40  : Reprise dans le calme",
+   "link": "https://www.tradingsat.com/cac-40-FR0003500008/conseils/cac-40-reprise-dans-le-calme-1176282.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-28T08:30+01:00",
+   "themes": [],
+   "assets": [
+    "cac 40"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-28T08:42+01:00"
+  },
+  {
+   "id": "0726baf3259d",
+   "title": "Megaspeed, la société soupçonnée d’avoir détourné des puces Nvidia vers la Chine, inculpée d’infractions financières à Singapour",
+   "link": "https://www.lemonde.fr/international/article/2026/12/28/megaspeed-la-societe-soupconnee-d-avoir-detourne-des-puces-nvidia-vers-la-chine-inculpee-d-infractions-financieres-a-singapour_6826036_3210.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-28T08:07+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-28T08:42+01:00"
+  },
+  {
+   "id": "bf35bced9295",
+   "title": "Anna Tims’ dishonours list: awards for the year’s worst customer service",
+   "link": "https://www.theguardian.com/money/2026/dec/28/anna-tims-dishonours-list-awards-worst-customer-service",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-28T08:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-28T08:42+01:00"
+  },
+  {
+   "id": "cce177ba17c7",
+   "title": "Private equity is coming for your pension pot",
+   "link": "https://www.ft.com/content/fa6123b4-1ecc-4906-a0f5-cc9a379b6c8a?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-12-28T06:46+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-28T08:42+01:00"
+  },
+  {
+   "id": "6374a69a68d7",
+   "title": "Botched mis-selling redress harms UK reputation",
+   "link": "https://www.ft.com/content/d8989d32-b61d-472d-9beb-707413363beb",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-12-28T06:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-28T08:42+01:00"
+  },
+  {
+   "id": "a8739879797a",
+   "title": "Year in a word: The house",
+   "link": "https://www.ft.com/content/07415b7e-ac43-42e8-ae36-7d0b9039c149?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-12-28T06:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-28T08:42+01:00"
+  },
+  {
+   "id": "707556a2dfaa",
+   "title": "Les Etats-Unis relancent la « guerre des fromages » en encourageant les imitations américaines de produits européens dans les pays tiers",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/28/les-etats-unis-relancent-la-guerre-des-fromages-en-encourageant-les-imitations-americaines-de-produits-europeens-dans-les-pays-tiers_6826029_3234.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-28T06:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-28T08:42+01:00"
+  },
+  {
+   "id": "87752569011e",
+   "title": "Frais bancaires à l’étranger : les banques de réseau affûtent leurs offres",
+   "link": "https://www.lemonde.fr/argent/article/2026/12/28/frais-bancaires-a-l-etranger-les-banques-de-reseau-affutent-leurs-offres_6826027_1657007.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-28T06:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-28T08:42+01:00"
+  },
+  {
+   "id": "5c7a2050e583",
+   "title": "Présidentielle 2027 : la conversion de Marine Le Pen à la retraite par capitalisation laisse toujours des questions en suspens",
+   "link": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-la-conversion-de-marine-le-pen-a-la-retraite-par-capitalisation-laisse-toujours-des-questions-en-suspens_6825988_6205049.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-28T05:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-28T08:42+01:00"
+  },
+  {
+   "id": "8695fe737934",
+   "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
+   "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+   "source": "CNBC – économie",
+   "reliability": 2,
+   "published": "2026-12-28T04:51+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-28T08:42+01:00"
+  },
+  {
+   "id": "176ea3f75694",
+   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+   "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-28T04:37+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-28T08:42+01:00"
+  },
+  {
+   "id": "84366a0996b2",
+   "title": "Gold’s volatile year wreaks havoc on India’s $100bn bullion loan market",
+   "link": "https://www.ft.com/content/2a4a58d4-2a8e-44d8-a56b-89603085c293?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-12-28T03:39+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-28T08:42+01:00"
+  },
+  {
+   "id": "f3166c87aa07",
+   "title": "Donald Trump juge « extrêmement néfaste et dangereuse » la loi restreignant les exportations de puces informatiques",
+   "link": "https://www.lemonde.fr/international/article/2026/12/28/donald-trump-juge-extremement-nefaste-et-dangereuse-la-loi-restreignant-les-exportations-de-puces-informatiques_6825955_3210.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-28T02:08+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-28T08:42+01:00"
+  },
+  {
+   "id": "9805718d0a2a",
+   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-28T02:02+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-28T08:42+01:00"
+  },
+  {
+   "id": "de5ab5422150",
+   "title": "You don't need a receipt - your rights to return Christmas presents",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-28T01:45+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-28T08:42+01:00"
+  },
+  {
+   "id": "a84f35ba83c4",
+   "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+   "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-28T01:15+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-28T08:42+01:00"
+  },
+  {
+   "id": "cd576ba723ac",
+   "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+   "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-27T23:56+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-28T08:42+01:00"
   },
   {
    "id": "5fb0a309ed8f",
@@ -1399,128 +1691,6 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-26T14:05+01:00"
-  },
-  {
-   "id": "66c3345ed5e7",
-   "title": "Are influencers changing the way we see car boot sales?",
-   "link": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-26T08:11+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-26T08:41+01:00"
-  },
-  {
-   "id": "543db0b3224c",
-   "title": "The best dream homes for sale in England, Scotland and Wales  – in pictures",
-   "link": "https://www.theguardian.com/money/gallery/2026/dec/26/best-dream-homes-for-sale-england-scotland-wales",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-26T08:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-26T08:41+01:00"
-  },
-  {
-   "id": "09874ea839f6",
-   "title": "Fewer shoppers expected on UK high streets for Boxing Day sales as households squeezed",
-   "link": "https://www.theguardian.com/business/2026/dec/26/fewer-shoppers-expected-on-uk-high-streets-for-boxing-day-sales-as-households-squeezed",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-26T08:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-26T14:05+01:00"
-  },
-  {
-   "id": "2a7d41414c7e",
-   "title": "Après le violent coup d&#039;arrêt de l&#039;année 2026 (avec une chute de 16%), l&#039;or peut-il remonter la pente en 2027? Les analystes voient en tout cas l&#039;once se raPPR (ex Pinault Printemps)ocher à nouveau des 5.000 dollars",
-   "link": "https://www.tradingsat.com/actualites/marches-financiers/apres-le-violent-coup-d-arret-de-l-annee-2026-avec-une-chute-de-16-l-or-peut-il-remonter-la-pente-en-2027-les-analystes-voient-en-tout-cas-l-once-se-rapprocher-a-nouveau-des-5000-dollars-1176091.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-26T07:00+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-26T08:41+01:00"
-  },
-  {
-   "id": "24c36422b84b",
-   "title": "ETF : les fonds internationaux éligibles au PEA tiennent leurs promesses",
-   "link": "https://www.lemonde.fr/argent/article/2026/12/26/etf-les-fonds-internationaux-eligibles-au-pea-tiennent-leurs-promesses_6825473_1657007.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-26T06:01+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-26T08:41+01:00"
-  },
-  {
-   "id": "7d54a9a223fe",
-   "title": "Revolut and Monzo account for a quarter of UK bank fraud complaints",
-   "link": "https://www.ft.com/content/c2d34edd-4e66-4bd5-a8b4-ac89245af20b?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-26T06:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-26T08:41+01:00"
-  },
-  {
-   "id": "bc1cca5d8540",
-   "title": "China dominates DR Congo mining despite US drive for share of spoils",
-   "link": "https://www.ft.com/content/394c81c5-5f26-4f86-a682-5a9c3c519cee?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-26T06:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-26T08:41+01:00"
-  },
-  {
-   "id": "f016ba7cc205",
-   "title": "Quand le coût de l’essence impose de changer de travail ou d’en refuser : « On ne peut pas faire des kilomètres et des kilomètres pour ne rien gagner »",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/26/quand-le-cout-de-l-essence-impose-de-changer-de-travail-ou-d-en-refuser-on-ne-peut-pas-faire-des-kilometres-et-des-kilometres-pour-ne-rien-gagner_6825466_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-26T06:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-26T08:41+01:00"
-  },
-  {
-   "id": "ce28f65ced0e",
-   "title": "En Syrie, deux ans après la fin du régime Al-Assad, le brumeux marché des pièces de l’organisation Etat islamique, vendues à prix d’or",
-   "link": "https://www.lemonde.fr/m-perso/article/2026/12/26/en-syrie-deux-ans-apres-la-fin-du-regime-al-assad-le-brumeux-marche-des-pieces-de-l-organisation-etat-islamique-vendues-a-prix-d-or_6825467_4497916.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-26T06:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-26T14:05+01:00"
-  },
-  {
-   "id": "1edbb097f8e3",
-   "title": "The wild year in the world’s hottest stock market",
-   "link": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-26T03:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-26T08:41+01:00"
   }
  ],
  "errors": {},

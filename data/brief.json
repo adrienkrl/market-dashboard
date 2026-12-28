@@ -1,8 +1,8 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-12-27T23:53+01:00",
-"date": "2026-12-27",
-"jour": "dimanche",
+"genere_le": "2026-12-28T08:42+01:00",
+"date": "2026-12-28",
+"jour": "lundi",
 "drapeaux": {
 "rapport_mensuel_a_ecrire": false,
 "lendemain_reunion": [],
@@ -46,7 +46,7 @@
 "id": "boj_call",
 "groupe": "policy",
 "libelle": "BoJ – taux call JJ (cible de politique)",
-"date": "2026-12-23",
+"date": "2026-12-24",
 "valeur": "1,48 %",
 "var_1j": "+0 pb",
 "var_1sem": "+25 pb",
@@ -57,12 +57,12 @@
 "id": "estr",
 "groupe": "short",
 "libelle": "€STR",
-"date": "2026-12-23",
-"valeur": "2,70 %",
-"var_1j": "+25 pb",
-"var_1sem": "+25 pb",
-"var_ytd": "+78 pb",
-"var_mois": "+25 pb"
+"date": "2026-12-24",
+"valeur": "2,71 %",
+"var_1j": "+1 pb",
+"var_1sem": "+26 pb",
+"var_ytd": "+79 pb",
+"var_mois": "+26 pb"
 },
 {
 "id": "sofr",
@@ -93,7 +93,8 @@
 "var_1j": "-1 pb",
 "var_1sem": "+18 pb",
 "var_ytd": "+138 pb",
-"var_mois": "+11 pb"
+"var_mois": "+11 pb",
+"attention": "Donnée non mise à jour par la source depuis plusieurs jours"
 },
 {
 "id": "us10y",
@@ -104,7 +105,8 @@
 "var_1j": "+0 pb",
 "var_1sem": "+18 pb",
 "var_ytd": "+84 pb",
-"var_mois": "+9 pb"
+"var_mois": "+9 pb",
+"attention": "Donnée non mise à jour par la source depuis plusieurs jours"
 },
 {
 "id": "us30y",
@@ -115,7 +117,8 @@
 "var_1j": "+0 pb",
 "var_1sem": "+17 pb",
 "var_ytd": "+57 pb",
-"var_mois": "+10 pb"
+"var_mois": "+10 pb",
+"attention": "Donnée non mise à jour par la source depuis plusieurs jours"
 },
 {
 "id": "de2y",
@@ -173,11 +176,11 @@
 "id": "jp10y",
 "groupe": "govt",
 "libelle": "JGB 10 ans",
-"date": "2026-12-24",
+"date": "2026-12-25",
 "valeur": "2,77 %",
-"var_1j": "+0 pb",
-"var_1sem": "+7 pb",
-"var_ytd": "+71 pb",
+"var_1j": "-1 pb",
+"var_1sem": "+3 pb",
+"var_ytd": "+70 pb",
 "var_mois": "+6 pb"
 },
 {
@@ -240,7 +243,8 @@
 "var_1j": "-1 pb",
 "var_1sem": "+18 pb",
 "var_ytd": "+88 pb",
-"var_mois": "-14 pb"
+"var_mois": "-14 pb",
+"attention": "Donnée non mise à jour par la source depuis plusieurs jours"
 },
 {
 "id": "eu_proxy",
@@ -257,78 +261,78 @@
 "id": "eurusd",
 "groupe": "fx",
 "libelle": "EUR/USD",
-"date": "2026-12-27",
-"valeur": "1,0700",
-"var_1j": "-0,15 %",
-"var_1sem": "+0,29 %",
-"var_ytd": "-8,92 %",
-"var_mois": "-2,14 %"
+"date": "2026-12-28",
+"valeur": "1,0685",
+"var_1j": "-0,14 %",
+"var_1sem": "+0,04 %",
+"var_ytd": "-9,04 %",
+"var_mois": "-2,27 %"
 },
 {
 "id": "usdjpy",
 "groupe": "fx",
 "libelle": "USD/JPY",
-"date": "2026-12-27",
-"valeur": "161,86",
-"var_1j": "+0,04 %",
-"var_1sem": "+0,23 %",
-"var_ytd": "+3,49 %",
-"var_mois": "+1,44 %"
+"date": "2026-12-28",
+"valeur": "162,69",
+"var_1j": "+0,51 %",
+"var_1sem": "+0,61 %",
+"var_ytd": "+4,01 %",
+"var_mois": "+1,96 %"
 },
 {
 "id": "gbpusd",
 "groupe": "fx",
 "libelle": "GBP/USD",
-"date": "2026-12-27",
-"valeur": "1,2798",
-"var_1j": "+0,01 %",
-"var_1sem": "+0,20 %",
-"var_ytd": "-4,97 %",
-"var_mois": "-2,28 %"
+"date": "2026-12-28",
+"valeur": "1,2765",
+"var_1j": "-0,25 %",
+"var_1sem": "-0,14 %",
+"var_ytd": "-5,21 %",
+"var_mois": "-2,53 %"
 },
 {
 "id": "eurgbp",
 "groupe": "fx",
 "libelle": "EUR/GBP",
-"date": "2026-12-27",
-"valeur": "0,8358",
-"var_1j": "-0,03 %",
-"var_1sem": "+0,08 %",
-"var_ytd": "-4,18 %",
-"var_mois": "+0,12 %"
+"date": "2026-12-28",
+"valeur": "0,8368",
+"var_1j": "+0,12 %",
+"var_1sem": "+0,16 %",
+"var_ytd": "-4,06 %",
+"var_mois": "+0,24 %"
 },
 {
 "id": "usdchf",
 "groupe": "fx",
 "libelle": "USD/CHF",
-"date": "2026-12-27",
-"valeur": "0,8627",
-"var_1j": "+0,18 %",
-"var_1sem": "-0,66 %",
-"var_ytd": "+8,96 %",
-"var_mois": "+3,12 %"
+"date": "2026-12-28",
+"valeur": "0,8645",
+"var_1j": "+0,21 %",
+"var_1sem": "-0,44 %",
+"var_ytd": "+9,20 %",
+"var_mois": "+3,34 %"
 },
 {
 "id": "usdcny",
 "groupe": "fx",
 "libelle": "USD/CNY",
-"date": "2026-12-27",
-"valeur": "6,6713",
-"var_1j": "+0,00 %",
-"var_1sem": "-0,35 %",
-"var_ytd": "-4,64 %",
-"var_mois": "+0,11 %"
+"date": "2026-12-28",
+"valeur": "6,6832",
+"var_1j": "+0,18 %",
+"var_1sem": "-0,33 %",
+"var_ytd": "-4,47 %",
+"var_mois": "+0,29 %"
 },
 {
 "id": "dxy",
 "groupe": "fx",
 "libelle": "Dollar Index (DXY)",
-"date": "2026-12-24",
-"valeur": "106,06",
-"var_1j": "-0,29 %",
-"var_1sem": "+0,01 %",
-"var_ytd": "+7,92 %",
-"var_mois": "+1,60 %"
+"date": "2026-12-28",
+"valeur": "106,30",
+"var_1j": "+0,23 %",
+"var_1sem": "+0,13 %",
+"var_ytd": "+8,16 %",
+"var_mois": "+1,83 %"
 },
 {
 "id": "spx",
@@ -400,23 +404,23 @@
 "id": "nikkei",
 "groupe": "equity",
 "libelle": "Nikkei 225",
-"date": "2026-12-25",
-"valeur": "60 245,00",
-"var_1j": "-0,61 %",
-"var_1sem": "-0,39 %",
-"var_ytd": "+19,68 %",
-"var_mois": "+0,29 %"
+"date": "2026-12-28",
+"valeur": "59 947,30",
+"var_1j": "-0,49 %",
+"var_1sem": "-2,43 %",
+"var_ytd": "+19,09 %",
+"var_mois": "-0,21 %"
 },
 {
 "id": "hsi",
 "groupe": "equity",
 "libelle": "Hang Seng",
-"date": "2026-12-24",
-"valeur": "22 697,40",
-"var_1j": "+0,46 %",
-"var_1sem": "+3,77 %",
-"var_ytd": "-11,44 %",
-"var_mois": "-0,90 %"
+"date": "2026-12-28",
+"valeur": "22 351,00",
+"var_1j": "-1,53 %",
+"var_1sem": "+0,61 %",
+"var_ytd": "-12,80 %",
+"var_mois": "-2,41 %"
 },
 {
 "id": "em",
@@ -482,23 +486,23 @@
 "id": "brent",
 "groupe": "commo",
 "libelle": "Brent ($/b)",
-"date": "2026-12-24",
-"valeur": "87,94",
-"var_1j": "-2,99 %",
-"var_1sem": "-1,92 %",
-"var_ytd": "+44,52 %",
-"var_mois": "-8,07 %"
+"date": "2026-12-28",
+"valeur": "88,29",
+"var_1j": "-2,76 %",
+"var_1sem": "-2,56 %",
+"var_ytd": "+45,09 %",
+"var_mois": "-7,70 %"
 },
 {
 "id": "wti",
 "groupe": "commo",
 "libelle": "WTI ($/b)",
-"date": "2026-12-24",
-"valeur": "80,63",
-"var_1j": "-0,81 %",
-"var_1sem": "-1,08 %",
-"var_ytd": "+40,42 %",
-"var_mois": "-2,15 %"
+"date": "2026-12-28",
+"valeur": "81,07",
+"var_1j": "+0,17 %",
+"var_1sem": "-1,06 %",
+"var_ytd": "+41,19 %",
+"var_mois": "-1,61 %"
 },
 {
 "id": "ttf",
@@ -515,45 +519,45 @@
 "id": "gold",
 "groupe": "commo",
 "libelle": "Or ($/oz)",
-"date": "2026-12-24",
-"valeur": "3 651,5",
-"var_1j": "+0,91 %",
-"var_1sem": "-2,23 %",
-"var_ytd": "-15,89 %",
-"var_mois": "-0,39 %"
+"date": "2026-12-28",
+"valeur": "3 611,0",
+"var_1j": "-0,98 %",
+"var_1sem": "-0,68 %",
+"var_ytd": "-16,82 %",
+"var_mois": "-1,49 %"
 },
 {
 "id": "silver",
 "groupe": "commo",
 "libelle": "Argent ($/oz)",
-"date": "2026-12-24",
-"valeur": "42,81",
-"var_1j": "+3,25 %",
-"var_1sem": "-1,18 %",
-"var_ytd": "-38,96 %",
-"var_mois": "-0,25 %"
+"date": "2026-12-28",
+"valeur": "41,82",
+"var_1j": "-1,42 %",
+"var_1sem": "-0,25 %",
+"var_ytd": "-40,37 %",
+"var_mois": "-2,56 %"
 },
 {
 "id": "copper",
 "groupe": "commo",
 "libelle": "Cuivre ($/lb)",
-"date": "2026-12-24",
-"valeur": "5,513",
-"var_1j": "+1,88 %",
-"var_1sem": "+1,87 %",
-"var_ytd": "-2,09 %",
-"var_mois": "+0,92 %"
+"date": "2026-12-28",
+"valeur": "5,451",
+"var_1j": "-0,07 %",
+"var_1sem": "+0,65 %",
+"var_ytd": "-3,18 %",
+"var_mois": "-0,20 %"
 },
 {
 "id": "btc",
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
-"date": "2026-12-27",
-"valeur": "49 497",
-"var_1j": "+0,40 %",
-"var_1sem": "+6,66 %",
-"var_ytd": "-43,44 %",
-"var_mois": "-16,86 %"
+"date": "2026-12-28",
+"valeur": "47 893",
+"var_1j": "-2,73 %",
+"var_1sem": "+6,47 %",
+"var_ytd": "-45,27 %",
+"var_mois": "-19,56 %"
 },
 {
 "id": "us_cpi",
@@ -745,6 +749,24 @@
 "bid_to_cover": "2,62",
 "variation": "+34,5 pb",
 "note": "Montant offert : 24 Md$"
+},
+{
+"date": "2026-12-28",
+"heure_paris": "17:30",
+"evenement": "Adjudication Trésor US – 2-Year Note",
+"importance": 1,
+"consensus": "n.d.",
+"rendement_precedent": "4,700 %",
+"note": "Montant offert : 69 Md$"
+},
+{
+"date": "2026-12-28",
+"heure_paris": "19:00",
+"evenement": "Adjudication Trésor US – 5-Year Note",
+"importance": 1,
+"consensus": "n.d.",
+"rendement_precedent": "4,719 %",
+"note": "Montant offert : 70 Md$"
 }
 ],
 "top10_actualites": [
@@ -758,6 +780,17 @@
 "Risque & crédit"
 ],
 "heure": "2026-12-27T14:15+01:00"
+},
+{
+"id": "f06b19d609f9",
+"titre": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
+"source": "Banque du Japon",
+"lien": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+"note": 3,
+"themes": [
+"Banque centrale"
+],
+"heure": "2026-12-28T00:50+01:00"
 },
 {
 "id": "bc773dc41f84",
@@ -785,6 +818,57 @@
 "heure": "2026-12-27T13:00+01:00"
 },
 {
+"id": "437e0f1d3580",
+"titre": "L’UE s’apprête à bannir le GNL russe, un embargo aux enjeux conséquents pour l’Europe et la Russie",
+"source": "Le Monde – économie",
+"lien": "https://www.lemonde.fr/economie/article/2026/12/28/l-ue-s-apprete-a-bannir-le-gnl-russe-un-embargo-aux-enjeux-consequents-pour-l-europe-et-la-russie_6826031_3234.html",
+"note": 2,
+"themes": [],
+"heure": "2026-12-28T06:12+01:00"
+},
+{
+"id": "533c845143e7",
+"titre": "Liquidity is not everything in markets",
+"source": "Financial Times",
+"lien": "https://www.ft.com/content/316e35fa-4968-472d-bfae-c5560dc9dea4",
+"note": 2,
+"themes": [
+"Marchés"
+],
+"heure": "2026-12-28T06:00+01:00"
+},
+{
+"id": "6a2eb1358b83",
+"titre": "TotalEnergies continue de miser sur le GNL russe malgré l’interdiction européenne à venir",
+"source": "Le Monde – économie",
+"lien": "https://www.lemonde.fr/economie/article/2026/12/28/totalenergies-continue-de-miser-sur-le-gnl-russe-malgre-l-interdiction-europeenne-a-venir_6826024_3234.html",
+"note": 2,
+"themes": [],
+"heure": "2026-12-28T05:45+01:00"
+},
+{
+"id": "545cc37738d5",
+"titre": "La France à l’heure du déclassement : enquête sur un modèle qui vacille",
+"source": "Le Monde – économie",
+"lien": "https://www.lemonde.fr/politique/article/2026/12/28/la-france-a-l-heure-du-declassement-enquete-sur-un-modele-qui-vacille_6826021_823448.html",
+"note": 2,
+"themes": [
+"Budget & souverains"
+],
+"heure": "2026-12-28T05:29+01:00"
+},
+{
+"id": "645c1c50532b",
+"titre": "Japan’s megabanks are betting billions on India’s credit boom",
+"source": "CNBC – économie",
+"lien": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+"note": 2,
+"themes": [
+"Emploi & croissance"
+],
+"heure": "2026-12-28T03:01+01:00"
+},
+{
 "id": "8017b1d6586c",
 "titre": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
 "source": "MarketWatch",
@@ -794,72 +878,6 @@
 "Marchés"
 ],
 "heure": "2026-12-27T19:29+01:00"
-},
-{
-"id": "26e1249889ff",
-"titre": "Why history gives the stock market a 74.1% chance of rising again in 2027",
-"source": "MarketWatch",
-"lien": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
-"note": 2,
-"themes": [
-"Marchés"
-],
-"heure": "2026-12-27T16:25+01:00"
-},
-{
-"id": "be1ae3ed7f75",
-"titre": "Boxing Day shopper numbers down almost 10% in UK compared with 2025",
-"source": "The Guardian – business",
-"lien": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather",
-"note": 2,
-"themes": [
-"Budget & souverains"
-],
-"heure": "2026-12-27T14:21+01:00"
-},
-{
-"id": "b3d869fb5c2f",
-"titre": "Derrière la croissance de Korean Air, la puissance méconnue du transport aérien sud-coréen",
-"source": "Le Monde – économie",
-"lien": "https://www.lemonde.fr/economie/article/2026/12/27/derriere-la-croissance-de-korean-air-la-puissance-meconnue-du-transport-aerien-sud-coreen_6825880_3234.html",
-"note": 2,
-"themes": [
-"Emploi & croissance"
-],
-"heure": "2026-12-27T14:00+01:00"
-},
-{
-"id": "8a637c500557",
-"titre": "‘These jobs can’t be done by AI’: UK construction in crisis as sector hit by ageing workforce",
-"source": "The Guardian – business",
-"lien": "https://www.theguardian.com/business/2026/dec/27/uk-construction-shortage-ageing-workforce",
-"note": 2,
-"themes": [
-"Risque & crédit"
-],
-"heure": "2026-12-27T13:00+01:00"
-},
-{
-"id": "8c87bd6da0ff",
-"titre": "Mbappé, Theodora et Léna Situations chez les Insoumis, Lagarde chez LR : à chaque électorat ses figures de l’année 2026",
-"source": "La Tribune",
-"lien": "https://www.latribune.fr/article/la-tribune-dimanche/societe/30242865902123/mbappe-theodora-et-lena-situations-chez-les-insoumis-lagarde-chez-lr-a-chaque-electorat-ses-figures-de-l-annee-2026",
-"note": 2,
-"themes": [
-"Banque centrale"
-],
-"heure": "2026-12-27T09:45+01:00"
-},
-{
-"id": "d97cc7d1787e",
-"titre": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
-"source": "The Guardian – business",
-"lien": "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
-"note": 2,
-"themes": [
-"Emploi & croissance"
-],
-"heure": "2026-12-27T09:00+01:00"
 }
 ],
 "wraps_du_mois": [
@@ -871,9 +889,9 @@
 "alertes_sources": {},
 "controles_du_mois": {
 "mois": "2026-12",
-"textes_controles": 49,
+"textes_controles": 50,
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "c356d9952bd31d04"
+"empreinte": "cd04897185086259"
 }
