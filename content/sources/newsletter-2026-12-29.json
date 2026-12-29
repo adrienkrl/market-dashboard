@@ -1,0 +1,923 @@
+{
+"_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
+"genere_le": "2026-12-28T17:41+01:00",
+"date": "2026-12-28",
+"jour": "lundi",
+"drapeaux": {
+"rapport_mensuel_a_ecrire": false,
+"lendemain_reunion": [],
+"vendredi": false
+},
+"chiffres": [
+{
+"id": "fed_upper",
+"groupe": "policy",
+"libelle": "Fed funds – borne haute",
+"date": "2026-12-28",
+"valeur": "4,00 – 4,25 %",
+"var_1j": "+0 pb",
+"var_1sem": "+0 pb",
+"var_ytd": "+50 pb",
+"var_mois": "+25 pb"
+},
+{
+"id": "ecb_dfr",
+"groupe": "policy",
+"libelle": "BCE – taux de dépôt",
+"date": "2026-12-23",
+"valeur": "2,75 %",
+"var_1j": "+0 pb",
+"var_1sem": "+25 pb",
+"var_ytd": "+75 pb",
+"var_mois": "+25 pb"
+},
+{
+"id": "boe_bank",
+"groupe": "policy",
+"libelle": "BoE – Bank Rate",
+"date": "2026-12-23",
+"valeur": "4,00 %",
+"var_1j": "+0 pb",
+"var_1sem": "+0 pb",
+"var_ytd": "+25 pb",
+"var_mois": "+0 pb"
+},
+{
+"id": "boj_call",
+"groupe": "policy",
+"libelle": "BoJ – taux call JJ (cible de politique)",
+"date": "2026-12-24",
+"valeur": "1,48 %",
+"var_1j": "+0 pb",
+"var_1sem": "+25 pb",
+"var_ytd": "+75 pb",
+"var_mois": "+25 pb"
+},
+{
+"id": "estr",
+"groupe": "short",
+"libelle": "€STR",
+"date": "2026-12-24",
+"valeur": "2,71 %",
+"var_1j": "+1 pb",
+"var_1sem": "+26 pb",
+"var_ytd": "+79 pb",
+"var_mois": "+26 pb"
+},
+{
+"id": "sofr",
+"groupe": "short",
+"libelle": "SOFR",
+"date": "2026-12-24",
+"valeur": "4,22 %",
+"var_1j": "+3 pb",
+"var_1sem": "+5 pb",
+"var_ytd": "+35 pb",
+"var_mois": "+19 pb"
+},
+{
+"id": "euribor3m",
+"groupe": "short",
+"libelle": "Euribor 3M (moy. mensuelle)",
+"date": "2026-11-01",
+"valeur": "2,79 %",
+"var_ytd": "+74 pb",
+"var_1mois": "+15 pb"
+},
+{
+"id": "us2y",
+"groupe": "govt",
+"libelle": "US 2 ans",
+"date": "2026-12-22",
+"valeur": "4,85 %",
+"var_1j": "-1 pb",
+"var_1sem": "+18 pb",
+"var_ytd": "+138 pb",
+"var_mois": "+11 pb",
+"attention": "Donnée non mise à jour par la source depuis plusieurs jours"
+},
+{
+"id": "us10y",
+"groupe": "govt",
+"libelle": "US 10 ans",
+"date": "2026-12-22",
+"valeur": "5,02 %",
+"var_1j": "+0 pb",
+"var_1sem": "+18 pb",
+"var_ytd": "+84 pb",
+"var_mois": "+9 pb",
+"attention": "Donnée non mise à jour par la source depuis plusieurs jours"
+},
+{
+"id": "us30y",
+"groupe": "govt",
+"libelle": "US 30 ans",
+"date": "2026-12-22",
+"valeur": "5,41 %",
+"var_1j": "+0 pb",
+"var_1sem": "+17 pb",
+"var_ytd": "+57 pb",
+"var_mois": "+10 pb",
+"attention": "Donnée non mise à jour par la source depuis plusieurs jours"
+},
+{
+"id": "de2y",
+"groupe": "govt",
+"libelle": "Bund 2 ans",
+"date": "2026-12-28",
+"valeur": "3,07 %",
+"var_1j": "+0 pb",
+"var_1sem": "+3 pb",
+"var_ytd": "+96 pb",
+"var_mois": "+0 pb"
+},
+{
+"id": "de10y",
+"groupe": "govt",
+"libelle": "Bund 10 ans",
+"date": "2026-12-28",
+"valeur": "3,36 %",
+"var_1j": "+4 pb",
+"var_1sem": "+8 pb",
+"var_ytd": "+42 pb",
+"var_mois": "+2 pb"
+},
+{
+"id": "fr10y_m",
+"groupe": "govt",
+"libelle": "OAT 10 ans (moy. mensuelle)",
+"date": "2026-11-01",
+"valeur": "4,81 %",
+"var_ytd": "+125 pb",
+"var_1mois": "-8 pb"
+},
+{
+"id": "it10y_m",
+"groupe": "govt",
+"libelle": "BTP 10 ans (moy. mensuelle)",
+"date": "2026-11-01",
+"valeur": "4,50 %",
+"var_ytd": "+94 pb",
+"var_1mois": "-18 pb"
+},
+{
+"id": "gb10y",
+"groupe": "govt",
+"libelle": "Gilt 10 ans",
+"date": "2026-12-17",
+"valeur": "5,00 %",
+"var_1j": "+7 pb",
+"var_1sem": "-7 pb",
+"var_ytd": "+53 pb",
+"var_mois": "-15 pb",
+"attention": "Donnée non mise à jour par la source depuis plusieurs jours"
+},
+{
+"id": "jp10y",
+"groupe": "govt",
+"libelle": "JGB 10 ans",
+"date": "2026-12-25",
+"valeur": "2,77 %",
+"var_1j": "-1 pb",
+"var_1sem": "+3 pb",
+"var_ytd": "+70 pb",
+"var_mois": "+6 pb"
+},
+{
+"id": "oat_bund",
+"groupe": "spreads",
+"libelle": "Spread OAT – Bund 10 ans (mensuel)",
+"date": "2026-11-01",
+"valeur": "152 pb",
+"var_ytd": "+77 pb",
+"var_1mois": "+4 pb"
+},
+{
+"id": "btp_bund",
+"groupe": "spreads",
+"libelle": "Spread BTP – Bund 10 ans (mensuel)",
+"date": "2026-11-01",
+"valeur": "120 pb",
+"var_ytd": "+46 pb",
+"var_1mois": "-6 pb"
+},
+{
+"id": "us2s10s",
+"groupe": "spreads",
+"libelle": "Pente US 2s10s",
+"date": "2026-12-24",
+"valeur": "19 pb",
+"var_1j": "+2 pb",
+"var_1sem": "+1 pb",
+"var_ytd": "-52 pb",
+"var_mois": "+0 pb"
+},
+{
+"id": "de2s10s",
+"groupe": "spreads",
+"libelle": "Pente Allemagne 2s10s",
+"date": "2026-12-28",
+"valeur": "29 pb",
+"var_1j": "+4 pb",
+"var_1sem": "+5 pb",
+"var_ytd": "-54 pb",
+"var_mois": "+2 pb"
+},
+{
+"id": "us_be10",
+"groupe": "expect",
+"libelle": "Point mort d'inflation US 10 ans",
+"date": "2026-12-24",
+"valeur": "2,17 %",
+"var_1j": "+0 pb",
+"var_1sem": "+4 pb",
+"var_ytd": "-8 pb",
+"var_mois": "+2 pb"
+},
+{
+"id": "us_proxy",
+"groupe": "expect",
+"libelle": "Proxy : US 2 ans – Fed (milieu)",
+"date": "2026-12-22",
+"valeur": "72 pb",
+"var_1j": "-1 pb",
+"var_1sem": "+18 pb",
+"var_ytd": "+88 pb",
+"var_mois": "-14 pb",
+"attention": "Donnée non mise à jour par la source depuis plusieurs jours"
+},
+{
+"id": "eu_proxy",
+"groupe": "expect",
+"libelle": "Proxy : Bund 2 ans – taux de dépôt BCE",
+"date": "2026-12-28",
+"valeur": "32 pb",
+"var_1j": "+0 pb",
+"var_1sem": "-22 pb",
+"var_ytd": "+21 pb",
+"var_mois": "-25 pb"
+},
+{
+"id": "eurusd",
+"groupe": "fx",
+"libelle": "EUR/USD",
+"date": "2026-12-28",
+"valeur": "1,0674",
+"var_1j": "-0,25 %",
+"var_1sem": "-0,07 %",
+"var_ytd": "-9,14 %",
+"var_mois": "-2,38 %"
+},
+{
+"id": "usdjpy",
+"groupe": "fx",
+"libelle": "USD/JPY",
+"date": "2026-12-28",
+"valeur": "162,69",
+"var_1j": "+0,51 %",
+"var_1sem": "+0,61 %",
+"var_ytd": "+4,01 %",
+"var_mois": "+1,96 %"
+},
+{
+"id": "gbpusd",
+"groupe": "fx",
+"libelle": "GBP/USD",
+"date": "2026-12-28",
+"valeur": "1,2769",
+"var_1j": "-0,22 %",
+"var_1sem": "-0,11 %",
+"var_ytd": "-5,18 %",
+"var_mois": "-2,50 %"
+},
+{
+"id": "eurgbp",
+"groupe": "fx",
+"libelle": "EUR/GBP",
+"date": "2026-12-28",
+"valeur": "0,8356",
+"var_1j": "-0,03 %",
+"var_1sem": "+0,02 %",
+"var_ytd": "-4,20 %",
+"var_mois": "+0,10 %"
+},
+{
+"id": "usdchf",
+"groupe": "fx",
+"libelle": "USD/CHF",
+"date": "2026-12-28",
+"valeur": "0,8646",
+"var_1j": "+0,22 %",
+"var_1sem": "-0,43 %",
+"var_ytd": "+9,21 %",
+"var_mois": "+3,35 %"
+},
+{
+"id": "usdcny",
+"groupe": "fx",
+"libelle": "USD/CNY",
+"date": "2026-12-28",
+"valeur": "6,6705",
+"var_1j": "-0,01 %",
+"var_1sem": "-0,52 %",
+"var_ytd": "-4,65 %",
+"var_mois": "+0,10 %"
+},
+{
+"id": "dxy",
+"groupe": "fx",
+"libelle": "Dollar Index (DXY)",
+"date": "2026-12-28",
+"valeur": "106,38",
+"var_1j": "+0,30 %",
+"var_1sem": "+0,21 %",
+"var_ytd": "+8,24 %",
+"var_mois": "+1,91 %"
+},
+{
+"id": "spx",
+"groupe": "equity",
+"libelle": "S&P 500",
+"date": "2026-12-28",
+"valeur": "7 396,03",
+"var_1j": "-0,47 %",
+"var_1sem": "+0,64 %",
+"var_ytd": "+8,04 %",
+"var_mois": "+0,70 %"
+},
+{
+"id": "ndx",
+"groupe": "equity",
+"libelle": "Nasdaq 100",
+"date": "2026-12-28",
+"valeur": "27 765,20",
+"var_1j": "-0,85 %",
+"var_1sem": "-0,48 %",
+"var_ytd": "+9,96 %",
+"var_mois": "+2,59 %"
+},
+{
+"id": "sx5e",
+"groupe": "equity",
+"libelle": "Euro Stoxx 50",
+"date": "2026-12-28",
+"valeur": "6 282,36",
+"var_1j": "+0,40 %",
+"var_1sem": "+1,98 %",
+"var_ytd": "+8,39 %",
+"var_mois": "+3,12 %"
+},
+{
+"id": "cac",
+"groupe": "equity",
+"libelle": "CAC 40",
+"date": "2026-12-28",
+"valeur": "8 391,36",
+"var_1j": "+0,11 %",
+"var_1sem": "+2,07 %",
+"var_ytd": "+2,97 %",
+"var_mois": "+2,96 %"
+},
+{
+"id": "dax",
+"groupe": "equity",
+"libelle": "DAX",
+"date": "2026-12-28",
+"valeur": "26 439,90",
+"var_1j": "+0,51 %",
+"var_1sem": "+2,53 %",
+"var_ytd": "+7,96 %",
+"var_mois": "+4,20 %"
+},
+{
+"id": "ftse",
+"groupe": "equity",
+"libelle": "FTSE 100",
+"date": "2026-12-24",
+"valeur": "10 938,00",
+"var_1j": "+0,28 %",
+"var_1sem": "+3,22 %",
+"var_ytd": "+10,14 %",
+"var_mois": "+2,27 %"
+},
+{
+"id": "nikkei",
+"groupe": "equity",
+"libelle": "Nikkei 225",
+"date": "2026-12-28",
+"valeur": "59 947,30",
+"var_1j": "-0,49 %",
+"var_1sem": "-2,43 %",
+"var_ytd": "+19,09 %",
+"var_mois": "-0,21 %"
+},
+{
+"id": "hsi",
+"groupe": "equity",
+"libelle": "Hang Seng",
+"date": "2026-12-28",
+"valeur": "22 351,00",
+"var_1j": "-1,53 %",
+"var_1sem": "+0,61 %",
+"var_ytd": "-12,80 %",
+"var_mois": "-2,41 %"
+},
+{
+"id": "em",
+"groupe": "equity",
+"libelle": "MSCI EM (proxy ETF EEM, $)",
+"date": "2026-12-28",
+"valeur": "56,41",
+"var_1j": "-1,22 %",
+"var_1sem": "-1,96 %",
+"var_ytd": "+3,12 %",
+"var_mois": "-5,60 %"
+},
+{
+"id": "vix",
+"groupe": "vol",
+"libelle": "VIX",
+"date": "2026-12-28",
+"valeur": "16,19",
+"var_1j": "+9,24 %",
+"var_1sem": "-4,76 %",
+"var_ytd": "+8,29 %",
+"var_mois": "-26,28 %"
+},
+{
+"id": "move",
+"groupe": "vol",
+"libelle": "MOVE (vol. taux US)",
+"date": "2026-12-28",
+"valeur": "90,27",
+"var_1j": "+9,12 %",
+"var_1sem": "+3,85 %",
+"var_ytd": "+41,14 %",
+"var_mois": "-4,34 %"
+},
+{
+"id": "us_ig",
+"groupe": "credit",
+"libelle": "OAS Investment Grade US",
+"date": "2026-12-24",
+"var_1j": "+0 pb",
+"var_1sem": "-3 pb",
+"var_ytd": "+17 pb"
+},
+{
+"id": "us_hy",
+"groupe": "credit",
+"libelle": "OAS High Yield US",
+"date": "2026-12-24",
+"var_1j": "-2 pb",
+"var_1sem": "-18 pb",
+"var_ytd": "+72 pb"
+},
+{
+"id": "eu_hy",
+"groupe": "credit",
+"libelle": "OAS High Yield euro",
+"date": "2026-12-24",
+"var_1j": "+0 pb",
+"var_1sem": "-13 pb",
+"var_ytd": "+82 pb"
+},
+{
+"id": "brent",
+"groupe": "commo",
+"libelle": "Brent ($/b)",
+"date": "2026-12-28",
+"valeur": "87,47",
+"var_1j": "-3,67 %",
+"var_1sem": "-3,47 %",
+"var_ytd": "+43,75 %",
+"var_mois": "-8,56 %"
+},
+{
+"id": "wti",
+"groupe": "commo",
+"libelle": "WTI ($/b)",
+"date": "2026-12-28",
+"valeur": "79,55",
+"var_1j": "-1,71 %",
+"var_1sem": "-2,92 %",
+"var_ytd": "+38,54 %",
+"var_mois": "-3,46 %"
+},
+{
+"id": "ttf",
+"groupe": "commo",
+"libelle": "Gaz TTF (€/MWh)",
+"date": "2026-12-28",
+"valeur": "65,95",
+"var_1j": "+3,31 %",
+"var_1sem": "-3,61 %",
+"var_ytd": "+134,19 %",
+"var_mois": "-23,16 %"
+},
+{
+"id": "gold",
+"groupe": "commo",
+"libelle": "Or ($/oz)",
+"date": "2026-12-28",
+"valeur": "3 601,7",
+"var_1j": "-1,23 %",
+"var_1sem": "-0,94 %",
+"var_ytd": "-17,03 %",
+"var_mois": "-1,75 %"
+},
+{
+"id": "silver",
+"groupe": "commo",
+"libelle": "Argent ($/oz)",
+"date": "2026-12-28",
+"valeur": "41,89",
+"var_1j": "-1,26 %",
+"var_1sem": "-0,08 %",
+"var_ytd": "-40,27 %",
+"var_mois": "-2,40 %"
+},
+{
+"id": "copper",
+"groupe": "commo",
+"libelle": "Cuivre ($/lb)",
+"date": "2026-12-28",
+"valeur": "5,465",
+"var_1j": "+0,19 %",
+"var_1sem": "+0,91 %",
+"var_ytd": "-2,92 %",
+"var_mois": "+0,06 %"
+},
+{
+"id": "btc",
+"groupe": "commo",
+"libelle": "Bitcoin ($)",
+"date": "2026-12-28",
+"valeur": "48 339",
+"var_1j": "-1,82 %",
+"var_1sem": "+7,46 %",
+"var_ytd": "-44,76 %",
+"var_mois": "-18,81 %"
+},
+{
+"id": "us_cpi",
+"groupe": "macro",
+"libelle": "CPI US (a/a)",
+"date": "2026-11-01",
+"valeur": "3,7 %",
+"precedent": "3,7 %"
+},
+{
+"id": "us_core_cpi",
+"groupe": "macro",
+"libelle": "CPI US core (a/a)",
+"date": "2026-11-01",
+"valeur": "2,9 %",
+"precedent": "2,6 %"
+},
+{
+"id": "us_core_pce",
+"groupe": "macro",
+"libelle": "PCE core US (a/a)",
+"date": "2026-11-01",
+"valeur": "3,4 %",
+"precedent": "3,3 %"
+},
+{
+"id": "ea_hicp",
+"groupe": "macro",
+"libelle": "HICP zone euro (a/a)",
+"date": "2026-11-01",
+"valeur": "3,7 %",
+"precedent": "4,0 %"
+},
+{
+"id": "ea_core",
+"groupe": "macro",
+"libelle": "HICP core zone euro (a/a)",
+"date": "2026-11-01",
+"valeur": "2,4 %",
+"precedent": "2,6 %"
+},
+{
+"id": "fr_hicp",
+"groupe": "macro",
+"libelle": "Inflation France – IPCH (a/a)",
+"date": "2026-11-01",
+"valeur": "3,1 %",
+"precedent": "3,7 %"
+},
+{
+"id": "nfp",
+"groupe": "macro",
+"libelle": "NFP US (créations, milliers)",
+"date": "2026-11-01",
+"valeur": "-6 k",
+"precedent": "144 k"
+},
+{
+"id": "us_unemp",
+"groupe": "macro",
+"libelle": "Chômage US",
+"date": "2026-11-01",
+"valeur": "4,0 %",
+"precedent": "4,1 %"
+},
+{
+"id": "ea_unemp",
+"groupe": "macro",
+"libelle": "Chômage zone euro",
+"date": "2026-10-01",
+"valeur": "6,6 %",
+"precedent": "6,5 %",
+"attention": "Donnée non mise à jour par la source depuis plusieurs jours"
+},
+{
+"id": "us_gdp",
+"groupe": "macro",
+"libelle": "PIB US (t/t annualisé)",
+"date": "2026-07-01",
+"valeur": "4,3 %",
+"precedent": "2,2 %"
+},
+{
+"id": "ea_gdp",
+"groupe": "macro",
+"libelle": "PIB zone euro (t/t)",
+"date": "2026-07-01",
+"valeur": "0,4 %",
+"precedent": "0,7 %"
+}
+],
+"indisponibles": [
+{
+"label": "VSTOXX",
+"raison": "Aucune source gratuite stable (ticker Yahoo retiré, données STOXX sous licence)."
+},
+{
+"label": "OAS Investment Grade euro",
+"raison": "Série non diffusée sur FRED ; iTraxx Main payant."
+},
+{
+"label": "PIB Chine",
+"raison": "Pas d'API gratuite à jour (la série OCDE sur FRED s'arrête en 2023)."
+},
+{
+"label": "PMI composites",
+"raison": "Données propriétaires S&P Global / HCOB, non redistribuables gratuitement."
+}
+],
+"agenda_3_jours": [
+{
+"date": "2026-12-28",
+"heure_paris": "17:30",
+"evenement": "Adjudication Trésor US – 2-Year Note",
+"importance": 1,
+"consensus": "n.d.",
+"rendement_precedent": "4,700 %",
+"rendement_servi": "4,864 %",
+"bid_to_cover": "2,47",
+"variation": "+16,4 pb",
+"note": "Montant offert : 69 Md$"
+},
+{
+"date": "2026-12-28",
+"heure_paris": "19:00",
+"evenement": "Adjudication Trésor US – 5-Year Note",
+"importance": 1,
+"consensus": "n.d.",
+"rendement_precedent": "4,719 %",
+"note": "Montant offert : 70 Md$"
+},
+{
+"date": "2026-12-29",
+"heure_paris": "19:00",
+"evenement": "Adjudication Trésor US – 7-Year Note",
+"importance": 1,
+"consensus": "n.d.",
+"rendement_precedent": "4,708 %",
+"note": "Montant offert : 44 Md$"
+}
+],
+"publie_depuis_hier": [
+{
+"date": "2026-12-28",
+"heure_paris": "17:30",
+"evenement": "Adjudication Trésor US – 2-Year Note",
+"importance": 1,
+"consensus": "n.d.",
+"rendement_precedent": "4,700 %",
+"rendement_servi": "4,864 %",
+"bid_to_cover": "2,47",
+"variation": "+16,4 pb",
+"note": "Montant offert : 69 Md$"
+}
+],
+"evenements_de_la_semaine": [
+{
+"date": "2026-12-22",
+"heure_paris": "19:00",
+"evenement": "Adjudication Trésor US – 19-Year 11-Month Bond",
+"importance": 2,
+"consensus": "n.d.",
+"rendement_precedent": "5,459 %",
+"rendement_servi": "5,440 %",
+"bid_to_cover": "2,80",
+"variation": "-1,9 pb",
+"note": "Montant offert : 13 Md$"
+},
+{
+"date": "2026-12-23",
+"heure_paris": "14:30",
+"evenement": "PCE core US (revenus et dépenses)",
+"importance": 3,
+"consensus": "n.d.",
+"valeurs": [
+{
+"serie": "PCE core US (a/a)",
+"precedent": "3,3 %",
+"reel": "3,4 %",
+"reel_moins_precedent": "+0,1 pt"
+}
+]
+},
+{
+"date": "2026-12-23",
+"heure_paris": "14:30",
+"evenement": "PIB US",
+"importance": 2,
+"consensus": "n.d.",
+"valeurs": [
+{
+"serie": "PIB US (t/t annualisé)",
+"precedent": "4,3 %"
+}
+]
+},
+{
+"date": "2026-12-23",
+"heure_paris": "19:00",
+"evenement": "Adjudication Trésor US – 4-Year 10-Month TIPS",
+"importance": 1,
+"consensus": "n.d.",
+"rendement_precedent": "2,367 %",
+"rendement_servi": "2,712 %",
+"bid_to_cover": "2,62",
+"variation": "+34,5 pb",
+"note": "Montant offert : 24 Md$"
+},
+{
+"date": "2026-12-28",
+"heure_paris": "17:30",
+"evenement": "Adjudication Trésor US – 2-Year Note",
+"importance": 1,
+"consensus": "n.d.",
+"rendement_precedent": "4,700 %",
+"rendement_servi": "4,864 %",
+"bid_to_cover": "2,47",
+"variation": "+16,4 pb",
+"note": "Montant offert : 69 Md$"
+},
+{
+"date": "2026-12-28",
+"heure_paris": "19:00",
+"evenement": "Adjudication Trésor US – 5-Year Note",
+"importance": 1,
+"consensus": "n.d.",
+"rendement_precedent": "4,719 %",
+"note": "Montant offert : 70 Md$"
+}
+],
+"top10_actualites": [
+{
+"id": "eb8adc93e3c0",
+"titre": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
+"source": "The Guardian – business",
+"lien": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
+"note": 4,
+"themes": [
+"Emploi & croissance",
+"Risque & crédit"
+],
+"heure": "2026-12-28T01:01+01:00"
+},
+{
+"id": "fa68fb9ec7a0",
+"titre": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
+"source": "MarketWatch",
+"lien": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
+"note": 4,
+"themes": [
+"Risque & crédit"
+],
+"heure": "2026-12-27T14:15+01:00"
+},
+{
+"id": "e3cc5c5b2aa8",
+"titre": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
+"source": "MarketWatch",
+"lien": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories",
+"note": 3,
+"themes": [
+"Banque centrale",
+"Marchés"
+],
+"heure": "2026-12-28T16:01+01:00"
+},
+{
+"id": "f06b19d609f9",
+"titre": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
+"source": "Banque du Japon",
+"lien": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+"note": 3,
+"themes": [
+"Banque centrale"
+],
+"heure": "2026-12-28T00:50+01:00"
+},
+{
+"id": "bc773dc41f84",
+"titre": "AI debt insurance cost surges to record level",
+"source": "Financial Times",
+"lien": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+"note": 3,
+"themes": [
+"Risque & crédit",
+"Budget & souverains"
+],
+"heure": "2026-12-27T18:00+01:00"
+},
+{
+"id": "c6c5400cf5e9",
+"titre": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
+"source": "The Guardian – business",
+"lien": "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
+"note": 3,
+"themes": [
+"Emploi & croissance",
+"Marchés",
+"Budget & souverains"
+],
+"heure": "2026-12-27T13:00+01:00"
+},
+{
+"id": "7f3d04043b5d",
+"titre": "Markets face two new threats as a wild year draws to a close",
+"source": "MarketWatch",
+"lien": "https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff?mod=mw_rss_topstories",
+"note": 2,
+"themes": [
+"Marchés"
+],
+"heure": "2026-12-28T16:39+01:00"
+},
+{
+"id": "0225671a52ad",
+"titre": "« Il importe, en tant qu’investisseur, de se questionner sur le rôle, la finalité et l’impact de notre investissement au sein de la société »",
+"source": "Le Monde – économie",
+"lien": "https://www.lemonde.fr/idees/article/2026/12/28/il-importe-en-tant-qu-investisseur-de-se-questionner-sur-le-role-la-finalite-et-l-impact-de-notre-investissement-au-sein-de-la-societe_6826066_3232.html",
+"note": 2,
+"themes": [
+"Marchés"
+],
+"heure": "2026-12-28T16:30+01:00"
+},
+{
+"id": "5eb98f782d8a",
+"titre": "These are the surprising, affordable places with strong job markets that young families are moving to as living costs climb",
+"source": "MarketWatch",
+"lien": "https://www.marketwatch.com/story/these-are-the-surprising-affordable-places-with-strong-job-markets-that-young-families-are-moving-to-as-living-costs-climb-7584188d?mod=mw_rss_topstories",
+"note": 2,
+"themes": [
+"Marchés"
+],
+"heure": "2026-12-28T16:15+01:00"
+},
+{
+"id": "5d7a0d9a9787",
+"titre": "Bercy mise sur des idées de l'étranger pour désamorcer la bombe budgétaire en 2027",
+"source": "La Tribune",
+"lien": "https://www.latribune.fr/article/economie/finances-publiques/35600906374548/bercy-mise-sur-des-idees-de-letranger-pour-desamorcer-la-bombe-budgetaire-en-2027",
+"note": 2,
+"themes": [
+"Risque & crédit",
+"Budget & souverains"
+],
+"heure": "2026-12-28T16:10+01:00"
+}
+],
+"wraps_du_mois": [
+"content/wraps/2026-12-04.md",
+"content/wraps/2026-12-11.md",
+"content/wraps/2026-12-18.md",
+"content/wraps/2026-12-25.md"
+],
+"alertes_sources": {},
+"controles_du_mois": {
+"mois": "2026-12",
+"textes_controles": 50,
+"textes_avec_ecarts": 0,
+"ecarts": []
+},
+"empreinte": "28d95af07b92f8b8"
+}
