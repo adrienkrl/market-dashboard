@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T16:01+01:00",
+ "updated_at": "2026-12-29T22:51+01:00",
  "keep_hours": 48,
  "items": [
   {
@@ -35,6 +35,21 @@
    "assets": [],
    "score": 4,
    "first_seen": "2026-12-28T17:41+01:00"
+  },
+  {
+   "id": "8ee65c6c4584",
+   "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
+   "link": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-29T18:26+01:00",
+   "themes": [
+    "Risque & crédit",
+    "Marchés"
+   ],
+   "assets": [],
+   "score": 3,
+   "first_seen": "2026-12-29T22:51+01:00"
   },
   {
    "id": "ec110078bafa",
@@ -158,19 +173,100 @@
    "first_seen": "2026-12-28T08:42+01:00"
   },
   {
-   "id": "bc773dc41f84",
-   "title": "AI debt insurance cost surges to record level",
-   "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
-   "source": "Financial Times",
+   "id": "39663d5b101b",
+   "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+   "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
    "reliability": 2,
-   "published": "2026-12-27T18:00+01:00",
+   "published": "2026-12-29T22:12+01:00",
+   "themes": [],
+   "assets": [
+    "s&p 500"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-29T22:51+01:00"
+  },
+  {
+   "id": "e94e2af9cdba",
+   "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+   "source": "Fed – communiqués",
+   "reliability": 3,
+   "published": "2026-12-29T20:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-29T22:51+01:00"
+  },
+  {
+   "id": "c897bc79aad0",
+   "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
+   "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-29T19:43+01:00",
    "themes": [
-    "Risque & crédit",
-    "Budget & souverains"
+    "Emploi & croissance"
    ],
    "assets": [],
-   "score": 3,
-   "first_seen": "2026-12-27T19:31+01:00"
+   "score": 2,
+   "first_seen": "2026-12-29T22:51+01:00"
+  },
+  {
+   "id": "bf2cd7d08246",
+   "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
+   "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-29T19:05+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-29T22:51+01:00"
+  },
+  {
+   "id": "03f43a6efb4b",
+   "title": "Vers des data centers flottants ? Les start-up misent sur l'énergie de la mer et du vent",
+   "link": "https://www.latribune.fr/article/tech/92153990767637/vers-des-data-centers-flottants-les-start-up-misent-sur-lenergie-de-la-mer-et-du-vent",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-29T18:09+01:00",
+   "themes": [
+    "Emploi & croissance"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-29T22:51+01:00"
+  },
+  {
+   "id": "2d763a32362f",
+   "title": "‘Those jobs and services are never coming back’: fury in Nottingham over city bankruptcy that never happened",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/29/nottingham-council-city-bankruptcy-cuts",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-29T17:00+01:00",
+   "themes": [
+    "Risque & crédit"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-29T22:51+01:00"
+  },
+  {
+   "id": "545b129fffc2",
+   "title": "« La capacité des entreprises à traverser les crises dépend aussi de la solidité des relations nouées avec leurs parties prenantes »",
+   "link": "https://www.lemonde.fr/idees/article/2026/12/29/la-capacite-des-entreprises-a-traverser-les-crises-depend-aussi-de-la-solidite-des-relations-nouees-avec-leurs-parties-prenantes_6826278_3232.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-29T17:00+01:00",
+   "themes": [
+    "Risque & crédit"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-29T22:51+01:00"
   },
   {
    "id": "2d106459eafc",
@@ -200,6 +296,20 @@
    "assets": [],
    "score": 2,
    "first_seen": "2026-12-29T16:01+01:00"
+  },
+  {
+   "id": "ebb4c497507c",
+   "title": "Wall Street banks shrug off IPO trading weakness with fee bonanza",
+   "link": "https://www.ft.com/content/ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-12-29T15:00+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-29T22:51+01:00"
   },
   {
    "id": "3ea21567f75e",
@@ -592,6 +702,22 @@
    "first_seen": "2026-12-28T08:42+01:00"
   },
   {
+   "id": "9d7740842410",
+   "title": "OpenAI’s rocky road to IPO",
+   "link": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-12-28T06:00+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [
+    "dollar"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-29T22:51+01:00"
+  },
+  {
    "id": "6a2eb1358b83",
    "title": "TotalEnergies continue de miser sur le GNL russe malgré l’interdiction européenne à venir",
    "link": "https://www.lemonde.fr/economie/article/2026/12/28/totalenergies-continue-de-miser-sur-le-gnl-russe-malgre-l-interdiction-europeenne-a-venir_6826024_3234.html",
@@ -650,34 +776,164 @@
    "first_seen": "2026-12-29T08:41+01:00"
   },
   {
-   "id": "8017b1d6586c",
-   "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-   "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+   "id": "6b7f8817b79a",
+   "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+   "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "reliability": 2,
-   "published": "2026-12-27T19:29+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [
-    "vix"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-27T19:31+01:00"
+   "published": "2026-12-29T20:33+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-29T22:51+01:00"
   },
   {
-   "id": "26e1249889ff",
-   "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
-   "link": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+   "id": "26b295a4abdc",
+   "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+   "link": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-29T19:11+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-29T22:51+01:00"
+  },
+  {
+   "id": "28d25b5b2920",
+   "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
+   "link": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "reliability": 2,
-   "published": "2026-12-27T16:25+01:00",
+   "published": "2026-12-29T18:52+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-29T22:51+01:00"
+  },
+  {
+   "id": "de7b1b9432b0",
+   "title": "CAC 40 : À court d&#039;élan, le CAC 40 termine en très légère baisse et met fin à une série de sept hausses consécutives",
+   "link": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-a-court-d-elan-le-cac-40-termine-en-tres-legere-baisse-et-met-fin-a-une-serie-de-sept-hausses-consecutives-1176356.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-29T18:38+01:00",
+   "themes": [],
+   "assets": [
+    "cac 40"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-29T22:51+01:00"
+  },
+  {
+   "id": "d03fdc5c998c",
+   "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+   "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-29T18:04+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-29T22:51+01:00"
+  },
+  {
+   "id": "8a7e9ccbbf3a",
+   "title": "Should I start tax-loss harvesting and sell my mutual funds by Dec. 31? My financial adviser says yes.",
+   "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-29T17:35+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-29T22:51+01:00"
+  },
+  {
+   "id": "e90b31c5e150",
+   "title": "Big tech backlash, and even more datacenters: predictions for 2027",
+   "link": "https://www.theguardian.com/global/2026/dec/28/big-tech-predictions-2027",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-29T17:29+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-29T22:51+01:00"
+  },
+  {
+   "id": "280aee09a3fc",
+   "title": "OPINION. « 2027, le carrefour des ambitions ou de la disparition de l’Europe politique », par Sébastien Boussois, docteur en sciences politiques",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/26541723236951/opinion-2027-le-carrefour-des-ambitions-ou-de-la-disparition-de-l-europe-politique-par-sebastien-boussois-docteur-en-sciences-politiques",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-29T17:18+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-29T22:51+01:00"
+  },
+  {
+   "id": "a7d0363bfb94",
+   "title": "Huawei, le géant chinois des télécoms, a mis en vente son usine flambant neuve en Alsace",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/29/huawei-le-geant-chinois-des-telecoms-a-mis-en-vente-son-usine-flambant-neuve-en-alsace_6826280_3234.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-29T17:15+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-29T22:51+01:00"
+  },
+  {
+   "id": "25b9c5c74b70",
+   "title": "«Un &#039;non event&#039; absolu» pour les marchés… Pourquoi la Bourse balaie (pour l&#039;instant) d&#039;un revers de la main l&#039;offensive américaine sur Cuba",
+   "link": "https://www.tradingsat.com/actualites/marches-financiers/un-non-event-absolu-pour-les-marches-pourquoi-la-bourse-balaie-pour-l-instant-d-un-revers-de-la-main-l-offensive-americaine-sur-cuba-1176350.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-29T17:01+01:00",
    "themes": [
     "Marchés"
    ],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-27T19:31+01:00"
+   "score": 1,
+   "first_seen": "2026-12-29T22:51+01:00"
+  },
+  {
+   "id": "132b6238c902",
+   "title": "Le surendettement des femmes, reflet de la monoparentalité et de trajectoires professionnelles plus fragiles",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/29/le-surendettement-des-femmes-reflet-de-la-monoparentalite-et-de-trajectoires-professionnelles-plus-fragiles_6826271_3234.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-29T16:15+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-29T22:51+01:00"
+  },
+  {
+   "id": "125f12d2f2e4",
+   "title": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right | George Magnus",
+   "link": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-29T16:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-29T22:51+01:00"
+  },
+  {
+   "id": "84bb2566fdf3",
+   "title": "A Clermont-Ferrand, la politique socioculturelle menée par la droite inquiète l’opposition et le milieu associatif",
+   "link": "https://www.lemonde.fr/politique/article/2026/12/29/a-clermont-ferrand-la-politique-socioculturelle-menee-par-la-droite-inquiete-l-opposition-et-le-milieu-associatif_6826269_823448.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-29T16:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-29T22:51+01:00"
   },
   {
    "id": "6b169c4b1250",
@@ -690,6 +946,18 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-29T16:01+01:00"
+  },
+  {
+   "id": "1d735847d184",
+   "title": "Three petrochemical companies produce ‘staggering concentration of toxic pollution’",
+   "link": "https://www.theguardian.com/environment/2026/dec/29/petrochemical-companies-toxic-pollution-ineos-dow-basf-analysis",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-29T15:37+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-29T22:51+01:00"
   },
   {
    "id": "ccd40552a2b4",
@@ -1852,152 +2120,6 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-27T23:53+01:00"
-  },
-  {
-   "id": "16889f5f0d91",
-   "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-   "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-27T20:16+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-29T16:01+01:00"
-  },
-  {
-   "id": "014a09d0a9ce",
-   "title": "Emmanuel Macron et la promesse perdue de lutter contre le déterminisme social",
-   "link": "https://www.lemonde.fr/politique/article/2026/12/27/emmanuel-macron-et-la-promesse-perdue-de-lutter-contre-le-determinisme-social_6825900_823448.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-27T19:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-27T19:31+01:00"
-  },
-  {
-   "id": "05bcf3c20406",
-   "title": "Sur Mars, le rover Curiosity bat tous les records",
-   "link": "https://air-cosmos.latribune.fr/article/espace/55873400889753/sur-mars-le-rover-curiosity-bat-tous-les-records",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-27T18:47+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-27T19:31+01:00"
-  },
-  {
-   "id": "71cfe96350ee",
-   "title": "Affaire Nvidia : ce qu'il faut savoir sur Megaspeed, la société qui va être inculpée à Singapour",
-   "link": "https://www.latribune.fr/article/tech/55728553242889/affaire-nvidia-ce-quil-faut-savoir-sur-megaspeed-la-societe-qui-va-etre-inculpee-a-singapour",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-27T18:47+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-27T19:31+01:00"
-  },
-  {
-   "id": "9a8b624de199",
-   "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-   "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-27T17:45+01:00",
-   "themes": [
-    "Budget & souverains"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-27T19:31+01:00"
-  },
-  {
-   "id": "6d8f48c8eb99",
-   "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
-   "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-27T17:25+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-27T19:31+01:00"
-  },
-  {
-   "id": "1e43075247db",
-   "title": "How snacks are attempting a healthy makeover with a protein injection",
-   "link": "https://www.theguardian.com/food/2026/dec/27/how-snacks-are-attempting-a-healthy-makeover-with-a-protein-injection",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-27T17:20+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-27T19:31+01:00"
-  },
-  {
-   "id": "42f8f8bd74be",
-   "title": "Historic Paris BHV department store closes after 170 years",
-   "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-27T17:09+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-27T19:31+01:00"
-  },
-  {
-   "id": "780f65a01f51",
-   "title": "Britain’s safeguards against AI attacks are too weak | Letters",
-   "link": "https://www.theguardian.com/technology/2026/dec/27/britains-safeguards-against-ai-attacks-are-too-weak",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-27T17:03+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-27T19:31+01:00"
-  },
-  {
-   "id": "2919fede49cf",
-   "title": "Coulée de boue au Pérou, chaleur extrême en Bolivie, inondations au Paraguay… Une partie de l’Amérique latine victime des ravages d'El Niño",
-   "link": "https://www.latribune.fr/article/climat/transitions-ecologiques/18377131503159/coulee-de-boue-au-perou-chaleur-extreme-en-bolivie-inondations-au-paraguay-une-partie-de-l-amerique-latine-victime-des-ravages-del-nino",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-27T16:38+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-27T19:31+01:00"
-  },
-  {
-   "id": "b5613691af47",
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-27T16:30+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-27T23:53+01:00"
-  },
-  {
-   "id": "eef8fcc4be88",
-   "title": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
-   "link": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-27T16:18+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-27T19:31+01:00"
   }
  ],
  "errors": {},
