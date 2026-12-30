@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T08:42+01:00",
+ "updated_at": "2026-12-30T15:20+01:00",
  "keep_hours": 48,
  "items": [
   {
@@ -35,6 +35,21 @@
    "assets": [],
    "score": 4,
    "first_seen": "2026-12-30T08:42+01:00"
+  },
+  {
+   "id": "95d7c0dba1f5",
+   "title": "The Fed may be finished hiking rates sooner than markets think. Why this strategist sees a dovish pivot coming.",
+   "link": "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-30T12:47+01:00",
+   "themes": [
+    "Banque centrale",
+    "Marchés"
+   ],
+   "assets": [],
+   "score": 3,
+   "first_seen": "2026-12-30T15:20+01:00"
   },
   {
    "id": "619555368d49",
@@ -172,6 +187,162 @@
    "assets": [],
    "score": 3,
    "first_seen": "2026-12-28T17:41+01:00"
+  },
+  {
+   "id": "1edf550dde68",
+   "title": "L’Egypte accélère dans les énergies renouvelables, poussée par la succession de crises au Moyen-Orient",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/30/l-egypte-accelere-dans-les-energies-renouvelables-poussee-par-la-succession-de-crises-au-moyen-orient_6826596_3234.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-30T15:00+01:00",
+   "themes": [
+    "Risque & crédit"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-30T15:20+01:00"
+  },
+  {
+   "id": "d05e1ab8c165",
+   "title": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
+   "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2026-12-30T14:27+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-30T15:20+01:00"
+  },
+  {
+   "id": "d17a077e6951",
+   "title": "Aldi’s takings in run-up to Christmas flatline despite record 65m transactions",
+   "link": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-30T13:53+01:00",
+   "themes": [
+    "Budget & souverains"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-30T15:20+01:00"
+  },
+  {
+   "id": "1b69efb2768b",
+   "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+   "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-30T13:30+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-30T15:20+01:00"
+  },
+  {
+   "id": "b625c9577ea4",
+   "title": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
+   "link": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-30T13:18+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-30T15:20+01:00"
+  },
+  {
+   "id": "719b42c8a754",
+   "title": "The SpaceX ‘safety net’ is gone. Now Tesla has to turn hype into reality.",
+   "link": "https://www.marketwatch.com/story/the-spacex-safety-net-is-gone-now-tesla-has-to-turn-hype-into-reality-e88ab099?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-30T13:00+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-30T15:20+01:00"
+  },
+  {
+   "id": "645041c5ab93",
+   "title": "CAC 40 : En attendant les «minutes» de la Fed, le CAC 40 évolue proche du point mort",
+   "link": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-en-attendant-les-minutes-de-la-fed-le-cac-40-evolue-proche-du-point-mort-1176379.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-30T12:55+01:00",
+   "themes": [
+    "Banque centrale"
+   ],
+   "assets": [
+    "cac 40"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-30T15:20+01:00"
+  },
+  {
+   "id": "502735fe3c66",
+   "title": "Tech investors power record year for sports team takeovers",
+   "link": "https://www.ft.com/content/236a090e-fb4d-497c-8bac-1222342a4b0e?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-12-30T12:00+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-30T15:20+01:00"
+  },
+  {
+   "id": "f67052d3d64d",
+   "title": "Paul Jorion, l’anthropologue qui avait vu venir les crises, est mort",
+   "link": "https://www.latribune.fr/article/economie/23702841163558/paul-jorion-l-anthropologue-qui-avait-vu-venir-les-crises-est-mort",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-30T10:47+01:00",
+   "themes": [
+    "Risque & crédit"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-30T15:20+01:00"
+  },
+  {
+   "id": "58f4be264628",
+   "title": "UK house price growth flatlined in 2026 as Iran war drove up borrowing costs",
+   "link": "https://www.theguardian.com/business/2026/dec/30/uk-house-price-growth-flatlined-iran-war-borrowing-costs",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-30T09:50+01:00",
+   "themes": [
+    "Emploi & croissance"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-30T15:20+01:00"
+  },
+  {
+   "id": "9c6a4c7d9403",
+   "title": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-30T09:00+01:00",
+   "themes": [
+    "Risque & crédit"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2026-12-30T15:20+01:00"
   },
   {
    "id": "3cd018b6fdab",
@@ -728,49 +899,256 @@
    "first_seen": "2026-12-28T17:41+01:00"
   },
   {
-   "id": "8c9c35a8fcc0",
-   "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
-   "link": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-28T15:15+01:00",
+   "id": "52daa831d88c",
+   "title": "La Chine bat un nouveau record annuel de lancements orbitaux",
+   "link": "https://air-cosmos.latribune.fr/article/espace/44034188498789/la-chine-bat-un-nouveau-record-annuel-de-lancements-orbitaux",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-30T15:03+01:00",
    "themes": [],
-   "assets": [
-    "dollar",
-    "bitcoin"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-28T17:41+01:00"
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-30T15:20+01:00"
   },
   {
-   "id": "a62a66753f50",
-   "title": "CAC 40 : Les attaques américaines des États-Unis contre Cuba n&#039;effraient pas le CAC  40, Wall Street est attendu en légère baisse",
-   "link": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-les-attaques-americaines-des-etats-unis-contre-cuba-n-effraient-pas-le-cac-40-wall-street-est-attendu-en-legere-baisse-1176297.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-28T12:07+01:00",
+   "id": "c8f5930ae673",
+   "title": "Should I dip into my 401(k) to pay my credit-card debt? What happens if I lose my job?",
+   "link": "https://www.marketwatch.com/story/should-i-dip-into-my-401-k-to-pay-my-credit-card-debt-what-happens-if-i-lose-my-job-7b7c7327?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-30T15:00+01:00",
+   "themes": [
+    "Budget & souverains"
+   ],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-30T15:20+01:00"
+  },
+  {
+   "id": "522bb42574d3",
+   "title": "UK cinema is set to top £1bn at the box office – but has it really bounced back?",
+   "link": "https://www.theguardian.com/film/2026/dec/30/uk-cinema-box-office-boom-revenue",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-30T14:00+01:00",
+   "themes": [
+    "Risque & crédit"
+   ],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-30T15:20+01:00"
+  },
+  {
+   "id": "4183bcab76f7",
+   "title": "Burnham ‘downgrading aspirations’ on housebuilding, says former Starmer policy chief",
+   "link": "https://www.theguardian.com/society/2026/dec/30/andy-burnham-housebuilding-pledge-stuart-ingham",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-30T14:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-30T15:20+01:00"
+  },
+  {
+   "id": "aa4cffa738ae",
+   "title": "Labour must not abandon its 1.5m homes target. It needs to take the brakes off | Stuart Ingham",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/30/labour-homes-target-building-developers-social-housing-regulations",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-30T14:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-30T15:20+01:00"
+  },
+  {
+   "id": "6497ee21e8c1",
+   "title": "Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?",
+   "link": "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-30T13:01+01:00",
    "themes": [
     "Marchés"
    ],
-   "assets": [
-    "cac 40"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-28T17:41+01:00"
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-30T15:20+01:00"
   },
   {
-   "id": "9bdd9d53ffda",
-   "title": "Le FMI solde son programme de prêts à l’Egypte et salue des progrès « satisfaisants » mais « inégaux »",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/28/le-fmi-solde-son-programme-de-prets-a-l-egypte-et-salue-des-progres-satisfaisants-mais-inegaux_6826040_3234.html",
-   "source": "Le Monde – économie",
+   "id": "782e88b45adc",
+   "title": "Gigs, AI and the hellish job hunt in today’s San Francisco",
+   "link": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
+   "source": "The Guardian – business",
    "reliability": 2,
-   "published": "2026-12-28T09:00+01:00",
+   "published": "2026-12-30T13:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-30T15:20+01:00"
+  },
+  {
+   "id": "f40e45a612eb",
+   "title": "KERING : Luca de Meo compare ses clients fortunés à des «vaches que l&#039;on trait»... Après les déclarations choc de son DG, Kering se retrouve sous pression en Bourse (-4%)",
+   "link": "https://www.tradingsat.com/kering-FR0000121485/actualites/kering-luca-de-meo-compare-ses-clients-fortunes-a-des-vaches-que-l-on-trait-apres-les-declarations-choc-de-son-dg-kering-se-retrouve-sous-pression-en-bourse-4-1176377.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-30T12:19+01:00",
    "themes": [
-    "Emploi & croissance"
+    "Marchés"
    ],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-28T17:41+01:00"
+   "score": 1,
+   "first_seen": "2026-12-30T15:20+01:00"
+  },
+  {
+   "id": "2c8e9a951b73",
+   "title": "How to thrive in volatile markets",
+   "link": "https://www.ft.com/content/6a94a2ee-cba9-410a-ad85-e7d09ef7e2d9?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-12-30T12:00+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-30T15:20+01:00"
+  },
+  {
+   "id": "b1f697dfa8ad",
+   "title": "Forget the corporate ladder: gen Zers are building careers through content creation",
+   "link": "https://www.theguardian.com/media/2026/dec/30/gen-z-jobs-influencers-content-creators",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-30T12:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-30T15:20+01:00"
+  },
+  {
+   "id": "d5d036034ef4",
+   "title": "« Les ménages aisés continuent d’accumuler du patrimoine après leur retraite »",
+   "link": "https://www.lemonde.fr/idees/article/2026/12/30/les-menages-aises-continuent-d-accumuler-du-patrimoine-apres-leur-retraite_6826578_3232.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-30T12:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-30T15:20+01:00"
+  },
+  {
+   "id": "f1c2a85751b1",
+   "title": "Les États-Unis assouplissent l’accès à l’espace aérien cubain pour les compagnies américaines, mais les survols restent très limités",
+   "link": "https://air-cosmos.latribune.fr/article/aviation-civile/aeroports-et-controle-aerien/27234655168623/les-etats-unis-assouplissent-l-acces-a-l-espace-aerien-cubain-pour-les-compagnies-americaines-mais-les-survols-restent-tres-limites",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-30T11:46+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-30T15:20+01:00"
+  },
+  {
+   "id": "5eef7c74be2c",
+   "title": "« Les humains sont tellement stupides » : le patron de l'IA de Meta s'excuse après ses propos sur l'avenir de la technologie",
+   "link": "https://www.latribune.fr/article/tech/90418134591598/les-humains-sont-tellement-stupides-le-patron-de-lia-de-meta-sexcuse-apres-ses-propos-sur-lavenir-de-la-technologie",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2026-12-30T11:32+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-30T15:20+01:00"
+  },
+  {
+   "id": "c998ffa028fa",
+   "title": "Guillaume Allègre, économiste : « La social-démocratie est moins un compromis qu’une double exigence »",
+   "link": "https://www.lemonde.fr/idees/article/2026/12/30/guillaume-allegre-economiste-la-social-democratie-est-moins-un-compromis-qu-une-double-exigence_6826575_3232.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-30T11:30+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-30T15:20+01:00"
+  },
+  {
+   "id": "7c32bc895674",
+   "title": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
+   "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2026-12-30T11:15+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-30T15:20+01:00"
+  },
+  {
+   "id": "ff8efd6c9365",
+   "title": "Recyclage textile : le gouvernement fixe un objectif de 165 000 tonnes de vêtements à traiter par an d’ici cinq ans ; le secteur dénonce des buts « disproportionnés »",
+   "link": "https://www.lemonde.fr/planete/article/2026/12/30/recyclage-textile-le-gouvernement-fixe-un-objectif-de-165-000-tonnes-de-vetements-a-traiter-par-an-d-ici-cinq-ans-le-secteur-denonce-des-buts-disproportionnes_6826572_3244.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-30T11:01+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-30T15:20+01:00"
+  },
+  {
+   "id": "bfbf3d32e1a4",
+   "title": "Angola has renovated its neglected cinemas. So why isn’t everyone happy?",
+   "link": "https://www.theguardian.com/global-development/2026/dec/30/angola-has-renovated-its-neglected-cinemas-so-why-isnt-everyone-happy",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-30T11:00+01:00",
+   "themes": [],
+   "assets": [
+    "oil"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-30T15:20+01:00"
+  },
+  {
+   "id": "edcbd8dd4225",
+   "title": "‘You’re risking your life’: experts warn against buying weight-loss drugs from unregulated sellers",
+   "link": "https://www.theguardian.com/science/2026/dec/30/experts-warning-weight-loss-drugs-unregulated-online-sellers",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2026-12-30T10:33+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-30T15:20+01:00"
+  },
+  {
+   "id": "6a39caf5fc02",
+   "title": "« You Can See Everything » : pourquoi Elizabeth Holmes a été reconnue coupable de fraudes avec Theranos",
+   "link": "https://www.lemonde.fr/pixels/article/2026/12/30/you-can-see-everything-pourquoi-elizabeth-holmes-a-ete-reconnue-coupable-de-fraudes-avec-theranos_6826568_4408996.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2026-12-30T10:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-30T15:20+01:00"
+  },
+  {
+   "id": "4891cc64a89c",
+   "title": "OVHCLOUD  : Sortie de range",
+   "link": "https://www.tradingsat.com/ovhcloud-FR0014005HJ9/conseils/ovhcloud-sortie-de-range-1176363.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-30T09:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2026-12-30T15:20+01:00"
   },
   {
    "id": "d44bd0d08682",
@@ -1581,6 +1959,20 @@
    "first_seen": "2026-12-29T16:01+01:00"
   },
   {
+   "id": "2548a3af8d03",
+   "title": "CAC 40 : L’indice parisien a ouvert la séance en hausse de +0.02%",
+   "link": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-lindice-parisien-a-ouvert-la-seance-en-hausse-de-002-1176323.html",
+   "source": "BFM Bourse",
+   "reliability": 1,
+   "published": "2026-12-29T09:00+01:00",
+   "themes": [],
+   "assets": [
+    "cac 40"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-30T15:20+01:00"
+  },
+  {
    "id": "11d5520bc45e",
    "title": "Man who sofa surfed for two years calls for housing action",
    "link": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss",
@@ -1927,228 +2319,6 @@
    "source": "Le Monde – économie",
    "reliability": 2,
    "published": "2026-12-28T15:30+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-28T17:41+01:00"
-  },
-  {
-   "id": "4718b0985066",
-   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-28T15:15+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-28T17:41+01:00"
-  },
-  {
-   "id": "f99cc67f1631",
-   "title": "Black Box: The Chatbots | Spirals | Episode 1",
-   "link": "https://www.theguardian.com/technology/video/2026/dec/28/black-box-the-chatbots-spirals-episode-1",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-28T15:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-28T17:41+01:00"
-  },
-  {
-   "id": "06299d0f7d17",
-   "title": "London has had biggest exodus of residents among global capitals, says OECD",
-   "link": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-28T14:14+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-28T17:41+01:00"
-  },
-  {
-   "id": "0ff12610642e",
-   "title": "Steel industry calls on UK government for £2.5bn promised investment",
-   "link": "https://www.theguardian.com/business/2026/dec/28/steel-industry-government-promised-investment",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-28T13:57+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-28T17:41+01:00"
-  },
-  {
-   "id": "9eb2ebe5dde8",
-   "title": "Dans le Bade-Wurtemberg, les robots chinois à l’assaut de la construction mécanique allemande",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/28/en-bade-wurtemberg-les-robots-chinois-a-l-assaut-de-la-construction-mecanique-allemande_6826056_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-28T13:38+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-28T17:41+01:00"
-  },
-  {
-   "id": "fa502ca499fe",
-   "title": "Bakers bemoan impossible cake designs inspired by AI",
-   "link": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-28T13:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-28T17:41+01:00"
-  },
-  {
-   "id": "b746de9abed4",
-   "title": "Les États-Unis lancent une attaque aérienne avec ses F-35 sur des installations militaires à Cuba",
-   "link": "https://air-cosmos.latribune.fr/article/defense/armees-operations/2680931595576/les-etats-unis-lancent-une-attaque-aerienne-avec-ses-f-35-sur-des-installations-militaires-a-cuba",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-28T12:45+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-28T17:41+01:00"
-  },
-  {
-   "id": "85bd20c09335",
-   "title": "IA : victime d'une cyberattaque, la pépite française Mistral assure avoir maîtrisé l'incident",
-   "link": "https://www.latribune.fr/article/tech/intelligence-artificielle/7313176356630/ia-victime-dune-cyberattaque-la-pepite-francaise-mistral-assure-avoir-maitrise-lincident",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-28T11:51+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-28T17:41+01:00"
-  },
-  {
-   "id": "06483445d13c",
-   "title": "Labour MP urges quick rollout of employment schemes for young disabled people",
-   "link": "https://www.theguardian.com/society/2026/dec/28/labour-mp-marie-tidball-employment-young-disabled-people-milburn-report",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-28T11:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-29T08:41+01:00"
-  },
-  {
-   "id": "e770eb34a1c7",
-   "title": "Cuba : les marchés mondiaux ne répercutent pas le risque géopolitique, pour l'instant",
-   "link": "https://www.latribune.fr/article/banques-finance/industrie-financiere/39040710046949/cuba-les-marches-mondiaux-ne-repercutent-pas-le-risque-geopolitique-pour-linstant",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-28T10:55+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-28T17:41+01:00"
-  },
-  {
-   "id": "86d22df0a934",
-   "title": "STMICROELECTRONICS : «Je vais laisser cette loi malavisée suivre son cours»… Donald Trump remet un coup de pression sur les semi-conducteurs en Bourse en permettant aux nouvelles restrictions américaines d&#039;aller de l&#039;avant",
-   "link": "https://www.tradingsat.com/stmicroelectronics-NL0000226223/actualites/stmicroelectronics-je-vais-laisser-cette-loi-malavisee-suivre-son-cours-donald-trump-remet-un-coup-de-pression-sur-les-semi-conducteurs-en-bourse-en-permettant-aux-nouvelles-restrictions-americaines-d-aller-de-l-avant-1176291.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-28T10:42+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-28T17:41+01:00"
-  },
-  {
-   "id": "8dff23f4929f",
-   "title": "Batteries électriques : au Québec, le rêve industriel tourne au fiasco",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/28/batteries-electriques-au-quebec-le-reve-industriel-tourne-au-fiasco_6826046_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-28T10:30+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-28T17:41+01:00"
-  },
-  {
-   "id": "de5ab5422150",
-   "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
-   "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-28T10:25+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-30T08:42+01:00"
-  },
-  {
-   "id": "db3736556ac5",
-   "title": "Paracétamol : les premières boîtes du médicament fabriqué en France arriveront dans les pharmacies en juillet 2027",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/28/paracetamol-les-premieres-boites-du-medicament-fabrique-en-france-arriveront-dans-les-pharmacies-en-juillet-2027_6826043_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-28T10:14+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-28T17:41+01:00"
-  },
-  {
-   "id": "e2029a23d490",
-   "title": "Les États-Unis lancent une frappe « de précision » contre Cuba, Emmanuel Macron appelle à « la retenue »",
-   "link": "https://www.latribune.fr/article/economie/international/13545708391767/les-etats-unis-lancent-une-frappe-de-precision-contre-cuba-la-gauche-francaise-condamne-lintervention",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-28T10:08+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-28T17:41+01:00"
-  },
-  {
-   "id": "5fb0a309ed8f",
-   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-28T09:29+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-30T08:42+01:00"
-  },
-  {
-   "id": "7d9130d09674",
-   "title": "CAC 40 : L’indice parisien a ouvert la séance en baisse de -0.11%",
-   "link": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-lindice-parisien-a-ouvert-la-seance-en-baisse-de-011-1176285.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-28T09:00+01:00",
-   "themes": [],
-   "assets": [
-    "cac 40"
-   ],
-   "score": 1,
-   "first_seen": "2026-12-28T17:41+01:00"
-  },
-  {
-   "id": "a3bfa6364f21",
-   "title": "VIVENDI  : Débordement à suivre",
-   "link": "https://www.tradingsat.com/vivendi-FR0000127771/conseils/vivendi-debordement-a-suivre-1176284.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-28T09:00+01:00",
    "themes": [],
    "assets": [],
    "score": 1,
