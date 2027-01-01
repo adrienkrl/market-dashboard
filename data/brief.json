@@ -1,24 +1,24 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2026-12-31T22:25+01:00",
-"date": "2026-12-31",
-"jour": "jeudi",
+"genere_le": "2027-01-01T15:58+01:00",
+"date": "2027-01-01",
+"jour": "vendredi",
 "drapeaux": {
-"rapport_mensuel_a_ecrire": false,
+"rapport_mensuel_a_ecrire": true,
 "lendemain_reunion": [],
-"vendredi": false
+"vendredi": true
 },
 "chiffres": [
 {
 "id": "fed_upper",
 "groupe": "policy",
 "libelle": "Fed funds – borne haute",
-"date": "2026-12-31",
+"date": "2027-01-01",
 "valeur": "4,00 – 4,25 %",
 "var_1j": "+0 pb",
 "var_1sem": "+0 pb",
-"var_ytd": "+50 pb",
-"var_mois": "+25 pb"
+"var_ytd": "+0 pb",
+"var_mois": "+0 pb"
 },
 {
 "id": "ecb_dfr",
@@ -28,8 +28,8 @@
 "valeur": "2,75 %",
 "var_1j": "+0 pb",
 "var_1sem": "+0 pb",
-"var_ytd": "+75 pb",
-"var_mois": "+25 pb"
+"var_ytd": "+0 pb",
+"var_mois": "+0 pb"
 },
 {
 "id": "boe_bank",
@@ -51,7 +51,7 @@
 "var_1j": "+0 pb",
 "var_1sem": "+0 pb",
 "var_ytd": "+75 pb",
-"var_mois": "+25 pb"
+"var_mois": "+0 pb"
 },
 {
 "id": "estr",
@@ -62,7 +62,7 @@
 "var_1j": "+0 pb",
 "var_1sem": "+0 pb",
 "var_ytd": "+78 pb",
-"var_mois": "+25 pb"
+"var_mois": "+0 pb"
 },
 {
 "id": "sofr",
@@ -73,16 +73,16 @@
 "var_1j": "-1 pb",
 "var_1sem": "+1 pb",
 "var_ytd": "+33 pb",
-"var_mois": "+17 pb"
+"var_mois": "+0 pb"
 },
 {
 "id": "euribor3m",
 "groupe": "short",
 "libelle": "Euribor 3M (moy. mensuelle)",
-"date": "2026-11-01",
-"valeur": "2,79 %",
-"var_ytd": "+74 pb",
-"var_1mois": "+15 pb"
+"date": "2026-12-01",
+"valeur": "2,88 %",
+"var_ytd": "+83 pb",
+"var_1mois": "+9 pb"
 },
 {
 "id": "us2y",
@@ -93,7 +93,7 @@
 "var_1j": "-2 pb",
 "var_1sem": "-3 pb",
 "var_ytd": "+136 pb",
-"var_mois": "+9 pb"
+"var_mois": "+0 pb"
 },
 {
 "id": "us10y",
@@ -104,7 +104,7 @@
 "var_1j": "-1 pb",
 "var_1sem": "+3 pb",
 "var_ytd": "+88 pb",
-"var_mois": "+13 pb"
+"var_mois": "+0 pb"
 },
 {
 "id": "us30y",
@@ -115,7 +115,7 @@
 "var_1j": "+1 pb",
 "var_1sem": "+5 pb",
 "var_ytd": "+63 pb",
-"var_mois": "+16 pb"
+"var_mois": "+0 pb"
 },
 {
 "id": "de2y",
@@ -137,7 +137,7 @@
 "var_1j": "-2 pb",
 "var_1sem": "+6 pb",
 "var_ytd": "+44 pb",
-"var_mois": "+4 pb"
+"var_mois": "+0 pb"
 },
 {
 "id": "fr10y_m",
@@ -166,7 +166,7 @@
 "var_1j": "+7 pb",
 "var_1sem": "-7 pb",
 "var_ytd": "+53 pb",
-"var_mois": "-15 pb",
+"var_mois": "+0 pb",
 "attention": "Donnée non mise à jour par la source depuis plusieurs jours"
 },
 {
@@ -178,7 +178,7 @@
 "var_1j": "-1 pb",
 "var_1sem": "+3 pb",
 "var_ytd": "+70 pb",
-"var_mois": "+6 pb",
+"var_mois": "+0 pb",
 "attention": "Donnée non mise à jour par la source depuis plusieurs jours"
 },
 {
@@ -203,12 +203,12 @@
 "id": "us2s10s",
 "groupe": "spreads",
 "libelle": "Pente US 2s10s",
-"date": "2026-12-30",
+"date": "2026-12-31",
 "valeur": "23 pb",
-"var_1j": "+1 pb",
-"var_1sem": "+6 pb",
+"var_1j": "+0 pb",
+"var_1sem": "+4 pb",
 "var_ytd": "-48 pb",
-"var_mois": "+4 pb"
+"var_mois": "+0 pb"
 },
 {
 "id": "de2s10s",
@@ -219,18 +219,18 @@
 "var_1j": "+1 pb",
 "var_1sem": "+6 pb",
 "var_ytd": "-52 pb",
-"var_mois": "+4 pb"
+"var_mois": "+0 pb"
 },
 {
 "id": "us_be10",
 "groupe": "expect",
 "libelle": "Point mort d'inflation US 10 ans",
-"date": "2026-12-30",
-"valeur": "2,16 %",
-"var_1j": "-2 pb",
-"var_1sem": "-1 pb",
-"var_ytd": "-9 pb",
-"var_mois": "+1 pb"
+"date": "2026-12-31",
+"valeur": "2,20 %",
+"var_1j": "+4 pb",
+"var_1sem": "+3 pb",
+"var_ytd": "-5 pb",
+"var_mois": "+0 pb"
 },
 {
 "id": "us_proxy",
@@ -241,7 +241,7 @@
 "var_1j": "-2 pb",
 "var_1sem": "-3 pb",
 "var_ytd": "+86 pb",
-"var_mois": "-16 pb"
+"var_mois": "+0 pb"
 },
 {
 "id": "eu_proxy",
@@ -252,84 +252,84 @@
 "var_1j": "-3 pb",
 "var_1sem": "+0 pb",
 "var_ytd": "+21 pb",
-"var_mois": "-25 pb"
+"var_mois": "+0 pb"
 },
 {
 "id": "eurusd",
 "groupe": "fx",
 "libelle": "EUR/USD",
-"date": "2026-12-31",
-"valeur": "1,0542",
-"var_1j": "-0,82 %",
-"var_1sem": "-1,24 %",
-"var_ytd": "-10,26 %",
-"var_mois": "-3,58 %"
+"date": "2027-01-01",
+"valeur": "1,0552",
+"var_1j": "-0,43 %",
+"var_1sem": "-1,53 %",
+"var_ytd": "-0,43 %",
+"var_mois": "-0,43 %"
 },
 {
 "id": "usdjpy",
 "groupe": "fx",
 "libelle": "USD/JPY",
-"date": "2026-12-31",
-"valeur": "162,96",
-"var_1j": "+0,14 %",
-"var_1sem": "+0,71 %",
-"var_ytd": "+4,19 %",
-"var_mois": "+2,13 %"
+"date": "2027-01-01",
+"valeur": "162,55",
+"var_1j": "+0,08 %",
+"var_1sem": "+0,46 %",
+"var_ytd": "+0,08 %",
+"var_mois": "+0,08 %"
 },
 {
 "id": "gbpusd",
 "groupe": "fx",
 "libelle": "GBP/USD",
-"date": "2026-12-31",
+"date": "2027-01-01",
 "valeur": "1,2667",
-"var_1j": "-0,52 %",
-"var_1sem": "-0,66 %",
-"var_ytd": "-5,94 %",
-"var_mois": "-3,28 %"
+"var_1j": "-0,27 %",
+"var_1sem": "-0,98 %",
+"var_ytd": "-0,27 %",
+"var_mois": "-0,27 %"
 },
 {
 "id": "eurgbp",
 "groupe": "fx",
 "libelle": "EUR/GBP",
-"date": "2026-12-31",
-"valeur": "0,8320",
-"var_1j": "-0,32 %",
-"var_1sem": "-0,60 %",
-"var_ytd": "-4,61 %",
-"var_mois": "-0,33 %"
+"date": "2027-01-01",
+"valeur": "0,8315",
+"var_1j": "-0,34 %",
+"var_1sem": "-0,54 %",
+"var_ytd": "-0,34 %",
+"var_mois": "-0,34 %"
 },
 {
 "id": "usdchf",
 "groupe": "fx",
 "libelle": "USD/CHF",
-"date": "2026-12-31",
-"valeur": "0,8745",
-"var_1j": "+0,76 %",
-"var_1sem": "+1,04 %",
-"var_ytd": "+10,45 %",
-"var_mois": "+4,53 %"
+"date": "2027-01-01",
+"valeur": "0,8743",
+"var_1j": "+0,63 %",
+"var_1sem": "+1,54 %",
+"var_ytd": "+0,63 %",
+"var_mois": "+0,63 %"
 },
 {
 "id": "usdcny",
 "groupe": "fx",
 "libelle": "USD/CNY",
-"date": "2026-12-31",
-"valeur": "6,6543",
-"var_1j": "-0,76 %",
-"var_1sem": "-0,76 %",
-"var_ytd": "-4,89 %",
-"var_mois": "-0,15 %"
+"date": "2027-01-01",
+"valeur": "6,6650",
+"var_1j": "-0,60 %",
+"var_1sem": "-0,09 %",
+"var_ytd": "-0,60 %",
+"var_mois": "-0,60 %"
 },
 {
 "id": "dxy",
 "groupe": "fx",
 "libelle": "Dollar Index (DXY)",
 "date": "2026-12-31",
-"valeur": "107,49",
-"var_1j": "+0,46 %",
-"var_1sem": "+1,35 %",
-"var_ytd": "+9,37 %",
-"var_mois": "+2,97 %"
+"valeur": "107,44",
+"var_1j": "+0,41 %",
+"var_1sem": "+1,30 %",
+"var_ytd": "+9,32 %",
+"var_mois": "+0,00 %"
 },
 {
 "id": "spx",
@@ -340,7 +340,7 @@
 "var_1j": "-0,90 %",
 "var_1sem": "-2,22 %",
 "var_ytd": "+6,14 %",
-"var_mois": "-1,08 %"
+"var_mois": "+0,00 %"
 },
 {
 "id": "ndx",
@@ -351,7 +351,7 @@
 "var_1j": "-1,06 %",
 "var_1sem": "-2,64 %",
 "var_ytd": "+7,98 %",
-"var_mois": "+0,74 %"
+"var_mois": "+0,00 %"
 },
 {
 "id": "sx5e",
@@ -362,7 +362,7 @@
 "var_1j": "-0,17 %",
 "var_1sem": "+0,70 %",
 "var_ytd": "+8,71 %",
-"var_mois": "+3,43 %"
+"var_mois": "+0,00 %"
 },
 {
 "id": "cac",
@@ -373,7 +373,7 @@
 "var_1j": "-0,32 %",
 "var_1sem": "-0,05 %",
 "var_ytd": "+2,80 %",
-"var_mois": "+2,80 %"
+"var_mois": "+0,00 %"
 },
 {
 "id": "dax",
@@ -384,7 +384,7 @@
 "var_1j": "+0,35 %",
 "var_1sem": "+1,06 %",
 "var_ytd": "+8,55 %",
-"var_mois": "+4,77 %"
+"var_mois": "+0,00 %"
 },
 {
 "id": "ftse",
@@ -395,7 +395,7 @@
 "var_1j": "+0,11 %",
 "var_1sem": "+0,20 %",
 "var_ytd": "+10,36 %",
-"var_mois": "+2,48 %"
+"var_mois": "+0,00 %"
 },
 {
 "id": "nikkei",
@@ -406,7 +406,7 @@
 "var_1j": "+0,50 %",
 "var_1sem": "+1,44 %",
 "var_ytd": "+21,30 %",
-"var_mois": "+1,65 %"
+"var_mois": "+0,00 %"
 },
 {
 "id": "hsi",
@@ -417,7 +417,7 @@
 "var_1j": "+0,22 %",
 "var_1sem": "+0,34 %",
 "var_ytd": "-11,15 %",
-"var_mois": "-0,56 %"
+"var_mois": "+0,00 %"
 },
 {
 "id": "em",
@@ -428,18 +428,18 @@
 "var_1j": "+0,09 %",
 "var_1sem": "-1,21 %",
 "var_ytd": "+3,13 %",
-"var_mois": "-5,59 %"
+"var_mois": "+0,00 %"
 },
 {
 "id": "vix",
 "groupe": "vol",
 "libelle": "VIX",
 "date": "2026-12-31",
-"valeur": "17,63",
-"var_1j": "+4,82 %",
-"var_1sem": "+18,96 %",
-"var_ytd": "+17,93 %",
-"var_mois": "-19,72 %"
+"valeur": "17,69",
+"var_1j": "+5,17 %",
+"var_1sem": "+19,37 %",
+"var_ytd": "+18,33 %",
+"var_mois": "+0,00 %"
 },
 {
 "id": "move",
@@ -447,10 +447,10 @@
 "libelle": "MOVE (vol. taux US)",
 "date": "2026-12-31",
 "valeur": "100,29",
-"var_1j": "+13,15 %",
+"var_1j": "+13,14 %",
 "var_1sem": "+21,23 %",
-"var_ytd": "+56,81 %",
-"var_mois": "+6,28 %"
+"var_ytd": "+56,80 %",
+"var_mois": "+0,00 %"
 },
 {
 "id": "us_ig",
@@ -484,77 +484,77 @@
 "groupe": "commo",
 "libelle": "Brent ($/b)",
 "date": "2026-12-31",
-"valeur": "90,16",
-"var_1j": "+3,60 %",
-"var_1sem": "-0,70 %",
-"var_ytd": "+48,17 %",
-"var_mois": "-5,75 %"
+"valeur": "90,33",
+"var_1j": "+3,79 %",
+"var_1sem": "-0,52 %",
+"var_ytd": "+48,45 %",
+"var_mois": "+0,00 %"
 },
 {
 "id": "wti",
 "groupe": "commo",
 "libelle": "WTI ($/b)",
 "date": "2026-12-31",
-"valeur": "80,63",
-"var_1j": "+5,59 %",
-"var_1sem": "-0,37 %",
-"var_ytd": "+40,42 %",
-"var_mois": "-2,15 %"
+"valeur": "80,87",
+"var_1j": "+5,91 %",
+"var_1sem": "-0,07 %",
+"var_ytd": "+40,84 %",
+"var_mois": "+0,00 %"
 },
 {
 "id": "ttf",
 "groupe": "commo",
 "libelle": "Gaz TTF (€/MWh)",
 "date": "2026-12-31",
-"valeur": "66,62",
-"var_1j": "+4,25 %",
-"var_1sem": "+4,36 %",
-"var_ytd": "+136,59 %",
-"var_mois": "-22,38 %"
+"valeur": "66,65",
+"var_1j": "+4,29 %",
+"var_1sem": "+4,40 %",
+"var_ytd": "+136,67 %",
+"var_mois": "+0,00 %"
 },
 {
 "id": "gold",
 "groupe": "commo",
 "libelle": "Or ($/oz)",
 "date": "2026-12-31",
-"valeur": "3 584,8",
-"var_1j": "+1,45 %",
-"var_1sem": "-1,70 %",
-"var_ytd": "-17,42 %",
-"var_mois": "-2,21 %"
+"valeur": "3 596,7",
+"var_1j": "+1,79 %",
+"var_1sem": "-1,37 %",
+"var_ytd": "-17,15 %",
+"var_mois": "+0,00 %"
 },
 {
 "id": "silver",
 "groupe": "commo",
 "libelle": "Argent ($/oz)",
 "date": "2026-12-31",
-"valeur": "42,48",
-"var_1j": "+5,47 %",
-"var_1sem": "+0,12 %",
-"var_ytd": "-39,44 %",
-"var_mois": "-1,03 %"
+"valeur": "42,44",
+"var_1j": "+5,38 %",
+"var_1sem": "+0,04 %",
+"var_ytd": "-39,48 %",
+"var_mois": "+0,00 %"
 },
 {
 "id": "copper",
 "groupe": "commo",
 "libelle": "Cuivre ($/lb)",
 "date": "2026-12-31",
-"valeur": "6,021",
-"var_1j": "+10,84 %",
-"var_1sem": "+10,38 %",
-"var_ytd": "+6,95 %",
-"var_mois": "+10,24 %"
+"valeur": "5,981",
+"var_1j": "+10,11 %",
+"var_1sem": "+9,65 %",
+"var_ytd": "+6,24 %",
+"var_mois": "+0,00 %"
 },
 {
 "id": "btc",
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
-"date": "2026-12-31",
-"valeur": "49 400",
-"var_1j": "-1,08 %",
-"var_1sem": "+0,43 %",
-"var_ytd": "-43,55 %",
-"var_mois": "-17,02 %"
+"date": "2027-01-01",
+"valeur": "48 869",
+"var_1j": "-0,92 %",
+"var_1sem": "-1,98 %",
+"var_ytd": "-0,92 %",
+"var_mois": "-0,92 %"
 },
 {
 "id": "us_cpi",
@@ -706,6 +706,20 @@
 ],
 "top10_actualites": [
 {
+"id": "04bb3262a012",
+"titre": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+"source": "The Guardian – business",
+"lien": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+"note": 5,
+"themes": [
+"Inflation",
+"Emploi & croissance",
+"Risque & crédit",
+"Marchés"
+],
+"heure": "2027-01-01T06:00+01:00"
+},
+{
 "id": "5a7d83ea3b9c",
 "titre": "Fed officials see further rate hikes amid US inflation concern, minutes show",
 "source": "The Guardian – business",
@@ -755,18 +769,6 @@
 "heure": "2026-12-30T16:27+01:00"
 },
 {
-"id": "780939bc43b5",
-"titre": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
-"source": "The Guardian – business",
-"lien": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
-"note": 4,
-"themes": [
-"Banque centrale",
-"Emploi & croissance"
-],
-"heure": "2026-12-30T07:00+01:00"
-},
-{
 "id": "ab2f5792efce",
 "titre": "US stocks post slim gains in worst year since 2022",
 "source": "Financial Times",
@@ -814,16 +816,15 @@
 "heure": "2026-12-30T22:14+01:00"
 },
 {
-"id": "95d7c0dba1f5",
-"titre": "The Fed may be finished hiking rates sooner than markets think. Why this strategist sees a dovish pivot coming.",
-"source": "MarketWatch",
-"lien": "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories",
-"note": 3,
+"id": "5bc5652f053c",
+"titre": "Une année « hautement incertaine » : le secteur automobile français se projette en 2027 avec prudence",
+"source": "La Tribune",
+"lien": "https://www.latribune.fr/article/transports/automobile/1741968625704/une-annee-hautement-incertaine-le-secteur-automobile-francais-se-projette-en-2027-avec-prudence",
+"note": 2,
 "themes": [
-"Banque centrale",
-"Marchés"
+"Inflation"
 ],
-"heure": "2026-12-30T12:47+01:00"
+"heure": "2027-01-01T15:04+01:00"
 }
 ],
 "wraps_du_mois": [
@@ -839,5 +840,5 @@
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "69c6d1f6a44bc056"
+"empreinte": "e25320af740085a5"
 }

@@ -1,6 +1,6 @@
 {
- "refreshed_at": "2026-12-31T15:33+01:00",
- "updated_at": "2026-12-31T22:25+01:00",
+ "refreshed_at": "2027-01-01T15:58+01:00",
+ "updated_at": "2027-01-01T15:58+01:00",
  "events": [
   {
    "id": "ust-91282CSC6-2026-12-28",
@@ -116,6 +116,50 @@
    "series2": null,
    "source": "Eurostat – calendrier de diffusion",
    "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+  },
+  {
+   "id": "ust-91282CSF9-2027-01-11",
+   "kind": "auction",
+   "cusip": "91282CSF9",
+   "sec_type": "Note",
+   "term": "3-Year",
+   "label": "Adjudication Trésor US – 3-Year Note",
+   "stars": 1,
+   "date": "2027-01-11",
+   "time_paris": "2027-01-11T19:00+01:00",
+   "note": null,
+   "source": "TreasuryDirect",
+   "url": "https://www.treasurydirect.gov/auctions/upcoming/",
+   "previous": 4.819,
+   "previous_date": "2026-12-07"
+  },
+  {
+   "id": "ust-91282CRX1-2027-01-12",
+   "kind": "auction",
+   "cusip": "91282CRX1",
+   "sec_type": "Note",
+   "term": "9-Year 10-Month",
+   "label": "Adjudication Trésor US – 9-Year 10-Month Note",
+   "stars": 1,
+   "date": "2027-01-12",
+   "time_paris": "2027-01-12T19:00+01:00",
+   "note": null,
+   "source": "TreasuryDirect",
+   "url": "https://www.treasurydirect.gov/auctions/upcoming/"
+  },
+  {
+   "id": "ust-912810UY2-2027-01-13",
+   "kind": "auction",
+   "cusip": "912810UY2",
+   "sec_type": "Bond",
+   "term": "29-Year 10-Month",
+   "label": "Adjudication Trésor US – 29-Year 10-Month Bond",
+   "stars": 1,
+   "date": "2027-01-13",
+   "time_paris": "2027-01-13T19:00+01:00",
+   "note": null,
+   "source": "TreasuryDirect",
+   "url": "https://www.treasurydirect.gov/auctions/upcoming/"
   }
  ],
  "warnings": [],
