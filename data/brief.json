@@ -1,6 +1,6 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2027-01-01T15:58+01:00",
+"genere_le": "2027-01-01T22:42+01:00",
 "date": "2027-01-01",
 "jour": "vendredi",
 "drapeaux": {
@@ -314,11 +314,11 @@
 "groupe": "fx",
 "libelle": "USD/CNY",
 "date": "2027-01-01",
-"valeur": "6,6650",
-"var_1j": "-0,60 %",
-"var_1sem": "-0,09 %",
-"var_ytd": "-0,60 %",
-"var_mois": "-0,60 %"
+"valeur": "6,6543",
+"var_1j": "-0,76 %",
+"var_1sem": "-0,25 %",
+"var_ytd": "-0,76 %",
+"var_mois": "-0,76 %"
 },
 {
 "id": "dxy",
@@ -550,11 +550,11 @@
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
 "date": "2027-01-01",
-"valeur": "48 869",
-"var_1j": "-0,92 %",
-"var_1sem": "-1,98 %",
-"var_ytd": "-0,92 %",
-"var_mois": "-0,92 %"
+"valeur": "47 602",
+"var_1j": "-3,49 %",
+"var_1sem": "-4,52 %",
+"var_ytd": "-3,49 %",
+"var_mois": "-3,49 %"
 },
 {
 "id": "us_cpi",
@@ -720,55 +720,6 @@
 "heure": "2027-01-01T06:00+01:00"
 },
 {
-"id": "5a7d83ea3b9c",
-"titre": "Fed officials see further rate hikes amid US inflation concern, minutes show",
-"source": "The Guardian – business",
-"lien": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
-"note": 4,
-"themes": [
-"Banque centrale",
-"Inflation"
-],
-"heure": "2026-12-30T22:20+01:00"
-},
-{
-"id": "528fcd14aa24",
-"titre": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
-"source": "MarketWatch",
-"lien": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
-"note": 4,
-"themes": [
-"Banque centrale",
-"Inflation"
-],
-"heure": "2026-12-30T20:42+01:00"
-},
-{
-"id": "8655541140e0",
-"titre": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-"source": "Fed – communiqués",
-"lien": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
-"note": 4,
-"themes": [
-"Événement clé",
-"Banque centrale"
-],
-"heure": "2026-12-30T20:00+01:00"
-},
-{
-"id": "981a1476cb9f",
-"titre": "Oil shocks, AI jitters and a crypto crash — 2026 in charts",
-"source": "Financial Times",
-"lien": "https://www.ft.com/content/55277b24-a341-446d-aaf7-90c57b4c020e?syn-25a6b1a6=1",
-"note": 4,
-"themes": [
-"Risque & crédit",
-"Marchés",
-"Budget & souverains"
-],
-"heure": "2026-12-30T16:27+01:00"
-},
-{
 "id": "ab2f5792efce",
 "titre": "US stocks post slim gains in worst year since 2022",
 "source": "Financial Times",
@@ -804,16 +755,26 @@
 "heure": "2026-12-31T16:00+01:00"
 },
 {
-"id": "e7ca551bd892",
-"titre": "US stocks slip after Fed minutes hint at further rate rises",
-"source": "Financial Times",
-"lien": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
-"note": 3,
+"id": "1b69efb2768b",
+"titre": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+"source": "MarketWatch",
+"lien": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+"note": 2,
 "themes": [
-"Banque centrale",
 "Marchés"
 ],
-"heure": "2026-12-30T22:14+01:00"
+"heure": "2027-01-01T19:04+01:00"
+},
+{
+"id": "f382961dbfc6",
+"titre": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
+"source": "The Guardian – business",
+"lien": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices",
+"note": 2,
+"themes": [
+"Risque & crédit"
+],
+"heure": "2027-01-01T16:00+01:00"
 },
 {
 "id": "5bc5652f053c",
@@ -825,6 +786,35 @@
 "Inflation"
 ],
 "heure": "2027-01-01T15:04+01:00"
+},
+{
+"id": "35d8928c0d39",
+"titre": "Travailleurs des plateformes : faux départ pour le prélèvement à la source des cotisations sociales qui devait entrer en vigueur au 1ᵉʳ janvier",
+"source": "Le Monde – économie",
+"lien": "https://www.lemonde.fr/economie/article/2027/01/01/travailleurs-des-plateformes-faux-depart-pour-le-prelevement-a-la-source-des-cotisations-sociales-qui-devait-entrer-en-vigueur-au-1-janvier_6827309_3234.html",
+"note": 2,
+"themes": [
+"Budget & souverains"
+],
+"heure": "2027-01-01T15:00+01:00"
+},
+{
+"id": "77b7e4e0d9d3",
+"titre": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie",
+"source": "Le Monde – économie",
+"lien": "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html",
+"note": 2,
+"themes": [],
+"heure": "2027-01-01T13:30+01:00"
+},
+{
+"id": "ade397af5f39",
+"titre": "Energy bills rise for millions as price cap jumps by 26%",
+"source": "BBC Business",
+"lien": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+"note": 2,
+"themes": [],
+"heure": "2027-01-01T11:43+01:00"
 }
 ],
 "wraps_du_mois": [
@@ -840,5 +830,5 @@
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "e25320af740085a5"
+"empreinte": "3d44431ccd8956f9"
 }

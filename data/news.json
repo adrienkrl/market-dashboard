@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T15:58+01:00",
+ "updated_at": "2027-01-01T22:42+01:00",
  "keep_hours": 48,
  "items": [
   {
@@ -18,70 +18,6 @@
    "assets": [],
    "score": 5,
    "first_seen": "2027-01-01T15:58+01:00"
-  },
-  {
-   "id": "5a7d83ea3b9c",
-   "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
-   "link": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-30T22:20+01:00",
-   "themes": [
-    "Banque centrale",
-    "Inflation"
-   ],
-   "assets": [],
-   "score": 4,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "528fcd14aa24",
-   "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
-   "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-30T20:42+01:00",
-   "themes": [
-    "Banque centrale",
-    "Inflation"
-   ],
-   "assets": [],
-   "score": 4,
-   "first_seen": "2026-12-30T22:25+01:00"
-  },
-  {
-   "id": "8655541140e0",
-   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
-   "source": "Fed – communiqués",
-   "reliability": 3,
-   "published": "2026-12-30T20:00+01:00",
-   "themes": [
-    "Événement clé",
-    "Banque centrale"
-   ],
-   "assets": [],
-   "score": 4,
-   "first_seen": "2026-12-30T22:25+01:00"
-  },
-  {
-   "id": "981a1476cb9f",
-   "title": "Oil shocks, AI jitters and a crypto crash — 2026 in charts",
-   "link": "https://www.ft.com/content/55277b24-a341-446d-aaf7-90c57b4c020e?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-30T16:27+01:00",
-   "themes": [
-    "Risque & crédit",
-    "Marchés",
-    "Budget & souverains"
-   ],
-   "assets": [
-    "oil",
-    "gold"
-   ],
-   "score": 4,
-   "first_seen": "2026-12-30T22:25+01:00"
   },
   {
    "id": "ab2f5792efce",
@@ -132,19 +68,32 @@
    "first_seen": "2026-12-31T22:25+01:00"
   },
   {
-   "id": "e7ca551bd892",
-   "title": "US stocks slip after Fed minutes hint at further rate rises",
-   "link": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
-   "source": "Financial Times",
+   "id": "1b69efb2768b",
+   "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+   "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+   "source": "MarketWatch",
    "reliability": 2,
-   "published": "2026-12-30T22:14+01:00",
+   "published": "2027-01-01T19:04+01:00",
    "themes": [
-    "Banque centrale",
     "Marchés"
    ],
    "assets": [],
-   "score": 3,
-   "first_seen": "2026-12-30T22:25+01:00"
+   "score": 2,
+   "first_seen": "2027-01-01T22:42+01:00"
+  },
+  {
+   "id": "f382961dbfc6",
+   "title": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
+   "link": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2027-01-01T16:00+01:00",
+   "themes": [
+    "Risque & crédit"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2027-01-01T22:42+01:00"
   },
   {
    "id": "5bc5652f053c",
@@ -670,106 +619,176 @@
    "first_seen": "2026-12-31T15:33+01:00"
   },
   {
-   "id": "4aec915a3e03",
-   "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
-   "link": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
+   "id": "2b7d78c409ba",
+   "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+   "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "reliability": 2,
-   "published": "2026-12-30T21:21+01:00",
-   "themes": [
-    "Marchés"
-   ],
+   "published": "2027-01-01T21:30+01:00",
+   "themes": [],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-30T22:25+01:00"
+   "score": 1,
+   "first_seen": "2027-01-01T22:42+01:00"
   },
   {
-   "id": "7992357fe121",
-   "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
-   "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
-   "source": "MarketWatch",
+   "id": "9f2c482968fe",
+   "title": "Le trafic du RER B reprend samedi au sud de Paris après deux semaines d’interruption à la suite d’un incendie",
+   "link": "https://www.lemonde.fr/economie/article/2027/01/01/le-trafic-du-rer-b-reprend-samedi-au-sud-de-paris-apres-deux-semaines-d-interruption-a-la-suite-d-un-incendie_6827334_3234.html",
+   "source": "Le Monde – économie",
    "reliability": 2,
-   "published": "2026-12-30T20:41+01:00",
-   "themes": [
-    "Marchés",
-    "Budget & souverains"
-   ],
+   "published": "2027-01-01T19:03+01:00",
+   "themes": [],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-30T22:25+01:00"
+   "score": 1,
+   "first_seen": "2027-01-01T22:42+01:00"
   },
   {
-   "id": "e3432ddfc44a",
-   "title": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
-   "link": "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories",
+   "id": "58b4fca39bfe",
+   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+   "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "reliability": 2,
-   "published": "2026-12-30T20:28+01:00",
+   "published": "2027-01-01T19:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-01T22:42+01:00"
+  },
+  {
+   "id": "b5613691af47",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2027-01-01T18:45+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-01T22:42+01:00"
+  },
+  {
+   "id": "3629c79350d7",
+   "title": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
+   "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2027-01-01T18:22+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-01T22:42+01:00"
+  },
+  {
+   "id": "f3cebf9bb4d1",
+   "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+   "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2027-01-01T18:15+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-01T22:42+01:00"
+  },
+  {
+   "id": "8a2e4b323c29",
+   "title": "La tempête Eric plonge 400.000 foyers dans le noir, les Landes et la Gironde en vigilance rouge",
+   "link": "https://www.latribune.fr/article/climat/transitions-ecologiques/44375472141639/la-tempete-eric-plonge-400-000-foyers-dans-le-noir-les-landes-et-la-gironde-en-vigilance-rouge",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2027-01-01T18:07+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-01T22:42+01:00"
+  },
+  {
+   "id": "39f98adebf90",
+   "title": "Donald Trump impose 15 % de droits de douane sur le cuivre",
+   "link": "https://www.latribune.fr/article/entreprises-finance/3366553622707/donald-trump-impose-15-de-droits-de-douane-sur-le-cuivre",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2027-01-01T17:09+01:00",
    "themes": [],
    "assets": [
-    "dollar"
+    "cuivre"
    ],
-   "score": 2,
-   "first_seen": "2026-12-30T22:25+01:00"
+   "score": 1,
+   "first_seen": "2027-01-01T22:42+01:00"
   },
   {
-   "id": "a02a4d4db1bb",
-   "title": "The VIX is at its lowest level since October — and that could spell trouble for stocks in the new year",
-   "link": "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories",
+   "id": "f0c5592b8e9c",
+   "title": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?",
+   "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "reliability": 2,
-   "published": "2026-12-30T20:01+01:00",
-   "themes": [
-    "Marchés"
-   ],
+   "published": "2027-01-01T17:01+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-01T22:42+01:00"
+  },
+  {
+   "id": "9805718d0a2a",
+   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2027-01-01T17:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-01T22:42+01:00"
+  },
+  {
+   "id": "10876d876dc2",
+   "title": "Au Zimbabwe, le pari risqué de la transformation locale de lithium",
+   "link": "https://www.lemonde.fr/afrique/article/2027/01/01/au-zimbabwe-le-pari-risque-de-la-transformation-locale-de-lithium_6827319_3212.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2027-01-01T16:58+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-01T22:42+01:00"
+  },
+  {
+   "id": "d78118109f33",
+   "title": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+   "link": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2027-01-01T16:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-01T22:42+01:00"
+  },
+  {
+   "id": "541a423cb8d4",
+   "title": "La France à l’heure du déclassement : le procès en impuissance de l’Etat, un « Gulliver enchaîné » sommé d’agir toujours plus",
+   "link": "https://www.lemonde.fr/politique/article/2027/01/01/la-france-a-l-heure-du-declassement-le-proces-en-impuissance-de-l-etat-un-gulliver-enchaine-somme-d-agir-toujours-plus_6827315_823448.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2027-01-01T16:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-01T22:42+01:00"
+  },
+  {
+   "id": "f0c47d0ecfc4",
+   "title": "« La liberté de choisir notre propre destin » : l'Union européenne met fin à ses importations de GNL russe",
+   "link": "https://www.latribune.fr/article/entreprises-finance/energie-environnement/87915944196321/la-liberte-de-choisir-notre-propre-destin-lunion-europeenne-met-fin-a-ses-importations-de-gnl-russe",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2027-01-01T16:00+01:00",
+   "themes": [],
    "assets": [
-    "vix"
+    "gaz"
    ],
-   "score": 2,
-   "first_seen": "2026-12-30T22:25+01:00"
-  },
-  {
-   "id": "e0bd02f144ea",
-   "title": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?",
-   "link": "https://www.theguardian.com/business/2026/dec/30/how-bad-business-will-gucci-boss-comments-be",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-30T19:02+01:00",
-   "themes": [
-    "Risque & crédit",
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-30T22:25+01:00"
-  },
-  {
-   "id": "c421cd7b17e4",
-   "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
-   "link": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-30T18:57+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-30T22:25+01:00"
-  },
-  {
-   "id": "d41837ceaf51",
-   "title": "Snapchat owner settles child privacy lawsuit for up to $500m and agrees to add safety features",
-   "link": "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-30T17:26+01:00",
-   "themes": [
-    "Risque & crédit"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-30T22:25+01:00"
+   "score": 1,
+   "first_seen": "2027-01-01T22:42+01:00"
   },
   {
    "id": "00145298f62b",
@@ -806,6 +825,18 @@
    "assets": [],
    "score": 1,
    "first_seen": "2027-01-01T15:58+01:00"
+  },
+  {
+   "id": "15398b2c1390",
+   "title": "Nuclear plant could be built in south Wales without UK government signoff",
+   "link": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2027-01-01T14:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-01T22:42+01:00"
   },
   {
    "id": "656f114a65cc",
@@ -1818,230 +1849,6 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "55c599695051",
-   "title": "Budget 2027 : les Sages valident le texte et maintiennent contre toute attente le tour de vis fiscal sur les indemnités de départ",
-   "link": "https://www.latribune.fr/article/economie/finances-publiques/28517457310696/budget-2027-les-sages-valident-le-texte-et-maintiennent-contre-toute-attente-le-tour-de-vis-fiscal-sur-les-indemnites-de-depart",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-30T21:27+01:00",
-   "themes": [
-    "Budget & souverains"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-30T22:25+01:00"
-  },
-  {
-   "id": "d4fad7f1562e",
-   "title": "‘I have no financial safety net’: I’m 66, rely on Social Security and have just $500 in savings. What hope do I have?",
-   "link": "https://www.marketwatch.com/story/i-have-no-financial-safety-net-im-66-rely-on-social-security-and-have-500-in-savings-what-politician-speaks-for-me-be2126cb?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-30T21:15+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-30T22:25+01:00"
-  },
-  {
-   "id": "66c2f89b8b31",
-   "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
-   "link": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-30T21:11+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-30T22:25+01:00"
-  },
-  {
-   "id": "9a8b624de199",
-   "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-   "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-30T21:00+01:00",
-   "themes": [
-    "Budget & souverains"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-30T22:25+01:00"
-  },
-  {
-   "id": "e05ecd6830d4",
-   "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
-   "link": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-30T20:53+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "b5613691af47",
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-30T20:30+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-30T22:25+01:00"
-  },
-  {
-   "id": "2678ec2c849c",
-   "title": "Les bons réflexes à avoir en cas de fuite de données",
-   "link": "https://www.lemonde.fr/pixels/article/2026/12/30/les-bons-reflexes-a-avoir-en-cas-de-fuite-de-donnees_6691437_4408997.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-30T19:29+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-30T22:25+01:00"
-  },
-  {
-   "id": "d5120b834aae",
-   "title": "NHS has used private ambulance firms to respond to millions of 999 calls",
-   "link": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-30T19:08+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-30T22:25+01:00"
-  },
-  {
-   "id": "4ad7f9cf1080",
-   "title": "La bataille des « personnalités préférées » des Français",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/30/presse-la-bataille-des-personnalites-preferees_6826632_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-30T19:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-30T22:25+01:00"
-  },
-  {
-   "id": "3fd5acabf240",
-   "title": "Why does the NHS use private ambulances and how much does it pay for them?",
-   "link": "https://www.theguardian.com/society/2026/dec/30/explainer-nhs-use-private-ambulances-health",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-30T18:43+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "d946f7cf5b85",
-   "title": "Coup de pub pour le hacker, échec pour l'État : le piratage de l'Assemblée nationale est une vitrine d'une cybercriminalité industrialisée",
-   "link": "https://www.latribune.fr/article/tech/68673389257581/coup-de-pub-pour-le-hacker-echec-pour-letat-le-piratage-de-lassemblee-nationale-est-une-vitrine-dune-cybercriminalite-industrialisee",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-30T18:06+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-30T22:25+01:00"
-  },
-  {
-   "id": "ae4186bc0504",
-   "title": "CAC 40 : Séance mouvementée pour Kering qui termine en baisse de 2%, le CAC 40 finit en légère hausse",
-   "link": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-seance-mouvementee-pour-kering-qui-termine-en-baisse-de-2-le-cac-40-finit-en-legere-hausse-1176395.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-30T17:46+01:00",
-   "themes": [],
-   "assets": [
-    "cac 40"
-   ],
-   "score": 1,
-   "first_seen": "2026-12-30T22:25+01:00"
-  },
-  {
-   "id": "d05e1ab8c165",
-   "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-   "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-30T17:27+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2027-01-01T15:58+01:00"
-  },
-  {
-   "id": "afca5bc9a2fe",
-   "title": "Cyberattaque d’Isoskèle : la justice ouvre une enquête sur l’attaque ayant touché la filiale de La Poste et prestataire de Canal+",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/30/cyberattaque-d-isoskele-la-justice-ouvre-une-enquete-sur-l-attaque-ayant-touche-la-filiale-de-la-poste-et-prestataire-de-canal_6826614_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-30T17:15+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-30T22:25+01:00"
-  },
-  {
-   "id": "6f81e126277f",
-   "title": "Millions of Britons risk too-high energy bills if they fail to read meters this week",
-   "link": "https://www.theguardian.com/money/2026/dec/30/millions-risk-too-high-energy-bills-price-cap-rise",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-30T17:02+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-30T22:25+01:00"
-  },
-  {
-   "id": "7f3b149e4caf",
-   "title": "Huawei a l'intention de quitter l'Alsace et met en vente son usine",
-   "link": "https://www.latribune.fr/article/tech/33781163031921/huawei-a-lintention-de-quitter-lalsace-et-met-en-vente-son-usine",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-30T16:45+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-30T22:25+01:00"
-  },
-  {
-   "id": "0bedb15b2b06",
-   "title": "Avec un plongeon de près de 15%, les Bourses chinoises s&#039;aPPR (ex Pinault Printemps)êtent à achever leur pire année depuis la pandémie",
-   "link": "https://www.tradingsat.com/actualites/marches-financiers/avec-un-plongeon-de-pres-de-15-les-bourses-chinoises-s-appretent-a-achever-leur-pire-annee-depuis-la-pandemie-1176393.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-30T16:43+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-30T22:25+01:00"
-  },
-  {
-   "id": "b994a2d4b3c9",
-   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-   "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-30T16:32+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-30T22:25+01:00"
   }
  ],
  "errors": {},
