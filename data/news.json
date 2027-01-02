@@ -1,7 +1,24 @@
 {
- "updated_at": "2027-01-01T22:42+01:00",
+ "updated_at": "2027-01-02T14:45+01:00",
  "keep_hours": 48,
  "items": [
+  {
+   "id": "b0a5a07ae29c",
+   "title": "Bank of England faces biggest credibility test among G7 central banks, former officials warn",
+   "link": "https://www.theguardian.com/business/2027/jan/02/bank-of-england-g7-inflation",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2027-01-02T14:00+01:00",
+   "themes": [
+    "Banque centrale",
+    "Inflation",
+    "Emploi & croissance",
+    "Marchés"
+   ],
+   "assets": [],
+   "score": 5,
+   "first_seen": "2027-01-02T14:45+01:00"
+  },
   {
    "id": "04bb3262a012",
    "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
@@ -18,6 +35,54 @@
    "assets": [],
    "score": 5,
    "first_seen": "2027-01-01T15:58+01:00"
+  },
+  {
+   "id": "da6b8817292e",
+   "title": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
+   "link": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2027-01-02T09:00+01:00",
+   "themes": [
+    "Risque & crédit"
+   ],
+   "assets": [
+    "oil",
+    "gas"
+   ],
+   "score": 4,
+   "first_seen": "2027-01-02T14:45+01:00"
+  },
+  {
+   "id": "0c95fbe1f6d2",
+   "title": "Nouriel Roubini, économiste : « Que penserait Marx de l’IA ? Deux de ses célèbres idées nous offrent des indices »",
+   "link": "https://www.lemonde.fr/idees/article/2027/01/02/nouriel-roubini-economiste-que-penserait-marx-de-l-ia-deux-de-ses-celebres-idees-nous-offrent-des-indices_6827454_3232.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2027-01-02T06:25+01:00",
+   "themes": [
+    "Emploi & croissance",
+    "Risque & crédit"
+   ],
+   "assets": [],
+   "score": 4,
+   "first_seen": "2027-01-02T14:45+01:00"
+  },
+  {
+   "id": "bfcf4bd7bab2",
+   "title": "The wall of worries ahead for markets in 2027",
+   "link": "https://www.ft.com/content/2d83f1c7-5230-413e-9dbf-57e003e768bf?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2027-01-02T06:00+01:00",
+   "themes": [
+    "Inflation",
+    "Marchés",
+    "Budget & souverains"
+   ],
+   "assets": [],
+   "score": 3,
+   "first_seen": "2027-01-02T14:45+01:00"
   },
   {
    "id": "ab2f5792efce",
@@ -66,6 +131,93 @@
    ],
    "score": 3,
    "first_seen": "2026-12-31T22:25+01:00"
+  },
+  {
+   "id": "f5f5c0116eac",
+   "title": "Opening a coffee shop, in this economy? Some US small businesses say they’re ‘not in a bad place at all’",
+   "link": "https://www.theguardian.com/business/2027/jan/02/coffee-shops-small-businesses-us-economy",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2027-01-02T13:00+01:00",
+   "themes": [
+    "Inflation"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2027-01-02T14:45+01:00"
+  },
+  {
+   "id": "4bbeb86f0a53",
+   "title": "Middle East conflict could tip world closer to recession, economist warns",
+   "link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2027-01-02T11:51+01:00",
+   "themes": [
+    "Risque & crédit"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2027-01-02T14:45+01:00"
+  },
+  {
+   "id": "05d56de54d71",
+   "title": "Pay-as-you-go solar soars across sub-Saharan Africa in ‘tipping point’ for energy access",
+   "link": "https://www.theguardian.com/environment/2027/jan/02/pay-as-you-go-solar-power-kenya-sub-saharan-africa-energy-access",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2027-01-02T11:00+01:00",
+   "themes": [
+    "Emploi & croissance"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2027-01-02T14:45+01:00"
+  },
+  {
+   "id": "75561e493829",
+   "title": "Lessons from the manager of a giant active mutual fund",
+   "link": "https://www.ft.com/content/9fe6abb6-2076-48ef-8f33-291b4ed7fa6e",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2027-01-02T06:00+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2027-01-02T14:45+01:00"
+  },
+  {
+   "id": "c3e6632d9e81",
+   "title": "Trump’s $12bn critical minerals scheme struggles to land import deals",
+   "link": "https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2027-01-02T06:00+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [],
+   "score": 2,
+   "first_seen": "2027-01-02T14:45+01:00"
+  },
+  {
+   "id": "5178acfc957b",
+   "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+   "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2027-01-02T03:26+01:00",
+   "themes": [
+    "Marchés"
+   ],
+   "assets": [
+    "bitcoin",
+    "oil"
+   ],
+   "score": 2,
+   "first_seen": "2027-01-02T14:45+01:00"
   },
   {
    "id": "1b69efb2768b",
@@ -136,6 +288,20 @@
    ],
    "score": 2,
    "first_seen": "2027-01-01T15:58+01:00"
+  },
+  {
+   "id": "8718ef0619d2",
+   "title": "Venezuela one year on: hopes of a swift return to democracy after Maduro’s downfall remain unfulfilled",
+   "link": "https://www.theguardian.com/world/2027/jan/01/venezuela-one-year-on-democracy-nicolas-maduro",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2027-01-01T12:00+01:00",
+   "themes": [],
+   "assets": [
+    "oil"
+   ],
+   "score": 2,
+   "first_seen": "2027-01-02T14:45+01:00"
   },
   {
    "id": "ade397af5f39",
@@ -270,6 +436,22 @@
    "first_seen": "2027-01-01T15:58+01:00"
   },
   {
+   "id": "715acafa5810",
+   "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+   "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2027-01-01T00:03+01:00",
+   "themes": [
+    "Budget & souverains"
+   ],
+   "assets": [
+    "oil"
+   ],
+   "score": 2,
+   "first_seen": "2027-01-02T14:45+01:00"
+  },
+  {
    "id": "02f2f3cc4469",
    "title": "Nvidia’s stock is having its worst year since 2022 — why analysts are betting on a big 2027 comeback",
    "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
@@ -282,6 +464,20 @@
    "assets": [],
    "score": 2,
    "first_seen": "2026-12-31T22:25+01:00"
+  },
+  {
+   "id": "084aff163059",
+   "title": "Copper surges after Trump imposes new tariff",
+   "link": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-12-31T21:31+01:00",
+   "themes": [],
+   "assets": [
+    "copper"
+   ],
+   "score": 2,
+   "first_seen": "2027-01-02T14:45+01:00"
   },
   {
    "id": "d4971d3afe8c",
@@ -386,237 +582,296 @@
    "first_seen": "2026-12-31T15:33+01:00"
   },
   {
-   "id": "3cb1ff78c10a",
-   "title": "CAC 40 : Freiné par la chute du luxe et l&#039;incertitude politique, le CAC 40 a gagné 2,80% en 2026, une performance qui fait pâle figure face à Wall Street et aux autres places européennes",
-   "link": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-freine-par-la-chute-du-luxe-et-l-incertitude-politique-le-cac-40-a-gagne-280-en-2026-une-performance-qui-fait-pale-figure-face-a-wall-street-et-aux-autres-places-europeennes-1176431.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-31T14:08+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [
-    "cac 40"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "715acafa5810",
-   "title": "Oil rises as Trump considers new strikes on Iran",
-   "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
-   "source": "Financial Times",
+   "id": "e47527fadf8e",
+   "title": "AI-driven layoffs jumped 160% in 2026 — but there’s a bigger worry for job seekers in 2027",
+   "link": "https://www.marketwatch.com/story/ai-driven-layoffs-jumped-160-in-2026-but-theres-a-bigger-worry-for-job-seekers-in-2027-4d6d904e?mod=mw_rss_topstories",
+   "source": "MarketWatch",
    "reliability": 2,
-   "published": "2026-12-31T13:02+01:00",
+   "published": "2027-01-02T14:00+01:00",
    "themes": [],
-   "assets": [
-    "oil"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "ccf1f3c0c9fc",
-   "title": "Missing the cut: how Wall Street’s bid to revive LIV Golf unravelled",
-   "link": "https://www.ft.com/content/e127fbc7-1ce8-4d12-86cf-592f4e77b16e?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-31T12:00+01:00",
-   "themes": [
-    "Marchés"
-   ],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-31T15:33+01:00"
+   "score": 1,
+   "first_seen": "2027-01-02T14:45+01:00"
   },
   {
-   "id": "04f1a44a8902",
-   "title": "« Le rouleau compresseur chinois poursuit sa folle destruction des capacités industrielles européennes »",
-   "link": "https://www.lemonde.fr/idees/article/2026/12/31/le-rouleau-compresseur-chinois-poursuit-sa-folle-destruction-des-capacites-industrielles-europeennes_6826972_3232.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-31T12:00+01:00",
-   "themes": [
-    "Risque & crédit"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "084aff163059",
-   "title": "Copper surges after Trump imposes new tariff",
-   "link": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-31T10:49+01:00",
-   "themes": [],
-   "assets": [
-    "copper"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "4c9b742ccab6",
-   "title": "BRENT CRUDE DR SP : «Trump rouvre la vanne des risques géopolitiques»… Le pétrole bondit (+5%), le marché redoutant de nouvelles frappes américaines contre l&#039;Iran",
-   "link": "https://www.tradingsat.com/brent-crude-dr-sp-FR0011227370/actualites/brent-crude-dr-sp-trump-rouvre-la-vanne-des-risques-geopolitiques-le-petrole-bondit-5-le-marche-redoutant-de-nouvelles-frappes-americaines-contre-l-iran-1176417.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-31T10:14+01:00",
-   "themes": [
-    "Budget & souverains"
-   ],
-   "assets": [
-    "brent",
-    "petrole"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "9768d9f23619",
-   "title": "‘There are just no buyers out there’: the homeowners trapped by the stagnant UK housing market",
-   "link": "https://www.theguardian.com/business/2026/dec/31/buyers-uk-housing-market-interest-rates",
+   "id": "024e198635cb",
+   "title": "The human touch: AI backlash fuels trend for hand-crafted ‘love-worn’ look",
+   "link": "https://www.theguardian.com/fashion/2027/jan/03/ai-backlash-fashion-trend-human",
    "source": "The Guardian – business",
    "reliability": 2,
-   "published": "2026-12-31T10:00+01:00",
+   "published": "2027-01-02T14:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T14:45+01:00"
+  },
+  {
+   "id": "45cdef5f4e2d",
+   "title": "Dans la Sarthe, le chantier d’un supercalculateur d’IA contesté par des militants environnementaux",
+   "link": "https://www.lemonde.fr/economie/article/2027/01/02/dans-la-sarthe-le-chantier-d-un-supercalculateur-d-ia-conteste-par-des-militants-environnementaux_6827483_3234.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2027-01-02T14:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T14:45+01:00"
+  },
+  {
+   "id": "97d90bb18cbc",
+   "title": "‘A once-in-a-lifetime chance’: can Britain’s flying taxi pioneer live up to the hype?",
+   "link": "https://www.theguardian.com/business/2027/jan/02/can-britain-flying-taxi-pioneer-live-up-to-hype",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2027-01-02T13:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T14:45+01:00"
+  },
+  {
+   "id": "7172aba316b7",
+   "title": "La « mère de toutes les bombes » : qu'est-ce que la MOAB, utilisée contre l'Iran ?",
+   "link": "https://www.latribune.fr/article/defense-aerospatiale/defense/89761377338914/la-mere-de-toutes-les-bombes-quest-ce-que-la-moab-utilisee-contre-liran",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2027-01-02T12:03+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T14:45+01:00"
+  },
+  {
+   "id": "09cc7437c952",
+   "title": "Frappes contre l’Iran : Air France, Lufthansa et British Airways suspendent leurs vols au Moyen-Orient",
+   "link": "https://www.latribune.fr/article/transports/38369594766161/frappes-contre-l-iran-air-france-lufthansa-et-british-airways-suspendent-leurs-vols-au-moyen-orient",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2027-01-02T11:22+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T14:45+01:00"
+  },
+  {
+   "id": "bff70f44e0b7",
+   "title": "Dukes of Hazard: aristocratic drivers more likely to have UK penalty points",
+   "link": "https://www.theguardian.com/world/2027/jan/02/aristocratic-drivers-more-likely-to-have-uk-penalty-points",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2027-01-02T11:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T14:45+01:00"
+  },
+  {
+   "id": "2e1c301cd534",
+   "title": "Tempête Éric : encore 290 000 foyers privés d’électricité",
+   "link": "https://www.latribune.fr/article/economie/36580257401413/tempete-eric-encore-350-000-foyers-prives-d-electricite",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2027-01-02T10:35+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T14:45+01:00"
+  },
+  {
+   "id": "941fd9932b6e",
+   "title": "Nationwide lobbies UK to let building societies sell potentially risky products to businesses",
+   "link": "https://www.theguardian.com/business/2027/jan/02/nationwide-lobbies-uk-building-societies-businesses-commodity-hedging",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2027-01-02T10:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T14:45+01:00"
+  },
+  {
+   "id": "77477a78bd06",
+   "title": "Les fabricants chinois de smartphones voient leurs positions s’éroder en Europe",
+   "link": "https://www.lemonde.fr/economie/article/2027/01/02/les-fabricants-chinois-de-smartphones-voient-leurs-positions-s-eroder-en-europe_6827469_3234.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2027-01-02T10:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T14:45+01:00"
+  },
+  {
+   "id": "2c09629aedf1",
+   "title": "‘There’s no going back’: how Paris transformed itself into a walking wonderland",
+   "link": "https://www.theguardian.com/world/2027/jan/02/how-paris-transformed-into-top-walking-city",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2027-01-02T09:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T14:45+01:00"
+  },
+  {
+   "id": "688c188942cf",
+   "title": "Get financially resilient: eight ways to protect your money in 2027",
+   "link": "https://www.theguardian.com/money/2027/jan/02/protect-your-money-cyber-attacks-higher-energy-bills-interest-rate-rises",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2027-01-02T08:00+01:00",
    "themes": [
     "Banque centrale"
    ],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-31T15:33+01:00"
+   "score": 1,
+   "first_seen": "2027-01-02T14:45+01:00"
   },
   {
-   "id": "c9688a580cf8",
-   "title": "CAC 40  : CAC 40 : entre prudence monétaire et rebond du pétrole",
-   "link": "https://www.tradingsat.com/cac-40-FR0003500008/conseils/cac-40-cac-40-entre-prudence-monetaire-et-rebond-du-petrole-1176409.html",
+   "id": "31ebc9130b6f",
+   "title": "Connectivité spatiale sécurisée : SES, Eutelsat et Hispasat vont se partager un contrat astronomique de 22,7 milliards d'euros sur 12 ans",
+   "link": "https://www.latribune.fr/article/defense-aerospatiale/spatial/21216125244021/connectivite-spatiale-securisee-ses-eutelsat-et-hispasat-vont-se-partager-un-contrat-astronomique-de-22-7-milliards-deuros-sur-12-ans",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2027-01-02T08:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T14:45+01:00"
+  },
+  {
+   "id": "61d9cf37240f",
+   "title": "Joseph Stiglitz, Prix Nobel d’économie 2001 : « Les turbulences trumpiennes vont se poursuivre »",
+   "link": "https://www.lemonde.fr/idees/article/2027/01/02/joseph-stiglitz-prix-nobel-d-economie-2001-les-turbulences-trumpiennes-vont-se-poursuivre_6827463_3232.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2027-01-02T07:53+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T14:45+01:00"
+  },
+  {
+   "id": "466406a506ae",
+   "title": "AI mob bosses and the first kill by a robot: 2027’s most troubling tech predictions",
+   "link": "https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2027-01-02T07:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T14:45+01:00"
+  },
+  {
+   "id": "a5997a2dd750",
+   "title": "SBF 120 : Soitec, STMicro, OVH, Stellantis, Alstom, Kering…  Voici les tops et les flops de 2026 sur le SBF 120, le deuxième grand indice de la Bourse de Paris",
+   "link": "https://www.tradingsat.com/sbf-120-FR0003999481/actualites/sbf-120-soitec-stmicro-ovh-stellantis-alstom-kering-voici-les-tops-et-les-flops-de-2026-sur-le-sbf-120-le-deuxieme-grand-indice-de-la-bourse-de-paris-1176313.html",
    "source": "BFM Bourse",
    "reliability": 1,
-   "published": "2026-12-31T08:30+01:00",
-   "themes": [],
-   "assets": [
-    "cac 40",
-    "petrole"
+   "published": "2027-01-02T07:00+01:00",
+   "themes": [
+    "Marchés"
    ],
-   "score": 2,
-   "first_seen": "2026-12-31T15:33+01:00"
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T14:45+01:00"
   },
   {
-   "id": "4cde75a1bd59",
-   "title": "Trump signs legislation to ban Chinese cars from US market",
-   "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+   "id": "4b3cbdc91790",
+   "title": "Pourquoi les cours des cryptomonnaies ont plongé en 2026",
+   "link": "https://www.lemonde.fr/economie/article/2027/01/02/pourquoi-les-cours-des-cryptomonnaies-ont-plonge-en-2026_6827455_3234.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2027-01-02T06:30+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T14:45+01:00"
+  },
+  {
+   "id": "8ffa8e8d7ffd",
+   "title": "Thomas Piketty : « Une égalisation des revenus entre les femmes et les hommes reviendrait simplement à mettre la réalité pratique en accord avec le droit »",
+   "link": "https://www.lemonde.fr/la-chronique-de-thomas-piketty/article/2027/01/02/thomas-piketty-une-egalisation-des-revenus-entre-les-femmes-et-les-hommes-reviendrait-simplement-a-mettre-la-realite-pratique-en-accord-avec-le-droit_6827453_6649149.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2027-01-02T06:20+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T14:45+01:00"
+  },
+  {
+   "id": "bc7c9a989498",
+   "title": "Peter Hargreaves’ Blue Whale fund to reduce Nvidia holding",
+   "link": "https://www.ft.com/content/6b43b126-0350-429c-9fa6-9a0aaa8ca6d7?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2027-01-02T06:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T14:45+01:00"
+  },
+  {
+   "id": "d2fb79e1b6b7",
+   "title": "Gen Z at 30: the new economics of growing up",
+   "link": "https://www.ft.com/content/8156378f-1df0-40cc-bff2-67acffb261d5?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2027-01-02T06:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T14:45+01:00"
+  },
+  {
+   "id": "2153aea51e96",
+   "title": "Germans finally move away from cash payments",
+   "link": "https://www.ft.com/content/26b6e707-b1c4-4f87-8996-730161467ab1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2027-01-02T06:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T14:45+01:00"
+  },
+  {
+   "id": "a4a0abaf7723",
+   "title": "Le transfert sans frais, un atout-clé du PER à exploiter",
+   "link": "https://www.lemonde.fr/argent/article/2027/01/02/le-transfert-sans-frais-un-atout-cle-du-per-a-exploiter_6827450_1657007.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2027-01-02T06:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T14:45+01:00"
+  },
+  {
+   "id": "1b0e3b74f3d7",
+   "title": "How Pepsi lost its fizz in the soda wars",
+   "link": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Business",
    "reliability": 2,
-   "published": "2026-12-31T08:20+01:00",
-   "themes": [
-    "Marchés"
-   ],
+   "published": "2027-01-02T02:07+01:00",
+   "themes": [],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-31T15:33+01:00"
+   "score": 1,
+   "first_seen": "2027-01-02T14:45+01:00"
   },
   {
-   "id": "c170a7dd3772",
-   "title": "Le budget 2027 publié au « Journal officiel », au lendemain de la décision du Conseil constitutionnel",
-   "link": "https://www.lemonde.fr/politique/article/2026/12/31/le-budget-2027-publie-au-journal-officiel-une-premiere-a-cette-date-depuis-deux-ans_6826951_823448.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-31T07:31+01:00",
-   "themes": [
-    "Budget & souverains"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "6b7f290e03c8",
-   "title": "UK stocks’ biggest winners and losers of 2026",
-   "link": "https://www.ft.com/content/cdfd67d5-3ecd-47f8-9827-5bf367d0e473?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-31T06:00+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [
-    "oil",
-    "gas"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "4d28e24258ba",
-   "title": "‘Beaten and exhausted’: hedge funds suffer in AI rout",
-   "link": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-31T06:00+01:00",
-   "themes": [
-    "Risque & crédit"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "5d1dc3ccd859",
-   "title": "Activist short sellers enjoy revival as AI trade unravels",
-   "link": "https://www.ft.com/content/54b703a2-39d9-42c5-94cc-7222caf99e3a?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-31T06:00+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "0cff8456d2b9",
-   "title": "China's factory activity contracts for a third straight month",
-   "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
-   "source": "CNBC – économie",
-   "reliability": 2,
-   "published": "2026-12-31T03:42+01:00",
-   "themes": [
-    "Emploi & croissance"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "00af74072368",
-   "title": "Judge rejects Google, Meta and TikTok bid to block California youth social media law",
-   "link": "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
+   "id": "945256e17936",
+   "title": "JetBlue plane slides partially off Florida runway after nose gear failure",
+   "link": "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure",
    "source": "The Guardian – business",
    "reliability": 2,
-   "published": "2026-12-31T01:57+01:00",
-   "themes": [
-    "Banque centrale"
-   ],
+   "published": "2027-01-02T01:17+01:00",
+   "themes": [],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "ea26ae8455fa",
-   "title": "Top nickel producer Indonesia facing ‘difficult’ choice over output curbs",
-   "link": "https://www.ft.com/content/74505bc9-c973-489b-803c-5b6fa9fcb57a?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-31T01:09+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-31T15:33+01:00"
+   "score": 1,
+   "first_seen": "2027-01-02T14:45+01:00"
   },
   {
    "id": "2b7d78c409ba",
@@ -701,6 +956,42 @@
    "assets": [],
    "score": 1,
    "first_seen": "2027-01-01T22:42+01:00"
+  },
+  {
+   "id": "6d5e4f80ef83",
+   "title": "How £72m from crypto billionaires is transforming Reform UK’s gameplan",
+   "link": "https://www.theguardian.com/politics/2027/jan/01/how-72m-from-crypto-billionaires-is-transforming-reforms-gameplan",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2027-01-01T18:05+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T14:45+01:00"
+  },
+  {
+   "id": "f9820db4bf99",
+   "title": "GWR train drivers offered 18% pay rise and end to Sunday premium",
+   "link": "https://www.theguardian.com/uk-news/2027/jan/01/aslef-members-vote-pay-rise-gwr-train-drivers-sunday-working",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2027-01-01T17:46+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T14:45+01:00"
+  },
+  {
+   "id": "f9dee9997bb5",
+   "title": "Baby boomers had it all, but they didn’t keep it all | Letters",
+   "link": "https://www.theguardian.com/society/2027/jan/01/baby-boomers-had-it-all-but-they-didnt-keep-it-all",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2027-01-01T17:15+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T14:45+01:00"
   },
   {
    "id": "39f98adebf90",
@@ -889,6 +1180,18 @@
    "first_seen": "2027-01-01T15:58+01:00"
   },
   {
+   "id": "d2902f84fc15",
+   "title": "Tempête Eric : des trains à l’arrêt dans plusieurs régions, dont l’Ile-de-France, où des RER et des Transiliens ne circuleront pas",
+   "link": "https://www.lemonde.fr/planete/article/2027/01/01/tempete-eric-des-trains-a-l-arret-dans-plusieurs-regions-dont-l-ile-de-france-ou-des-rer-et-des-transiliens-ne-circuleront-pas_6826983_3245.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2027-01-01T11:03+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T14:45+01:00"
+  },
+  {
    "id": "b409257d9b32",
    "title": "Energy bills shock and savings tax changes: the key dates for British households in early 2027",
    "link": "https://www.theguardian.com/money/2027/jan/01/energy-bills-shock-savings-tax-changes-uk-households-2027",
@@ -935,6 +1238,30 @@
    "assets": [],
    "score": 1,
    "first_seen": "2027-01-01T15:58+01:00"
+  },
+  {
+   "id": "a2f6bcca4f70",
+   "title": "Britain’s pubs and churches could thrum with life again – if only the government let them | Simon Jenkins",
+   "link": "https://www.theguardian.com/commentisfree/2027/jan/01/britain-pub-churches-government-communities",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2027-01-01T09:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T14:45+01:00"
+  },
+  {
+   "id": "fbce25e4fa91",
+   "title": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
+   "link": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2027-01-01T09:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T14:45+01:00"
   },
   {
    "id": "c79b91cff718",
@@ -1001,6 +1328,18 @@
    "first_seen": "2027-01-01T15:58+01:00"
   },
   {
+   "id": "99ab88ece2dc",
+   "title": "Gucci has ‘unlimited aura’ online – so why aren’t people buying?",
+   "link": "https://www.theguardian.com/fashion/2027/jan/01/gucci-has-unlimited-aura-online-why-arent-people-buying",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2027-01-01T05:47+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T14:45+01:00"
+  },
+  {
    "id": "f98e7f950aef",
    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
@@ -1047,6 +1386,18 @@
    "assets": [],
    "score": 1,
    "first_seen": "2027-01-01T15:58+01:00"
+  },
+  {
+   "id": "d92fe15be5ba",
+   "title": "Brace yourselves for 2027",
+   "link": "https://www.ft.com/content/2640a3dd-d918-4b18-9059-da87e562dea7?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "reliability": 2,
+   "published": "2026-12-31T22:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T14:45+01:00"
   },
   {
    "id": "983fd24e6807",
@@ -1373,478 +1724,6 @@
    "source": "The Guardian – business",
    "reliability": 2,
    "published": "2026-12-31T14:49+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "25b09a2bd3ac",
-   "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
-   "link": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-31T14:30+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "aecf05f941d0",
-   "title": "Challenging states, datacentres and fossil fuel offenders: a year of climate court wins",
-   "link": "https://www.theguardian.com/environment/2026/dec/31/challenging-states-datacentres-fossil-fuel-offenders-climate-court-wins-2026",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-31T14:30+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T22:25+01:00"
-  },
-  {
-   "id": "2395f1777a1d",
-   "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-31T14:15+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "dbb3cb9f6e79",
-   "title": "Tempête Eric : des trains à l’arrêt dans plusieurs régions, dont l’Ile-de-France où des RER et Transiliens ne circuleront pas",
-   "link": "https://www.lemonde.fr/planete/article/2026/12/31/tempete-eric-des-trains-a-l-arret-et-d-importantes-perturbations-previent-le-ministre-des-transports-philippe-tabarot_6826983_3244.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-31T14:09+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "9b0a958704ff",
-   "title": "La France à l’heure du déclassement : l’objectif « irréaliste » de la réindustrialisation",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/31/la-france-a-l-heure-du-declassement-l-objectif-irrealiste-de-la-reindustrialisation_6826979_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-31T14:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "4a5697e16184",
-   "title": "Présidentielle 2027 : Marine Le Pen n’a toujours pas décroché d’emprunt bancaire pour financer sa campagne",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/31/presidentielle-2027-marine-le-pen-n-a-toujours-pas-decroche-d-emprunt-bancaire-pour-financer-sa-campagne_6826981_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-31T14:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "ec9385e9ef60",
-   "title": "Energy price cap expected to fall by just 1% in April due to cost of grid upgrades",
-   "link": "https://www.theguardian.com/money/2026/dec/31/households-warned-energy-bills-will-not-drop-much-in-april-over-cost-of-grid-upgrades",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-31T13:09+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "75c49ff10779",
-   "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
-   "link": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-31T13:06+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "4443a102516a",
-   "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
-   "link": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-31T13:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "9899eb3f8a52",
-   "title": "How much worse can it get for Trump in 2027? | Politics Weekly America",
-   "link": "https://www.theguardian.com/politics/video/2026/dec/31/trump-2027-what-to-expect-politics-weekly-america",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-31T13:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "a5cad237f25e",
-   "title": "Le site des impôts fermé jusqu’au 4 janvier à titre préventif face à la recrudescence de cyberattaques",
-   "link": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaques-le-site-des-impots-ferme-jusqu-au-4-janvier-a-titre-preventif_6826975_4408996.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-31T12:13+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "06a4f3541e6f",
-   "title": "Fin du mandat d’Antonio Guterres à l’ONU : « Certains pays ne veulent plus d’un secrétaire général aussi offensif sur la question du climat »",
-   "link": "https://www.lemonde.fr/planete/article/2026/12/31/fin-du-mandat-d-antonio-guterres-a-l-onu-certains-pays-ne-veulent-plus-d-un-secretaire-general-aussi-offensif-sur-la-question-du-climat_6826973_3244.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-31T12:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "24b2f7c0facb",
-   "title": "Q&A: What happens next if you’re in line for car finance compensation?",
-   "link": "https://www.ft.com/content/11cff6c9-36ff-41e1-82c3-6b03ef95089b",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-31T11:59+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "92ccb33ed1cb",
-   "title": "KERING : «Le gros titre de Noël dont on se serait bien passé»… Pour Barclays, la polémique autour des propos du DG de Kering sur les clients fortunés qu&#039;on «trait comme des vaches» jette une ombre supplémentaire sur le redressement de Gucci",
-   "link": "https://www.tradingsat.com/kering-FR0000121485/actualites/kering-le-gros-titre-de-noel-dont-on-se-serait-bien-passe-pour-barclays-la-polemique-autour-des-propos-du-dg-de-kering-sur-les-clients-fortunes-qu-on-trait-comme-des-vaches-jette-une-ombre-supplementaire-sur-le-redressement-de-gucci-1176426.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-31T11:52+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "dfae56851528",
-   "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
-   "link": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-31T11:27+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "fe3c8867f044",
-   "title": "IA : les sociétés modernes jouent aux « somnambules », comme à l’aube de la première guerre mondiale",
-   "link": "https://www.lemonde.fr/idees/article/2026/12/31/ia-les-societes-modernes-jouent-aux-somnambules-comme-a-l-aube-de-la-premiere-guerre-mondiale_6826967_3232.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-31T11:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "afc3d0f92c17",
-   "title": "L’avion électrique chinois secoue l’industrie aéronautique mais bute sur les lois de la physique",
-   "link": "https://www.lemonde.fr/idees/article/2026/12/31/l-avion-electrique-chinois-secoue-l-industrie-aeronautique-mais-bute-sur-les-lois-de-la-physique_6826965_3232.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-31T10:30+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "a4067c87fb63",
-   "title": "Household energy bills forecast to fall in spring - but by just 1%",
-   "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-31T10:21+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "f6545c211db7",
-   "title": "Géothermie : Enogia poursuit son déploiement au Japon, « un marché à l’énorme potentiel »",
-   "link": "https://www.latribune.fr/article/entreprises-finance/energie-environnement/1724677935133914/geothermie-enogia-poursuit-son-deploiement-au-japon-un-marche-a-l-enorme-potentiel",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-31T10:20+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "87b7955f920b",
-   "title": "Crack open a tinnie! Canned cocktail and premixed drink sales leap 28%",
-   "link": "https://www.theguardian.com/business/2026/dec/31/canned-cocktail-tins-premixed-drinks-sales-leap-2026",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-31T10:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "46e6efb3c1ab",
-   "title": "Bet365 boss gets £276m payout but profits fall",
-   "link": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-31T09:11+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "75680e681b14",
-   "title": "SCHNEIDER ELECTRIC  : Rebond à suivre",
-   "link": "https://www.tradingsat.com/schneider-electric-FR0000121972/conseils/schneider-electric-rebond-a-suivre-1176412.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-31T09:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "9a62402e1f32",
-   "title": "CAC 40 : L’indice parisien a ouvert la séance en baisse de -0.43%",
-   "link": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-lindice-parisien-a-ouvert-la-seance-en-baisse-de-043-1176413.html",
-   "source": "BFM Bourse",
-   "reliability": 1,
-   "published": "2026-12-31T09:00+01:00",
-   "themes": [],
-   "assets": [
-    "cac 40"
-   ],
-   "score": 1,
-   "first_seen": "2027-01-01T15:58+01:00"
-  },
-  {
-   "id": "e6bd45fcbad1",
-   "title": "‘Abusive patent games’ to delay cheaper drugs cost NHS millions, makers of generics say",
-   "link": "https://www.theguardian.com/society/2026/dec/31/patent-games-delay-cheaper-medicines-cost-nhs-millions",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-31T08:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "a4fc558a2eb0",
-   "title": "AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman",
-   "link": "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-31T07:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "dc142f8c996b",
-   "title": "Qui est mort en 2026 ? La liste des disparitions marquantes de l’année",
-   "link": "https://www.lemonde.fr/disparitions/visuel/2026/12/31/les-morts-de-2026-notre-retrospective-des-disparitions-marquantes-de-l-annee_6826912_3382.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-31T06:20+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "97cee3a1e159",
-   "title": "Humans are still needed as AI credit analysis accelerates",
-   "link": "https://www.ft.com/content/f82cbd14-56ca-46f8-8f42-024631de187a",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-31T06:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "2ecdcd21f517",
-   "title": "Predictions for the world in 2027",
-   "link": "https://www.ft.com/content/04c9176e-7659-44b5-a141-0862b6129a28",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-31T06:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "aeea8ff7f0af",
-   "title": "Fines from UK financial watchdog fall to lowest level since 2007",
-   "link": "https://www.ft.com/content/a4e98f4c-c260-48ee-afb4-e0282dca9de1?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-31T06:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "b23b21afdc4c",
-   "title": "An FT podcast pick: try The Story of Money",
-   "link": "https://www.ft.com/content/0dd9fe1f-6c0c-4161-a581-32fd214a5be9?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "reliability": 2,
-   "published": "2026-12-31T06:00+01:00",
-   "themes": [],
-   "assets": [
-    "dollar"
-   ],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "3261b27178f8",
-   "title": "Chinese engines are powering new wave of Russian drones, experts say",
-   "link": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-31T06:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "dfa35014f6bb",
-   "title": "Quand la maison de ventes aux enchères adjuge une fausse Rolex",
-   "link": "https://www.lemonde.fr/argent/article/2026/12/31/quand-la-maison-de-vente-aux-encheres-adjuge-une-fausse-rolex_6826851_1657007.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-31T06:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "92d1479fcc45",
-   "title": "A Ulanqab, dans la capitale chinoise des centres de données : « On ne parle plus que d’IA en ce moment »",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/31/a-ulanqab-dans-la-capitale-chinoise-des-centres-de-donnees-on-ne-parle-plus-que-d-ia-en-ce-moment_6826846_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-31T06:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "1834726615ad",
-   "title": "Et un nouveau joli coup commercial pour le chantier naval Ocea qui vend deux patrouilleurs hauturiers au Ghana",
-   "link": "https://www.latribune.fr/article/defense-aerospatiale/defense/35971662542239/et-un-nouveau-joli-coup-commercial-pour-le-chantier-naval-ocea-qui-vend-deux-patrouilleurs-hauturiers-au-ghana",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-31T06:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "46e42b742868",
-   "title": "Un an après le tragique incendie de Crans-Montana, la station suisse tente de réparer son image : « Nous n’oublions rien, mais nous ne pouvons pas arrêter de vivre »",
-   "link": "https://www.lemonde.fr/international/article/2026/12/31/un-an-apres-le-tragique-incendie-de-crans-montana-la-station-suisse-tente-de-reparer-son-image-nous-n-oublions-rien-mais-nous-ne-pouvons-pas-arreter-de-vivre_6826782_3210.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-31T05:30+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "b8248b618db0",
-   "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-   "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-31T02:52+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "86d2688b078d",
-   "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-   "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-31T01:07+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "187c476da27a",
-   "title": "Millions of workers to gain stronger unfair dismissal rights from Friday",
-   "link": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-31T01:01+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "080d77ed9a3c",
-   "title": "Gucci boss apologises after saying top customers ‘milked like cows’ – video",
-   "link": "https://www.theguardian.com/business/video/2026/dec/31/gucci-boss-luca-de-meo-apologises-after-saying-top-customers-milked-like-cows-kering-video",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-31T00:40+01:00",
    "themes": [],
    "assets": [],
    "score": 1,

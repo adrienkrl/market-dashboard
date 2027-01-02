@@ -1,19 +1,19 @@
 {
 "_lisez_moi": "Seule source de chiffres autorisée pour les textes. Recopier les valeurs telles quelles (format français). Toute donnée absente = ne pas l'inventer, écrire « n.d. ».",
-"genere_le": "2027-01-01T22:42+01:00",
-"date": "2027-01-01",
-"jour": "vendredi",
+"genere_le": "2027-01-02T14:45+01:00",
+"date": "2027-01-02",
+"jour": "samedi",
 "drapeaux": {
-"rapport_mensuel_a_ecrire": true,
+"rapport_mensuel_a_ecrire": false,
 "lendemain_reunion": [],
-"vendredi": true
+"vendredi": false
 },
 "chiffres": [
 {
 "id": "fed_upper",
 "groupe": "policy",
 "libelle": "Fed funds – borne haute",
-"date": "2027-01-01",
+"date": "2027-01-02",
 "valeur": "4,00 – 4,25 %",
 "var_1j": "+0 pb",
 "var_1sem": "+0 pb",
@@ -313,12 +313,12 @@
 "id": "usdcny",
 "groupe": "fx",
 "libelle": "USD/CNY",
-"date": "2027-01-01",
-"valeur": "6,6543",
-"var_1j": "-0,76 %",
-"var_1sem": "-0,25 %",
-"var_ytd": "-0,76 %",
-"var_mois": "-0,76 %"
+"date": "2027-01-02",
+"valeur": "6,6650",
+"var_1j": "+0,16 %",
+"var_1sem": "-0,09 %",
+"var_ytd": "-0,60 %",
+"var_mois": "-0,60 %"
 },
 {
 "id": "dxy",
@@ -549,12 +549,12 @@
 "id": "btc",
 "groupe": "commo",
 "libelle": "Bitcoin ($)",
-"date": "2027-01-01",
-"valeur": "47 602",
-"var_1j": "-3,49 %",
-"var_1sem": "-4,52 %",
-"var_ytd": "-3,49 %",
-"var_mois": "-3,49 %"
+"date": "2027-01-02",
+"valeur": "47 037",
+"var_1j": "-0,65 %",
+"var_1sem": "-4,59 %",
+"var_ytd": "-4,63 %",
+"var_mois": "-4,63 %"
 },
 {
 "id": "us_cpi",
@@ -706,6 +706,20 @@
 ],
 "top10_actualites": [
 {
+"id": "b0a5a07ae29c",
+"titre": "Bank of England faces biggest credibility test among G7 central banks, former officials warn",
+"source": "The Guardian – business",
+"lien": "https://www.theguardian.com/business/2027/jan/02/bank-of-england-g7-inflation",
+"note": 5,
+"themes": [
+"Banque centrale",
+"Inflation",
+"Emploi & croissance",
+"Marchés"
+],
+"heure": "2027-01-02T14:00+01:00"
+},
+{
 "id": "04bb3262a012",
 "titre": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
 "source": "The Guardian – business",
@@ -718,6 +732,42 @@
 "Marchés"
 ],
 "heure": "2027-01-01T06:00+01:00"
+},
+{
+"id": "da6b8817292e",
+"titre": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
+"source": "The Guardian – business",
+"lien": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says",
+"note": 4,
+"themes": [
+"Risque & crédit"
+],
+"heure": "2027-01-02T09:00+01:00"
+},
+{
+"id": "0c95fbe1f6d2",
+"titre": "Nouriel Roubini, économiste : « Que penserait Marx de l’IA ? Deux de ses célèbres idées nous offrent des indices »",
+"source": "Le Monde – économie",
+"lien": "https://www.lemonde.fr/idees/article/2027/01/02/nouriel-roubini-economiste-que-penserait-marx-de-l-ia-deux-de-ses-celebres-idees-nous-offrent-des-indices_6827454_3232.html",
+"note": 4,
+"themes": [
+"Emploi & croissance",
+"Risque & crédit"
+],
+"heure": "2027-01-02T06:25+01:00"
+},
+{
+"id": "bfcf4bd7bab2",
+"titre": "The wall of worries ahead for markets in 2027",
+"source": "Financial Times",
+"lien": "https://www.ft.com/content/2d83f1c7-5230-413e-9dbf-57e003e768bf?syn-25a6b1a6=1",
+"note": 3,
+"themes": [
+"Inflation",
+"Marchés",
+"Budget & souverains"
+],
+"heure": "2027-01-02T06:00+01:00"
 },
 {
 "id": "ab2f5792efce",
@@ -755,80 +805,35 @@
 "heure": "2026-12-31T16:00+01:00"
 },
 {
-"id": "1b69efb2768b",
-"titre": "6 stocks that look attractive because they are beaten down by tax-loss selling",
-"source": "MarketWatch",
-"lien": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
-"note": 2,
-"themes": [
-"Marchés"
-],
-"heure": "2027-01-01T19:04+01:00"
-},
-{
-"id": "f382961dbfc6",
-"titre": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
+"id": "f5f5c0116eac",
+"titre": "Opening a coffee shop, in this economy? Some US small businesses say they’re ‘not in a bad place at all’",
 "source": "The Guardian – business",
-"lien": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices",
-"note": 2,
-"themes": [
-"Risque & crédit"
-],
-"heure": "2027-01-01T16:00+01:00"
-},
-{
-"id": "5bc5652f053c",
-"titre": "Une année « hautement incertaine » : le secteur automobile français se projette en 2027 avec prudence",
-"source": "La Tribune",
-"lien": "https://www.latribune.fr/article/transports/automobile/1741968625704/une-annee-hautement-incertaine-le-secteur-automobile-francais-se-projette-en-2027-avec-prudence",
+"lien": "https://www.theguardian.com/business/2027/jan/02/coffee-shops-small-businesses-us-economy",
 "note": 2,
 "themes": [
 "Inflation"
 ],
-"heure": "2027-01-01T15:04+01:00"
+"heure": "2027-01-02T13:00+01:00"
 },
 {
-"id": "35d8928c0d39",
-"titre": "Travailleurs des plateformes : faux départ pour le prélèvement à la source des cotisations sociales qui devait entrer en vigueur au 1ᵉʳ janvier",
-"source": "Le Monde – économie",
-"lien": "https://www.lemonde.fr/economie/article/2027/01/01/travailleurs-des-plateformes-faux-depart-pour-le-prelevement-a-la-source-des-cotisations-sociales-qui-devait-entrer-en-vigueur-au-1-janvier_6827309_3234.html",
+"id": "4bbeb86f0a53",
+"titre": "Middle East conflict could tip world closer to recession, economist warns",
+"source": "BBC Business",
+"lien": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
 "note": 2,
 "themes": [
-"Budget & souverains"
+"Risque & crédit"
 ],
-"heure": "2027-01-01T15:00+01:00"
-},
-{
-"id": "77b7e4e0d9d3",
-"titre": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie",
-"source": "Le Monde – économie",
-"lien": "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html",
-"note": 2,
-"themes": [],
-"heure": "2027-01-01T13:30+01:00"
-},
-{
-"id": "ade397af5f39",
-"titre": "Energy bills rise for millions as price cap jumps by 26%",
-"source": "BBC Business",
-"lien": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-"note": 2,
-"themes": [],
-"heure": "2027-01-01T11:43+01:00"
+"heure": "2027-01-02T11:51+01:00"
 }
 ],
-"wraps_du_mois": [
-"content/wraps/2026-12-04.md",
-"content/wraps/2026-12-11.md",
-"content/wraps/2026-12-18.md",
-"content/wraps/2026-12-25.md"
-],
+"wraps_du_mois": [],
 "alertes_sources": {},
 "controles_du_mois": {
-"mois": "2026-12",
-"textes_controles": 53,
+"mois": "2027-01",
+"textes_controles": 0,
 "textes_avec_ecarts": 0,
 "ecarts": []
 },
-"empreinte": "3d44431ccd8956f9"
+"empreinte": "4d1f560e6801a58a"
 }
