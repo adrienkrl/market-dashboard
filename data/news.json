@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T14:45+01:00",
+ "updated_at": "2027-01-02T20:28+01:00",
  "keep_hours": 48,
  "items": [
   {
@@ -35,6 +35,21 @@
    "assets": [],
    "score": 5,
    "first_seen": "2027-01-01T15:58+01:00"
+  },
+  {
+   "id": "550414dbe9f1",
+   "title": "America already had an inflation problem. The new strikes on Iran make it harder for the Fed to solve.",
+   "link": "https://www.marketwatch.com/story/america-already-had-an-inflation-problem-the-new-strikes-on-iran-make-it-harder-for-the-fed-to-solve-ec7c0b78?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2027-01-02T20:01+01:00",
+   "themes": [
+    "Banque centrale",
+    "Inflation"
+   ],
+   "assets": [],
+   "score": 4,
+   "first_seen": "2027-01-02T20:28+01:00"
   },
   {
    "id": "da6b8817292e",
@@ -85,6 +100,23 @@
    "first_seen": "2027-01-02T14:45+01:00"
   },
   {
+   "id": "871435521d1d",
+   "title": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
+   "link": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657008.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2027-01-01T08:18+01:00",
+   "themes": [
+    "Emploi & croissance",
+    "Budget & souverains"
+   ],
+   "assets": [
+    "gaz"
+   ],
+   "score": 3,
+   "first_seen": "2027-01-02T20:28+01:00"
+  },
+  {
    "id": "ab2f5792efce",
    "title": "US stocks post slim gains in worst year since 2022",
    "link": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1",
@@ -100,37 +132,65 @@
    "first_seen": "2026-12-31T22:25+01:00"
   },
   {
-   "id": "dd041fd1ce5a",
-   "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
-   "link": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
-   "source": "The Guardian – business",
+   "id": "8538ebb7b43b",
+   "title": "Oil prices poised to rise to $100 a barrel, say analysts",
+   "link": "https://www.ft.com/content/32152138-c1ff-4e6a-ab8b-721b7742223d?syn-25a6b1a6=1",
+   "source": "Financial Times",
    "reliability": 2,
-   "published": "2026-12-31T16:45+01:00",
-   "themes": [
-    "Banque centrale"
-   ],
+   "published": "2027-01-02T18:20+01:00",
+   "themes": [],
    "assets": [
-    "ftse"
+    "oil",
+    "gas"
    ],
-   "score": 3,
-   "first_seen": "2026-12-31T22:25+01:00"
+   "score": 2,
+   "first_seen": "2027-01-02T20:28+01:00"
   },
   {
-   "id": "d102334bec00",
-   "title": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
-   "link": "https://www.lemonde.fr/argent/article/2026/12/31/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657007.html",
-   "source": "Le Monde – économie",
+   "id": "a02a4d4db1bb",
+   "title": "The VIX is at its lowest level since October — and that could spell trouble for stocks in the new year",
+   "link": "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
    "reliability": 2,
-   "published": "2026-12-31T16:00+01:00",
+   "published": "2027-01-02T18:20+01:00",
    "themes": [
-    "Emploi & croissance",
-    "Budget & souverains"
+    "Marchés"
    ],
    "assets": [
-    "gaz"
+    "vix"
    ],
-   "score": 3,
-   "first_seen": "2026-12-31T22:25+01:00"
+   "score": 2,
+   "first_seen": "2027-01-02T20:28+01:00"
+  },
+  {
+   "id": "9c2862fe3fac",
+   "title": "Surge in heating oil prices after strikes on Iran",
+   "link": "https://www.bbc.co.uk/news/articles/cmqll2xvedgno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "reliability": 2,
+   "published": "2027-01-02T15:39+01:00",
+   "themes": [],
+   "assets": [
+    "oil"
+   ],
+   "score": 2,
+   "first_seen": "2027-01-02T20:28+01:00"
+  },
+  {
+   "id": "4c85b0a45f32",
+   "title": "Frappes contre l’Iran : le risque d'un nouveau choc énergétique plane sur l’économie mondiale",
+   "link": "https://www.latribune.fr/article/economie/3621183807249314/frappes-contre-l-iran-le-risque-dun-nouveau-choc-energetique-plane-sur-l-economie-mondiale",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2027-01-02T15:01+01:00",
+   "themes": [
+    "Inflation"
+   ],
+   "assets": [
+    "petrole"
+   ],
+   "score": 2,
+   "first_seen": "2027-01-02T20:28+01:00"
   },
   {
    "id": "f5f5c0116eac",
@@ -480,106 +540,174 @@
    "first_seen": "2027-01-02T14:45+01:00"
   },
   {
-   "id": "d4971d3afe8c",
-   "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
-   "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-31T19:43+01:00",
-   "themes": [
-    "Marchés",
-    "Budget & souverains"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-31T22:25+01:00"
-  },
-  {
-   "id": "03b614930053",
-   "title": "Taxation des indemnités de rupture des contrats de travail : Sébastien Lecornu demande aux impôts de faire « preuve de bienveillance »",
-   "link": "https://www.lemonde.fr/politique/article/2026/12/31/taxation-des-indemnites-de-rupture-des-contrats-de-travail-sebastien-lecornu-demande-aux-impots-de-faire-preuve-de-bienveillance_6827011_823448.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-31T19:01+01:00",
-   "themes": [
-    "Budget & souverains"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2027-01-01T15:58+01:00"
-  },
-  {
-   "id": "c2b0ad074917",
-   "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-   "link": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-31T18:05+01:00",
-   "themes": [],
-   "assets": [
-    "brent",
-    "oil"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-31T22:25+01:00"
-  },
-  {
-   "id": "bdf687067c7d",
-   "title": "Hauts-de-France : autour de 10 % de chômage, un bilan négatif sur l'emploi en 2026",
-   "link": "https://www.latribune.fr/article/economie/23629238064244/hauts-de-france-autour-de-10-de-chomage-un-bilan-negatif-sur-lemploi-en-2026",
+   "id": "0b4c002a1806",
+   "title": "Hubert Védrine, ancien ministre des Affaires étrangères : « Trump veut desserrer l’emprise de Téhéran sur le détroit d'Ormuz »",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/dans-le-monde/10914654854686/hubert-vedrine-ancien-ministre-des-affaires-etrangeres-trump-veut-desserrer-l-emprise-de-teheran-sur-le-detroit-dormuz",
    "source": "La Tribune",
    "reliability": 1,
-   "published": "2026-12-31T18:01+01:00",
-   "themes": [
-    "Emploi & croissance"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-31T22:25+01:00"
-  },
-  {
-   "id": "0785d8557a1e",
-   "title": "Burnham’s ‘growth in every postcode’ goal will fail unless less is spent in London, says thinktank",
-   "link": "https://www.theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-31T16:51+01:00",
-   "themes": [
-    "Emploi & croissance"
-   ],
-   "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-31T22:25+01:00"
-  },
-  {
-   "id": "577ec789ee44",
-   "title": "FTSE 100 equals its best annual streak ever; oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live",
-   "link": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-31T15:21+01:00",
+   "published": "2027-01-02T20:00+01:00",
    "themes": [],
-   "assets": [
-    "ftse",
-    "brent",
-    "oil"
-   ],
-   "score": 2,
-   "first_seen": "2026-12-31T15:33+01:00"
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T20:28+01:00"
   },
   {
-   "id": "5eb98f782d8a",
-   "title": "These are the surprising, affordable places with strong job markets that young families are moving to as living costs climb",
-   "link": "https://www.marketwatch.com/story/these-are-the-surprising-affordable-places-with-strong-job-markets-that-young-families-are-moving-to-as-living-costs-climb-7584188d?mod=mw_rss_topstories",
+   "id": "1facc841d558",
+   "title": "Medicare says it’s ‘crushing’ waste, fraud and abuse with AI-backed prior authorizations",
+   "link": "https://www.marketwatch.com/story/medicare-says-its-crushing-waste-fraud-and-abuse-with-ai-backed-prior-authorizations-2d4da186?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "reliability": 2,
-   "published": "2026-12-31T15:10+01:00",
+   "published": "2027-01-02T19:59+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T20:28+01:00"
+  },
+  {
+   "id": "aa600fd4d010",
+   "title": "Prix du carburant : l’aide aux grands rouleurs n’est pas reconduite en 2027, confirme le gouvernement",
+   "link": "https://www.lemonde.fr/economie/article/2027/01/02/prix-du-carburant-l-aide-aux-grands-rouleurs-n-est-pas-reconduite-en-2027-confirme-le-gouvernement_6827505_3234.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2027-01-02T19:44+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T20:28+01:00"
+  },
+  {
+   "id": "28d25b5b2920",
+   "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
+   "link": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2027-01-02T19:02+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T20:28+01:00"
+  },
+  {
+   "id": "2395f1777a1d",
+   "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2027-01-02T18:30+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T20:28+01:00"
+  },
+  {
+   "id": "3a0a8f3f7a49",
+   "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question of 2026",
+   "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2027-01-02T18:15+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T20:28+01:00"
+  },
+  {
+   "id": "9a8b624de199",
+   "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+   "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2027-01-02T18:00+01:00",
    "themes": [
-    "Marchés"
+    "Budget & souverains"
    ],
    "assets": [],
-   "score": 2,
-   "first_seen": "2026-12-31T15:33+01:00"
+   "score": 1,
+   "first_seen": "2027-01-02T20:28+01:00"
+  },
+  {
+   "id": "b53704957f5c",
+   "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+   "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "reliability": 2,
+   "published": "2027-01-02T17:46+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T20:28+01:00"
+  },
+  {
+   "id": "a9478bd362a8",
+   "title": "En Hongrie, les producteurs de paprika à la peine",
+   "link": "https://www.lemonde.fr/economie/article/2027/01/02/en-hongrie-les-producteurs-de-paprika-a-la-peine_6827495_3234.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2027-01-02T17:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T20:28+01:00"
+  },
+  {
+   "id": "1dbbd5d63c64",
+   "title": "Tesla rebondit et bat son record mondial de ventes en 2026",
+   "link": "https://www.latribune.fr/article/transports/automobile/3683391865895814/tesla-rebondit-et-bat-son-record-mondial-de-ventes-en-2026",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2027-01-02T16:44+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T20:28+01:00"
+  },
+  {
+   "id": "82a4f54e6a31",
+   "title": "OPINION. « Les cyberattaques continueront en 2027, mais il dépend de nous qu'elles cessent de réussir », par Jean-Noël de Galzain, PDG de Wallix",
+   "link": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/38238389488025/opinion-les-cyberattaques-continueront-en-2027-mais-il-depend-de-nous-quelles-cessent-de-reussir-par-jean-noel-de-galzain-pdg-de-wallix",
+   "source": "La Tribune",
+   "reliability": 1,
+   "published": "2027-01-02T16:30+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T20:28+01:00"
+  },
+  {
+   "id": "852c8a285dce",
+   "title": "Les frappes américano-isaéliennes causent de nouvelles perturbations majeures du trafic aérien au Moyen-Orient",
+   "link": "https://www.lemonde.fr/economie/article/2027/01/02/les-frappes-americano-isaeliennes-causent-de-nouvelles-perturbations-majeures-du-trafic-aerien-au-moyen-orient_6827487_3234.html",
+   "source": "Le Monde – économie",
+   "reliability": 2,
+   "published": "2027-01-02T15:19+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T20:28+01:00"
+  },
+  {
+   "id": "544bfa560458",
+   "title": "Crackdown on employers short-changing UK workers over holiday pay",
+   "link": "https://www.theguardian.com/business/2027/jan/02/employers-uk-holiday-pay-move-by-the-new-fair-work-agency",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2027-01-02T15:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T20:28+01:00"
+  },
+  {
+   "id": "ca8fe1ee13e5",
+   "title": "Black Box: The Chatbots | What I Saw at the Double Six Ranch | Episode 6",
+   "link": "https://www.theguardian.com/technology/video/2027/jan/02/black-box-the-chatbots-what-i-saw-at-the-double-six-ranch-episode-6",
+   "source": "The Guardian – business",
+   "reliability": 2,
+   "published": "2027-01-02T15:00+01:00",
+   "themes": [],
+   "assets": [],
+   "score": 1,
+   "first_seen": "2027-01-02T20:28+01:00"
   },
   {
    "id": "e47527fadf8e",
@@ -1410,324 +1538,6 @@
    "assets": [],
    "score": 1,
    "first_seen": "2026-12-31T22:25+01:00"
-  },
-  {
-   "id": "b68b44ed08bd",
-   "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
-   "link": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-31T20:21+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T22:25+01:00"
-  },
-  {
-   "id": "cdb9b4da288c",
-   "title": "How the stock market has been transformed heading into 2027",
-   "link": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-31T19:16+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T22:25+01:00"
-  },
-  {
-   "id": "b53704957f5c",
-   "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-   "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-31T19:15+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T22:25+01:00"
-  },
-  {
-   "id": "c47f7fcfe210",
-   "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
-   "link": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-31T19:09+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T22:25+01:00"
-  },
-  {
-   "id": "d6f7c320febe",
-   "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
-   "link": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-31T19:01+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T22:25+01:00"
-  },
-  {
-   "id": "28d25b5b2920",
-   "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
-   "link": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-31T18:57+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T22:25+01:00"
-  },
-  {
-   "id": "7d71bf588968",
-   "title": "Trump signs aviation safety legislation spurred by deadly 2025 midair collision in Washington DC",
-   "link": "https://www.theguardian.com/us-news/2026/dec/31/trumps-signs-aviation-safety-legislation",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-31T18:24+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T22:25+01:00"
-  },
-  {
-   "id": "65275beebbd8",
-   "title": "Polémique chez Kering après la diffusion d’une vidéo où Luca de Meo traite ses clients de « vaches à lait » et de « fous »",
-   "link": "https://www.lemonde.fr/economie/video/2026/12/31/polemique-chez-kering-apres-la-diffusion-d-une-video-ou-luca-de-meo-traite-ses-clients-de-vaches-a-lait-et-de-fous_6827008_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-31T18:23+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T22:25+01:00"
-  },
-  {
-   "id": "1ea38e5d2877",
-   "title": "Les Africains qui ont marqué l’année 2026 : Fatima Ezzahra El-Mansouri, Aliko Dangote, Cheba Warda, Moussa Kaka…",
-   "link": "https://www.lemonde.fr/international/article/2026/12/31/les-africains-qui-ont-marque-l-annee-2026-fatima-ezzahra-el-mansouri-aliko-dangote-cheba-warda-moussa-kaka_6827006_3210.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-31T18:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T22:25+01:00"
-  },
-  {
-   "id": "cebed967e5ec",
-   "title": "‘Big corporations suck the joy out of reading’: why book lovers are leaving Goodreads",
-   "link": "https://www.theguardian.com/books/2026/dec/31/why-book-lovers-leaving-goodreads-storygraph-fable",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-31T17:15+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T22:25+01:00"
-  },
-  {
-   "id": "e297c55ac0da",
-   "title": "HappyVore, spécialiste des aliments à base de protéines végétales, passe sous le contrôle du volailler LDC",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/31/happyvore-specialiste-des-aliments-a-base-de-proteines-vegetales-passe-sous-le-controle-du-volailler-ldc_6827001_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-31T16:53+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T22:25+01:00"
-  },
-  {
-   "id": "74399899060a",
-   "title": "Millions of households in Great Britain face ‘intolerable’ rise in energy bills",
-   "link": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-31T16:46+01:00",
-   "themes": [],
-   "assets": [
-    "gas"
-   ],
-   "score": 1,
-   "first_seen": "2026-12-31T22:25+01:00"
-  },
-  {
-   "id": "e6dfd82bb15b",
-   "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
-   "link": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-31T16:38+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T22:25+01:00"
-  },
-  {
-   "id": "1531704c47e0",
-   "title": "Un essai nucléaire chinois révélé par l'IA sur des clichés de la mission Apollo 8",
-   "link": "https://air-cosmos.latribune.fr/article/espace/15769855563790/un-essai-nucleaire-chinois-revele-par-lia-sur-des-cliches-de-la-mission-apollo-8",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-31T16:26+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T22:25+01:00"
-  },
-  {
-   "id": "228565cdf83c",
-   "title": "Why has the US banned Chinese cars?",
-   "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "reliability": 2,
-   "published": "2026-12-31T16:16+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T22:25+01:00"
-  },
-  {
-   "id": "47f2a58c8e25",
-   "title": "Services publics en pause, la panne préventive devient la nouvelle doctrine de l'État face à la nouvelle vague de cyberattaque",
-   "link": "https://www.latribune.fr/article/tech/10093627106169/services-publics-en-pause-la-panne-preventive-devient-la-nouvelle-doctrine-de-letat-face-a-la-nouvelle-vague-de-cyberattaque",
-   "source": "La Tribune",
-   "reliability": 1,
-   "published": "2026-12-31T16:14+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T22:25+01:00"
-  },
-  {
-   "id": "deb1e2e2b678",
-   "title": "Energy bills jump: how to switch providers and is it worth it?",
-   "link": "https://www.theguardian.com/money/2026/nov/18/energy-price-cap-rise-how-to-beat-the-january-hike",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-31T16:08+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T22:25+01:00"
-  },
-  {
-   "id": "fee077af6ad1",
-   "title": "Donald Trump interdit les transferts d’argent vers la Somalie à partir des Etats-Unis",
-   "link": "https://www.lemonde.fr/afrique/article/2026/12/31/donald-trump-interdit-les-transferts-d-argent-vers-la-somalie-a-partir-des-etats-unis_6826995_3212.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-31T16:00+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T22:25+01:00"
-  },
-  {
-   "id": "c5e6a33f62db",
-   "title": "Donald Trump signe une loi interdisant l’importation et la vente de voitures de plusieurs pays, dont la Chine, aux Etats-Unis pendant au moins quinze ans",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/31/donald-trump-signe-une-loi-interdisant-l-importation-et-la-vente-de-voitures-de-plusieurs-pays-dont-la-chine-aux-etats-unis-pendant-au-moins-quinze-ans_6826993_3234.html",
-   "source": "Le Monde – économie",
-   "reliability": 2,
-   "published": "2026-12-31T15:37+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T22:25+01:00"
-  },
-  {
-   "id": "3a0a8f3f7a49",
-   "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-   "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-31T15:30+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "30a53bd1ad05",
-   "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
-   "link": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-31T15:27+01:00",
-   "themes": [
-    "Marchés"
-   ],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "ccd40552a2b4",
-   "title": "Learn how to moneymaxx in the new year",
-   "link": "https://www.marketwatch.com/story/moneymaxxing-in-the-new-year-a148260e?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-31T15:16+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "9c639e95d2e9",
-   "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
-   "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-31T15:14+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "c959419db0fd",
-   "title": "Here are the amounts you need to save — by income level — in 2027 if you want to be wealthy",
-   "link": "https://www.marketwatch.com/story/here-are-the-painful-amounts-you-need-to-save-in-2027-if-you-really-want-to-be-wealthy-15-wont-cut-it-ba1ab0f4?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-31T15:12+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "2a2686a3cfe5",
-   "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
-   "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "reliability": 2,
-   "published": "2026-12-31T14:55+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
-  },
-  {
-   "id": "10944b545a86",
-   "title": "Reform UK challenged over BBC paywall plans",
-   "link": "https://www.theguardian.com/politics/2026/dec/31/reform-uk-challenged-over-bbc-paywall-plans-zia-yusuf",
-   "source": "The Guardian – business",
-   "reliability": 2,
-   "published": "2026-12-31T14:49+01:00",
-   "themes": [],
-   "assets": [],
-   "score": 1,
-   "first_seen": "2026-12-31T15:33+01:00"
   }
  ],
  "errors": {},
